@@ -1,0 +1,884 @@
+{
+ "lineups": [
+  {
+   "n": 1,
+   "salary": 60000.0,
+   "proj": 111.39,
+   "players": [
+    {
+     "id": "137994-62239",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BUF",
+     "salary": 9200.0,
+     "proj": 22.34
+    },
+    {
+     "id": "137994-91598",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6900.0,
+     "proj": 14.83
+    },
+    {
+     "id": "137994-91626",
+     "name": "James Cook",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BUF",
+     "salary": 8800.0,
+     "proj": 17.48
+    },
+    {
+     "id": "137994-63043",
+     "name": "D.J. Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6900.0,
+     "proj": 10.89
+    },
+    {
+     "id": "137994-88575",
+     "name": "Elijah Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PHI",
+     "salary": 4300.0,
+     "proj": 6.31
+    },
+    {
+     "id": "137994-120033",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CHI",
+     "salary": 6600.0,
+     "proj": 12.17
+    },
+    {
+     "id": "137994-166253",
+     "name": "Sam Roush",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CHI",
+     "salary": 4900.0,
+     "proj": 7.64
+    },
+    {
+     "id": "137994-64401",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "PHI",
+     "salary": 7400.0,
+     "proj": 10.34
+    },
+    {
+     "id": "137994-12550",
+     "name": "Seahawks",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SEA",
+     "salary": 5000.0,
+     "proj": 9.39
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "salary": 58100.0,
+   "proj": 88.26,
+   "players": [
+    {
+     "id": "137994-63589",
+     "name": "Sam Darnold",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "SEA",
+     "salary": 7300.0,
+     "proj": 17.85
+    },
+    {
+     "id": "137994-91598",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6900.0,
+     "proj": 14.83
+    },
+    {
+     "id": "137994-64401",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PHI",
+     "salary": 7400.0,
+     "proj": 10.34
+    },
+    {
+     "id": "137994-90576",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PHI",
+     "salary": 7300.0,
+     "proj": 9.09
+    },
+    {
+     "id": "137994-88575",
+     "name": "Elijah Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PHI",
+     "salary": 4300.0,
+     "proj": 6.31
+    },
+    {
+     "id": "137994-129458",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SEA",
+     "salary": 9600.0,
+     "proj": 13.88
+    },
+    {
+     "id": "137994-145558",
+     "name": "Dalton Kincaid",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "BUF",
+     "salary": 5600.0,
+     "proj": 4.66
+    },
+    {
+     "id": "137994-157467",
+     "name": "Keon Coleman",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "BUF",
+     "salary": 5500.0,
+     "proj": 5.87
+    },
+    {
+     "id": "137994-12545",
+     "name": "Eagles",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "PHI",
+     "salary": 4200.0,
+     "proj": 5.43
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "salary": 57900.0,
+   "proj": 94.28,
+   "players": [
+    {
+     "id": "137994-152113",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CHI",
+     "salary": 8100.0,
+     "proj": 18.72
+    },
+    {
+     "id": "137994-91598",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6900.0,
+     "proj": 14.83
+    },
+    {
+     "id": "137994-91626",
+     "name": "James Cook",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BUF",
+     "salary": 8800.0,
+     "proj": 17.48
+    },
+    {
+     "id": "137994-63043",
+     "name": "D.J. Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6900.0,
+     "proj": 10.89
+    },
+    {
+     "id": "137994-86518",
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6400.0,
+     "proj": 8.8
+    },
+    {
+     "id": "137994-166092",
+     "name": "Luther Burden",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CHI",
+     "salary": 6700.0,
+     "proj": 8.84
+    },
+    {
+     "id": "137994-166253",
+     "name": "Sam Roush",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CHI",
+     "salary": 4900.0,
+     "proj": 7.64
+    },
+    {
+     "id": "137994-128693",
+     "name": "Tank Bigsby",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "PHI",
+     "salary": 5000.0,
+     "proj": 1.65
+    },
+    {
+     "id": "137994-12545",
+     "name": "Eagles",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "PHI",
+     "salary": 4200.0,
+     "proj": 5.43
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "salary": 57500.0,
+   "proj": 97.08,
+   "players": [
+    {
+     "id": "137994-62239",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BUF",
+     "salary": 9200.0,
+     "proj": 22.34
+    },
+    {
+     "id": "137994-91598",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6900.0,
+     "proj": 14.83
+    },
+    {
+     "id": "137994-64401",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PHI",
+     "salary": 7400.0,
+     "proj": 10.34
+    },
+    {
+     "id": "137994-63043",
+     "name": "D.J. Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6900.0,
+     "proj": 10.89
+    },
+    {
+     "id": "137994-90576",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PHI",
+     "salary": 7300.0,
+     "proj": 9.09
+    },
+    {
+     "id": "137994-88575",
+     "name": "Elijah Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PHI",
+     "salary": 4300.0,
+     "proj": 6.31
+    },
+    {
+     "id": "137994-137953",
+     "name": "AJ Barner",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SEA",
+     "salary": 5000.0,
+     "proj": 6.22
+    },
+    {
+     "id": "137994-120033",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CHI",
+     "salary": 6600.0,
+     "proj": 12.17
+    },
+    {
+     "id": "137994-12527",
+     "name": "Bears",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CHI",
+     "salary": 3900.0,
+     "proj": 4.89
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "salary": 59400.0,
+   "proj": 96.45,
+   "players": [
+    {
+     "id": "137994-62239",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BUF",
+     "salary": 9200.0,
+     "proj": 22.34
+    },
+    {
+     "id": "137994-91598",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6900.0,
+     "proj": 14.83
+    },
+    {
+     "id": "137994-64401",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PHI",
+     "salary": 7400.0,
+     "proj": 10.34
+    },
+    {
+     "id": "137994-88575",
+     "name": "Elijah Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PHI",
+     "salary": 4300.0,
+     "proj": 6.31
+    },
+    {
+     "id": "137994-129458",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SEA",
+     "salary": 9600.0,
+     "proj": 13.88
+    },
+    {
+     "id": "137994-86518",
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6400.0,
+     "proj": 8.8
+    },
+    {
+     "id": "137994-137953",
+     "name": "AJ Barner",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SEA",
+     "salary": 5000.0,
+     "proj": 6.22
+    },
+    {
+     "id": "137994-166092",
+     "name": "Luther Burden",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CHI",
+     "salary": 6700.0,
+     "proj": 8.84
+    },
+    {
+     "id": "137994-12527",
+     "name": "Bears",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CHI",
+     "salary": 3900.0,
+     "proj": 4.89
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "salary": 60000.0,
+   "proj": 93.83,
+   "players": [
+    {
+     "id": "137994-62239",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BUF",
+     "salary": 9200.0,
+     "proj": 22.34
+    },
+    {
+     "id": "137994-91626",
+     "name": "James Cook",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BUF",
+     "salary": 8800.0,
+     "proj": 17.48
+    },
+    {
+     "id": "137994-144102",
+     "name": "Kyle Monangai",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6500.0,
+     "proj": 5.3
+    },
+    {
+     "id": "137994-129458",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SEA",
+     "salary": 9600.0,
+     "proj": 13.88
+    },
+    {
+     "id": "137994-70422",
+     "name": "Kalif Raymond",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CHI",
+     "salary": 5700.0,
+     "proj": 7.13
+    },
+    {
+     "id": "137994-157467",
+     "name": "Keon Coleman",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 5500.0,
+     "proj": 5.87
+    },
+    {
+     "id": "137994-151777",
+     "name": "Eli Stowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "PHI",
+     "salary": 4400.0,
+     "proj": 4.09
+    },
+    {
+     "id": "137994-120033",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CHI",
+     "salary": 6600.0,
+     "proj": 12.17
+    },
+    {
+     "id": "137994-12526",
+     "name": "Bills",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "BUF",
+     "salary": 3700.0,
+     "proj": 5.57
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "salary": 59400.0,
+   "proj": 102.3,
+   "players": [
+    {
+     "id": "137994-62239",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BUF",
+     "salary": 9200.0,
+     "proj": 22.34
+    },
+    {
+     "id": "137994-91598",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6900.0,
+     "proj": 14.83
+    },
+    {
+     "id": "137994-91626",
+     "name": "James Cook",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BUF",
+     "salary": 8800.0,
+     "proj": 17.48
+    },
+    {
+     "id": "137994-79970",
+     "name": "Cooper Kupp",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SEA",
+     "salary": 5400.0,
+     "proj": 4.32
+    },
+    {
+     "id": "137994-63043",
+     "name": "D.J. Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6900.0,
+     "proj": 10.89
+    },
+    {
+     "id": "137994-120033",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CHI",
+     "salary": 6600.0,
+     "proj": 12.17
+    },
+    {
+     "id": "137994-137953",
+     "name": "AJ Barner",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SEA",
+     "salary": 5000.0,
+     "proj": 6.22
+    },
+    {
+     "id": "137994-145558",
+     "name": "Dalton Kincaid",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "BUF",
+     "salary": 5600.0,
+     "proj": 4.66
+    },
+    {
+     "id": "137994-12550",
+     "name": "Seahawks",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SEA",
+     "salary": 5000.0,
+     "proj": 9.39
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "salary": 59900.0,
+   "proj": 97.4,
+   "players": [
+    {
+     "id": "137994-63589",
+     "name": "Sam Darnold",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "SEA",
+     "salary": 7300.0,
+     "proj": 17.85
+    },
+    {
+     "id": "137994-91598",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6900.0,
+     "proj": 14.83
+    },
+    {
+     "id": "137994-91626",
+     "name": "James Cook",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BUF",
+     "salary": 8800.0,
+     "proj": 17.48
+    },
+    {
+     "id": "137994-88575",
+     "name": "Elijah Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PHI",
+     "salary": 4300.0,
+     "proj": 6.31
+    },
+    {
+     "id": "137994-129458",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SEA",
+     "salary": 9600.0,
+     "proj": 13.88
+    },
+    {
+     "id": "137994-166092",
+     "name": "Luther Burden",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CHI",
+     "salary": 6700.0,
+     "proj": 8.84
+    },
+    {
+     "id": "137994-64585",
+     "name": "Dawson Knox",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "BUF",
+     "salary": 4800.0,
+     "proj": 3.52
+    },
+    {
+     "id": "137994-144102",
+     "name": "Kyle Monangai",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "CHI",
+     "salary": 6500.0,
+     "proj": 5.3
+    },
+    {
+     "id": "137994-12550",
+     "name": "Seahawks",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SEA",
+     "salary": 5000.0,
+     "proj": 9.39
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "salary": 59900.0,
+   "proj": 86.25,
+   "players": [
+    {
+     "id": "137994-91390",
+     "name": "Joe Milton",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PHI",
+     "salary": 6800.0,
+     "proj": 13.35
+    },
+    {
+     "id": "137994-91626",
+     "name": "James Cook",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BUF",
+     "salary": 8800.0,
+     "proj": 17.48
+    },
+    {
+     "id": "137994-63050",
+     "name": "Ty Johnson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BUF",
+     "salary": 5500.0,
+     "proj": 4.55
+    },
+    {
+     "id": "137994-90576",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PHI",
+     "salary": 7300.0,
+     "proj": 9.09
+    },
+    {
+     "id": "137994-129458",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SEA",
+     "salary": 9600.0,
+     "proj": 13.88
+    },
+    {
+     "id": "137994-86518",
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6400.0,
+     "proj": 8.8
+    },
+    {
+     "id": "137994-29780",
+     "name": "Zach Ertz",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "PHI",
+     "salary": 4700.0,
+     "proj": 1.5
+    },
+    {
+     "id": "137994-120033",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CHI",
+     "salary": 6600.0,
+     "proj": 12.17
+    },
+    {
+     "id": "137994-12545",
+     "name": "Eagles",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "PHI",
+     "salary": 4200.0,
+     "proj": 5.43
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "salary": 58100.0,
+   "proj": 96.23,
+   "players": [
+    {
+     "id": "137994-62239",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BUF",
+     "salary": 9200.0,
+     "proj": 22.34
+    },
+    {
+     "id": "137994-91598",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CHI",
+     "salary": 6900.0,
+     "proj": 14.83
+    },
+    {
+     "id": "137994-152520",
+     "name": "Will Shipley",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PHI",
+     "salary": 4800.0,
+     "proj": 4.31
+    },
+    {
+     "id": "137994-63043",
+     "name": "D.J. Moore",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6900.0,
+     "proj": 10.89
+    },
+    {
+     "id": "137994-86518",
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BUF",
+     "salary": 6400.0,
+     "proj": 8.8
+    },
+    {
+     "id": "137994-166092",
+     "name": "Luther Burden",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CHI",
+     "salary": 6700.0,
+     "proj": 8.84
+    },
+    {
+     "id": "137994-145558",
+     "name": "Dalton Kincaid",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "BUF",
+     "salary": 5600.0,
+     "proj": 4.66
+    },
+    {
+     "id": "137994-120033",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CHI",
+     "salary": 6600.0,
+     "proj": 12.17
+    },
+    {
+     "id": "137994-12550",
+     "name": "Seahawks",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SEA",
+     "salary": 5000.0,
+     "proj": 9.39
+    }
+   ]
+  }
+ ]
+}
