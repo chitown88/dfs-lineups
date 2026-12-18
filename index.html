@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--turf:#0f3d2a;--turf2:#16523a;--line:#ffd23f;--bg:light-dark(#f4f6f3,#0b1410);--card:light-dark(#fff,#13201a);--ink:light-dark(#0f1a14,#e8efe9);--mute:light-dark(#5b6b61,#93a69a);--rule:light-dark(#dde5df,#22342a);--up:#1f9d55;--live:#e5484d}
+:root{color-scheme:light dark;--turf:#0b162a;--turf2:#16264a;--line:#ff6a2b;--bg:light-dark(#f3f5f9,#080e1c);--card:light-dark(#fff,#111a2e);--ink:light-dark(#0b162a,#e9edf5);--mute:light-dark(#5a6477,#98a3b8);--rule:light-dark(#dde2ec,#22304d);--up:#1f9d55;--live:#e5484d}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.05;margin:0}
@@ -20,17 +20,17 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 <body>
 
 <style>
-header{background:var(--turf);color:#fff;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.07) calc(10% - 2px) 10%)}
+header{background:var(--turf);color:#fff;border-bottom:6px solid #c83803;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.07) calc(10% - 2px) 10%)}
 header .wrap{padding-top:28px;padding-bottom:24px;display:grid;gap:14px}
 header h1{font-size:clamp(34px,6vw,52px)}
 header h1 span{color:var(--line)}
-.meta{color:#cfe3d6;font-size:15px}
+.meta{color:#c9d2e3;font-size:15px}
 .pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.pick select{background:var(--turf2);color:#fff;border-color:#2f6b50;max-width:100%}
+.pick select{background:var(--turf2);color:#fff;border-color:#2e4373;max-width:100%}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
 .stat{background:rgba(0,0,0,.22);border-radius:10px;padding:10px 14px}
 .stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:32px;line-height:1.1;color:#fff}
-.stat small{color:#cfe3d6;font-size:13px}
+.stat small{color:#c9d2e3;font-size:13px}
 </style>
 <header>
   <div class="wrap">
@@ -53,7 +53,7 @@ header h1 span{color:var(--line)}
 section{padding:22px 0}
 section h2{font-size:28px;margin-bottom:12px}
 .files{display:flex;flex-wrap:wrap;gap:10px}
-.files a.btn{background:var(--turf);color:#fff;border-color:var(--turf)}
+.files a.btn{background:#c83803;color:#fff;border-color:#c83803}
 .note{color:var(--mute);font-size:14px;margin:10px 0 0}
 </style>
 <section>
@@ -74,11 +74,11 @@ th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--rule);font
 th{font-size:13px;color:var(--mute);font-weight:600}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 tr.lu{cursor:pointer}
-tr.lu:hover td{background:light-dark(#f0f5f1,#18281f)}
+tr.lu:hover td{background:light-dark(#eef1f7,#18233b)}
 tr.lu td:first-child{font-family:"Barlow Condensed",sans-serif;font-size:20px;width:3.5em}
 .pts{font-weight:600}
 .left{color:var(--mute)}
-tr.detail td{padding:0 12px 12px;background:light-dark(#f8faf8,#101b15)}
+tr.detail td{padding:0 12px 12px;background:light-dark(#f7f8fb,#0d1526)}
 .pl{display:grid;grid-template-columns:4em minmax(0,1fr) auto auto;gap:4px 12px;align-items:baseline;font-size:14px;padding-top:10px}
 .pl .slot{color:var(--mute);font-weight:600}
 .pl .ln{color:var(--mute);font-size:13px}
