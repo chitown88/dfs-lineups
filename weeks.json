@@ -1,0 +1,36 @@
+{
+ "weeks": [
+  {
+   "id": "2026_wk15_fanduel_main",
+   "season": 2026,
+   "week": 15,
+   "espn": {
+    "season": 2026,
+    "seasontype": 2,
+    "week": 15
+   },
+   "source": "FanDuel",
+   "slate": "Main",
+   "lineups": 150,
+   "generated": "2026-12-18 14:39",
+   "files": [
+    {
+     "file": "ids.csv",
+     "label": "Upload file (IDs)"
+    },
+    {
+     "file": "names_ids.csv",
+     "label": "Upload file (ID:Name)"
+    },
+    {
+     "file": "names.csv",
+     "label": "Lineups with names"
+    },
+    {
+     "file": "exposure.csv",
+     "label": "Player exposure"
+    }
+   ]
+  }
+ ]
+}

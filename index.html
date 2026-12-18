@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DFS lineups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--turf:#0f3d2a;--turf2:#16523a;--line:#ffd23f;--bg:light-dark(#f4f6f3,#0b1410);--card:light-dark(#fff,#13201a);--ink:light-dark(#0f1a14,#e8efe9);--mute:light-dark(#5b6b61,#93a69a);--rule:light-dark(#dde5df,#22342a);--up:#1f9d55;--live:#e5484d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+button,select,a.btn{font:inherit;font-size:15px;min-height:44px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:0 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--line);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--turf);color:#fff;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.07) calc(10% - 2px) 10%)}
+header .wrap{padding-top:28px;padding-bottom:24px;display:grid;gap:14px}
+header h1{font-size:clamp(34px,6vw,52px)}
+header h1 span{color:var(--line)}
+.meta{color:#cfe3d6;font-size:15px}
+.pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pick select{background:var(--turf2);color:#fff;border-color:#2f6b50;max-width:100%}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.stat{background:rgba(0,0,0,.22);border-radius:10px;padding:10px 14px}
+.stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:32px;line-height:1.1;color:#fff}
+.stat small{color:#cfe3d6;font-size:13px}
+</style>
+<header>
+  <div class="wrap">
+    <h1 id="title">DFS lineups</h1>
+    <div class="pick">
+      <label for="week" class="meta">Week</label>
+      <select id="week"></select>
+      <span class="meta" id="meta"></span>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="sBest">–</b><small>Best lineup, live</small></div>
+      <div class="stat"><b id="sAvg">–</b><small>Average lineup, live</small></div>
+      <div class="stat"><b id="sGames">–</b><small>Games: live / final / to play</small></div>
+      <div class="stat"><b id="sUpd">–</b><small>Last update</small></div>
+    </div>
+  </div>
+</header>
+
+<style>
+section{padding:22px 0}
+section h2{font-size:28px;margin-bottom:12px}
+.files{display:flex;flex-wrap:wrap;gap:10px}
+.files a.btn{background:var(--turf);color:#fff;border-color:var(--turf)}
+.note{color:var(--mute);font-size:14px;margin:10px 0 0}
+</style>
+<section>
+  <div class="wrap">
+    <h2>Download</h2>
+    <div class="files" id="files"></div>
+    <p class="note">The upload files go into FanDuel's "Upload lineups from CSV" on the contest page.</p>
+  </div>
+</section>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.tabs{display:flex;gap:6px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#status{color:var(--mute);font-size:14px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--rule);font-size:15px}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.lu{cursor:pointer}
+tr.lu:hover td{background:light-dark(#f0f5f1,#18281f)}
+tr.lu td:first-child{font-family:"Barlow Condensed",sans-serif;font-size:20px;width:3.5em}
+.pts{font-weight:600}
+.left{color:var(--mute)}
+tr.detail td{padding:0 12px 12px;background:light-dark(#f8faf8,#101b15)}
+.pl{display:grid;grid-template-columns:4em minmax(0,1fr) auto auto;gap:4px 12px;align-items:baseline;font-size:14px;padding-top:10px}
+.pl .slot{color:var(--mute);font-weight:600}
+.pl .ln{color:var(--mute);font-size:13px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--rule)}
+.dot.in{background:var(--live)}.dot.post{background:var(--up)}
+.scroll{overflow-x:auto}
+.err{background:#fde8e8;color:#7a1a1a;border-radius:8px;padding:10px 14px;margin-bottom:12px;display:none}
+</style>
+<section>
+  <div class="wrap">
+    <h2>Live scoring</h2>
+    <div id="err" class="err"></div>
+    <div class="bar">
+      <div class="tabs" role="tablist">
+        <button id="tabL" role="tab" aria-selected="true">Lineups</button>
+        <button id="tabP" role="tab" aria-selected="false">Players</button>
+      </div>
+      <button id="refresh">Refresh now</button>
+      <span id="status">Loading…</span>
+    </div>
+    <div class="scroll"><table id="board"></table></div>
+    <p class="note">Points are worked out from ESPN's live box scores with FanDuel scoring, so they can differ slightly from FanDuel's own (two-point conversions and blocked kicks aren't in the box score). Updates every minute while games are on.</p>
+  </div>
+</section>
+
+<script src="scoring.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+ "gamePlayerStatsOffense": {
+  "rushing_yards": 0.1,
+  "rushing_tds": 6,
+  "passing_yards": 0.04,
+  "passing_tds": 4,
+  "passing_interceptions": -1,
+  "receiving_yards": 0.1,
+  "receiving_tds": 6,
+  "receptions": 0.5,
+  "rushing_fumbles_lost": -2,
+  "receiving_fumbles_lost": -2,
+  "sack_fumbles_lost": -2,
+  "passing_2pt_conversions": 2,
+  "rushing_2pt_conversions": 2,
+  "receiving_2pt_conversions": 2,
+  "passing_yards_bonus": [
+   300,
+   3
+  ],
+  "rushing_yards_bonus": [
+   100,
+   3
+  ],
+  "receiving_yards_bonus": [
+   100,
+   3
+  ]
+ },
+ "gamePlayerStatsKicking": {
+  "fg_made_0_19": 3,
+  "fg_made_20_29": 3,
+  "fg_made_30_39": 3,
+  "fg_made_40_49": 4,
+  "fg_made_50_59": 5,
+  "fg_made_60_": 5,
+  "pat_made": 1
+ },
+ "gameTeamStatsDefense": {
+  "st_td": 6,
+  "dst_td": 6,
+  "def_safeties": 2,
+  "def_sacks": 1,
+  "fumble_recovery_opp": 2,
+  "def_interceptions": 2,
+  "pt_blocked": 2,
+  "def_2pt_made": 2,
+  "dst_points_allowed": {
+   "0": 10,
+   "1-6": 7,
+   "7-13": 4,
+   "14-20": 1,
+   "21-27": 0,
+   "28-34": -1,
+   "35-999": -4
+  }
+ }
+}
