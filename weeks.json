@@ -1,7 +1,7 @@
 {
  "weeks": [
   {
-   "id": "2026_wk15_fanduel_sat-main",
+   "id": "2026_wk15_fanduel_main",
    "season": 2026,
    "week": 15,
    "espn": {
@@ -10,9 +10,9 @@
     "week": 15
    },
    "source": "FanDuel",
-   "slate": "Sat Main",
-   "lineups": 10,
-   "generated": "2026-12-18 14:57",
+   "slate": "Main",
+   "lineups": 150,
+   "generated": "2026-12-20 11:06",
    "files": [
     {
      "file": "ids.csv",
@@ -33,7 +33,7 @@
    ]
   },
   {
-   "id": "2026_wk15_fanduel_main",
+   "id": "2026_wk15_fanduel_sat-main",
    "season": 2026,
    "week": 15,
    "espn": {
@@ -42,9 +42,9 @@
     "week": 15
    },
    "source": "FanDuel",
-   "slate": "Main",
-   "lineups": 150,
-   "generated": "2026-12-18 14:39",
+   "slate": "Sat Main",
+   "lineups": 10,
+   "generated": "2026-12-18 14:57",
    "files": [
     {
      "file": "ids.csv",
