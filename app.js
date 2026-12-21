@@ -6,6 +6,31 @@
   const fmt = x => (Math.round(x * 10) / 10).toFixed(1);
 
   let rules = null, weeks = [], week = null, lineups = [], view = 'L', scope = 'S', open = new Set();
+  // column sorting per table: key + direction (1 = ascending, -1 = descending)
+  const sort = { L: { key: 'rank', dir: 1 }, P: { key: 'pos', dir: 1 } };
+  const TEXT_KEYS = new Set(['rank', 'n', 'name', 'pos', 'team']);
+  const POS_ORDER = ['QB', 'RB', 'WR', 'TE', 'K', 'DST'];
+
+  // header cell with a sort button
+  function th(label, key, numeric = true) {
+    const s = sort[view], on = s.key === key;
+    const arrow = on ? (s.dir === 1 ? ' ▲' : ' ▼') : '';
+    const aria = on ? (s.dir === 1 ? 'ascending' : 'descending') : 'none';
+    return `<th class="${numeric ? 'n' : ''}" aria-sort="${aria}"><button class="sort" data-sort="${key}">${label}${arrow}</button></th>`;
+  }
+
+  function sortRows(rows, getters) {
+    const { key, dir } = sort[view];
+    const get = getters[key];
+    if (!get) return rows;
+    return [...rows].sort((a, b) => {
+      const x = get(a), y = get(b);
+      if (x == null && y == null) return 0;
+      if (x == null) return 1;                       // blanks last either way
+      if (y == null) return -1;
+      return (typeof x === 'string' ? x.localeCompare(y) : x - y) * dir;
+    });
+  }
   let games = [], finished = {}, timer = null;
 
   async function getJSON(url) {
@@ -122,13 +147,19 @@
   }
 
   function lineupTable(rows) {
-    return `<thead><tr><th>#</th><th>Lineup</th><th class="n">Live</th><th class="n">Proj</th><th class="n">Ceiling</th><th class="n">In play</th><th class="n">To play</th></tr></thead><tbody>` +
-      rows.map((r, i) => {
+    const ranked = rows.map((r, i) => ({ ...r, rank: i + 1 }));
+    const sorted = sortRows(ranked, {
+      rank: r => r.rank, n: r => r.n, live: r => r.live, proj: r => r.proj,
+      ceiling: r => r.ceiling, inPlay: r => r.inPlay, toPlay: r => r.toPlay,
+    });
+    return `<thead><tr>${th('#', 'rank', false)}${th('Lineup', 'n', false)}${th('Live', 'live')}${th('Proj', 'proj')}` +
+      `${th('Ceiling', 'ceiling')}${th('In play', 'inPlay')}${th('To play', 'toPlay')}</tr></thead><tbody>` +
+      sorted.map(r => {
         const names = r.players.map(p => p.pos === 'DST' ? p.team + ' D' : surname(p.name)).join(', ');
         const detail = open.has(r.n) ? `<tr class="detail"><td colspan="7"><div class="pl">${
           [...r.players].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot)).map(playerLine).join('')}</div></td></tr>` : '';
         const mark = scope === 'A' && r.submitted;
-        return `<tr class="lu${mark ? ' sub' : ''}" data-n="${r.n}" tabindex="0" aria-expanded="${open.has(r.n)}"><td>${i + 1}</td>
+        return `<tr class="lu${mark ? ' sub' : ''}" data-n="${r.n}" tabindex="0" aria-expanded="${open.has(r.n)}"><td>${r.rank}</td>
           <td>Lineup ${r.n}${mark ? '<span class="badge">Submitted</span>' : ''} <span class="left">· ${esc(names)}</span></td>
           <td class="n pts">${fmt(r.live)}</td><td class="n">${fmt(r.proj)}</td>
           <td class="n">${r.ceiling != null ? fmt(r.ceiling) : '–'}</td><td class="n${r.inPlay ? ' pts' : ' left'}">${r.inPlay}</td><td class="n left">${r.toPlay}</td></tr>${detail}`;
@@ -141,9 +172,13 @@
       by[p.id] ??= { ...p, count: 0 };
       by[p.id].count += 1;
     }));
-    const order = ['QB', 'RB', 'WR', 'TE', 'K', 'DST'];
-    const list = Object.values(by).sort((a, b) => order.indexOf(a.pos) - order.indexOf(b.pos) || b.count - a.count);
-    return `<thead><tr><th>Pos</th><th>Player</th><th class="n">In lineups</th><th class="n">Salary</th><th class="n">Proj</th><th class="n">Live</th></tr></thead><tbody>` +
+    const base = Object.values(by).sort((a, b) => POS_ORDER.indexOf(a.pos) - POS_ORDER.indexOf(b.pos) || b.count - a.count);
+    const list = sortRows(base.map((p, i) => ({ ...p, posRank: i })), {
+      pos: p => p.posRank, name: p => p.name, count: p => p.count, salary: p => p.salary,
+      proj: p => p.proj, live: p => p.live.pts,
+    });
+    return `<thead><tr>${th('Pos', 'pos', false)}${th('Player', 'name', false)}${th('In lineups', 'count')}` +
+      `${th('Salary', 'salary')}${th('Proj', 'proj')}${th('Live', 'live')}</tr></thead><tbody>` +
       list.map(p => `<tr><td>${esc(p.pos)}</td>
         <td><span class="dot ${p.live.state}"></span>${esc(p.name)} <span class="left">${esc(p.team)}${p.live.line ? ' · ' + esc(p.live.line) : ''}</span></td>
         <td class="n">${p.count} <span class="left">(${Math.round(100 * p.count / rows.length)}%)</span></td>
@@ -157,7 +192,19 @@
     open.has(n) ? open.delete(n) : open.add(n);
     render();
   }
-  $('board').addEventListener('click', e => { const tr = e.target.closest('tr.lu'); if (tr) toggle(tr); });
+  $('board').addEventListener('click', e => {
+    const btn = e.target.closest('button.sort');
+    if (btn) {
+      const key = btn.dataset.sort, s = sort[view];
+      if (s.key === key) s.dir = -s.dir;
+      else { s.key = key; s.dir = TEXT_KEYS.has(key) ? 1 : -1; }   // numbers start high-to-low
+      render();
+      document.querySelector(`button.sort[data-sort="${key}"]`)?.focus();
+      return;
+    }
+    const tr = e.target.closest('tr.lu');
+    if (tr) toggle(tr);
+  });
   $('board').addEventListener('keydown', e => {
     const tr = e.target.closest('tr.lu');
     if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(tr); }

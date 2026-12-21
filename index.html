@@ -76,6 +76,10 @@ tr.lu.sub td:first-child{box-shadow:inset 5px 0 0 #c83803}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden}
 th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--rule);font-size:15px}
 th{font-size:13px;color:var(--mute);font-weight:600}
+button.sort{all:unset;cursor:pointer;font:inherit;color:inherit;white-space:nowrap;min-height:28px}
+button.sort:hover{color:var(--ink)}
+button.sort:focus-visible{outline:3px solid var(--line);outline-offset:2px;border-radius:4px}
+th[aria-sort=ascending],th[aria-sort=descending]{color:var(--ink)}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 tr.lu{cursor:pointer}
 tr.lu:hover td{background:light-dark(#eef1f7,#18233b)}
