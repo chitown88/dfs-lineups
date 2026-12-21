@@ -92,7 +92,8 @@
       const ps = l.players.map(p => ({ ...p, live: score(p) }));
       return { ...l, players: ps,
         live: ps.reduce((a, p) => a + p.live.pts, 0),
-        left: ps.filter(p => p.live.state !== 'post').length };
+        inPlay: ps.filter(p => p.live.state === 'in').length,
+        toPlay: ps.filter(p => p.live.state === 'pre').length };
     }).sort((a, b) => b.live - a.live || (b.ceiling ?? b.proj) - (a.ceiling ?? a.proj));
   }
 
@@ -121,16 +122,16 @@
   }
 
   function lineupTable(rows) {
-    return `<thead><tr><th>#</th><th>Lineup</th><th class="n">Live</th><th class="n">Proj</th><th class="n">Ceiling</th><th class="n">To play</th></tr></thead><tbody>` +
+    return `<thead><tr><th>#</th><th>Lineup</th><th class="n">Live</th><th class="n">Proj</th><th class="n">Ceiling</th><th class="n">In play</th><th class="n">To play</th></tr></thead><tbody>` +
       rows.map((r, i) => {
         const names = r.players.map(p => p.pos === 'DST' ? p.team + ' D' : surname(p.name)).join(', ');
-        const detail = open.has(r.n) ? `<tr class="detail"><td colspan="6"><div class="pl">${
+        const detail = open.has(r.n) ? `<tr class="detail"><td colspan="7"><div class="pl">${
           [...r.players].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot)).map(playerLine).join('')}</div></td></tr>` : '';
         const mark = scope === 'A' && r.submitted;
         return `<tr class="lu${mark ? ' sub' : ''}" data-n="${r.n}" tabindex="0" aria-expanded="${open.has(r.n)}"><td>${i + 1}</td>
           <td>Lineup ${r.n}${mark ? '<span class="badge">Submitted</span>' : ''} <span class="left">· ${esc(names)}</span></td>
           <td class="n pts">${fmt(r.live)}</td><td class="n">${fmt(r.proj)}</td>
-          <td class="n">${r.ceiling != null ? fmt(r.ceiling) : '–'}</td><td class="n left">${r.left}</td></tr>${detail}`;
+          <td class="n">${r.ceiling != null ? fmt(r.ceiling) : '–'}</td><td class="n${r.inPlay ? ' pts' : ' left'}">${r.inPlay}</td><td class="n left">${r.toPlay}</td></tr>${detail}`;
       }).join('') + '</tbody>';
   }
 
