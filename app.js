@@ -5,7 +5,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = x => (Math.round(x * 10) / 10).toFixed(1);
 
-  let rules = null, weeks = [], week = null, lineups = [], view = 'L', open = new Set();
+  let rules = null, weeks = [], week = null, lineups = [], view = 'L', scope = 'S', open = new Set();
   let games = [], finished = {}, timer = null;
 
   async function getJSON(url) {
@@ -32,10 +32,17 @@
     $('week').value = id;
     if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
     $('title').innerHTML = `Week ${week.week} <span>${esc(week.source)} ${esc(week.slate)}</span>`;
-    $('meta').textContent = `${week.lineups} lineups · built ${week.generated}`;
+    const nSub = week.submitted ?? week.lineups;
+    $('meta').textContent = nSub < week.lineups
+      ? `${nSub} submitted of ${week.lineups} built · ${week.generated}`
+      : `${week.lineups} lineups · built ${week.generated}`;
     $('files').innerHTML = week.files.map(f =>
       `<a class="btn" href="weeks/${encodeURIComponent(week.id)}/${encodeURIComponent(f.file)}" download>${esc(f.label)}</a>`).join('');
-    lineups = (await getJSON(`weeks/${encodeURIComponent(id)}/lineups.json`)).lineups;
+    lineups = (await getJSON(`weeks/${encodeURIComponent(id)}/lineups.json`)).lineups
+      .map(l => ({ ...l, submitted: l.submitted ?? true }));
+    const hasExtra = lineups.some(l => !l.submitted);
+    $('scopeS').parentElement.style.display = hasExtra ? '' : 'none';
+    if (!hasExtra) setScope('S', false);
     games = []; finished = {}; open = new Set();
     render();
     refresh();
@@ -81,12 +88,12 @@
   function scored() {
     const cache = {};
     const score = p => (cache[p.id] ??= Scoring.scorePlayer(p, games, rules));
-    return lineups.map(l => {
+    return lineups.filter(l => scope === 'A' || l.submitted).map(l => {
       const ps = l.players.map(p => ({ ...p, live: score(p) }));
       return { ...l, players: ps,
         live: ps.reduce((a, p) => a + p.live.pts, 0),
         left: ps.filter(p => p.live.state !== 'post').length };
-    }).sort((a, b) => b.live - a.live || b.proj - a.proj);
+    }).sort((a, b) => b.live - a.live || (b.ceiling ?? b.proj) - (a.ceiling ?? a.proj));
   }
 
   function render() {
@@ -100,6 +107,11 @@
   }
 
   const SLOT_ORDER = ['QB', 'RB', 'WR', 'TE', 'FLEX', 'DEF'];
+  const surname = name => {
+    const parts = String(name).split(' ');
+    while (parts.length > 1 && /^(jr|sr|ii|iii|iv|v)\.?$/i.test(parts[parts.length - 1])) parts.pop();
+    return parts[parts.length - 1];
+  };
   function playerLine(p) {
     const st = p.live.state;
     return `<span class="slot">${esc(p.slot)}</span>
@@ -109,14 +121,16 @@
   }
 
   function lineupTable(rows) {
-    return `<thead><tr><th>#</th><th>Lineup</th><th class="n">Live</th><th class="n">Proj</th><th class="n">To play</th></tr></thead><tbody>` +
+    return `<thead><tr><th>#</th><th>Lineup</th><th class="n">Live</th><th class="n">Proj</th><th class="n">Ceiling</th><th class="n">To play</th></tr></thead><tbody>` +
       rows.map((r, i) => {
-        const names = r.players.map(p => p.pos === 'DST' ? p.team + ' D' : p.name.split(' ').slice(-1)[0]).join(', ');
-        const detail = open.has(r.n) ? `<tr class="detail"><td colspan="5"><div class="pl">${
+        const names = r.players.map(p => p.pos === 'DST' ? p.team + ' D' : surname(p.name)).join(', ');
+        const detail = open.has(r.n) ? `<tr class="detail"><td colspan="6"><div class="pl">${
           [...r.players].sort((a, b) => SLOT_ORDER.indexOf(a.slot) - SLOT_ORDER.indexOf(b.slot)).map(playerLine).join('')}</div></td></tr>` : '';
-        return `<tr class="lu" data-n="${r.n}" tabindex="0" aria-expanded="${open.has(r.n)}"><td>${i + 1}</td>
-          <td>Lineup ${r.n} <span class="left">· ${esc(names)}</span></td>
-          <td class="n pts">${fmt(r.live)}</td><td class="n">${fmt(r.proj)}</td><td class="n left">${r.left}</td></tr>${detail}`;
+        const mark = scope === 'A' && r.submitted;
+        return `<tr class="lu${mark ? ' sub' : ''}" data-n="${r.n}" tabindex="0" aria-expanded="${open.has(r.n)}"><td>${i + 1}</td>
+          <td>Lineup ${r.n}${mark ? '<span class="badge">Submitted</span>' : ''} <span class="left">· ${esc(names)}</span></td>
+          <td class="n pts">${fmt(r.live)}</td><td class="n">${fmt(r.proj)}</td>
+          <td class="n">${r.ceiling != null ? fmt(r.ceiling) : '–'}</td><td class="n left">${r.left}</td></tr>${detail}`;
       }).join('') + '</tbody>';
   }
 
@@ -157,6 +171,14 @@
       render();
     });
   }
+  function setScope(v, redraw = true) {
+    scope = v;
+    $('scopeS').setAttribute('aria-selected', v === 'S');
+    $('scopeA').setAttribute('aria-selected', v === 'A');
+    if (redraw) render();
+  }
+  $('scopeS').addEventListener('click', () => setScope('S'));
+  $('scopeA').addEventListener('click', () => setScope('A'));
   addEventListener('hashchange', () => { const id = location.hash.slice(1); if (id && id !== week?.id) loadWeek(id); });
 
   start();

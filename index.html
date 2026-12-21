@@ -68,6 +68,10 @@ section h2{font-size:28px;margin-bottom:12px}
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
 .tabs{display:flex;gap:6px}
 .tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs.scope button[aria-selected=true]{background:#c83803;border-color:#c83803;color:#fff}
+tr.lu.sub td{background:light-dark(#fff3ec,#2a1a12)}
+tr.lu.sub td:first-child{box-shadow:inset 5px 0 0 #c83803}
+.badge{display:inline-block;background:#c83803;color:#fff;font-size:12px;font-weight:600;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:1px}
 #status{color:var(--mute);font-size:14px}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden}
 th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--rule);font-size:15px}
@@ -92,15 +96,19 @@ tr.detail td{padding:0 12px 12px;background:light-dark(#f7f8fb,#0d1526)}
     <h2>Live scoring</h2>
     <div id="err" class="err"></div>
     <div class="bar">
-      <div class="tabs" role="tablist">
+      <div class="tabs" role="tablist" aria-label="View">
         <button id="tabL" role="tab" aria-selected="true">Lineups</button>
         <button id="tabP" role="tab" aria-selected="false">Players</button>
+      </div>
+      <div class="tabs scope" role="tablist" aria-label="Which lineups">
+        <button id="scopeS" role="tab" aria-selected="true">Submitted</button>
+        <button id="scopeA" role="tab" aria-selected="false">All lineups</button>
       </div>
       <button id="refresh">Refresh now</button>
       <span id="status">Loading…</span>
     </div>
     <div class="scroll"><table id="board"></table></div>
-    <p class="note">Points are worked out from ESPN's live box scores with FanDuel scoring, so they can differ slightly from FanDuel's own (two-point conversions and blocked kicks aren't in the box score). Updates every minute while games are on.</p>
+    <p class="note">Ceiling is the total a lineup reaches in its best 10% of simulated outcomes; the submitted lineups are the ones with the highest ceilings. Points are worked out from ESPN's live box scores with FanDuel scoring, so they can differ slightly from FanDuel's own (two-point conversions and blocked kicks aren't in the box score). Updates every minute while games are on.</p>
   </div>
 </section>
 
