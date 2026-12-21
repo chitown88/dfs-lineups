@@ -11,9 +11,9 @@
    },
    "source": "FanDuel",
    "slate": "Sat Main",
-   "lineups": 150,
-   "submitted": 10,
-   "generated": "2026-12-21 08:14",
+   "lineups": 300,
+   "submitted": 150,
+   "generated": "2026-12-21 09:07",
    "files": [
     {
      "file": "ids.csv",
