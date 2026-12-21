@@ -2,6 +2,9 @@
  "lineups": [
   {
    "n": 1,
+   "submitted": true,
+   "ceiling": 140.34,
+   "sim_mean": 108.33,
    "salary": 59900.0,
    "proj": 110.14,
    "players": [
@@ -90,6 +93,9 @@
   },
   {
    "n": 2,
+   "submitted": false,
+   "ceiling": 123.82,
+   "sim_mean": 93.76,
    "salary": 59500.0,
    "proj": 95.4,
    "players": [
@@ -178,6 +184,9 @@
   },
   {
    "n": 3,
+   "submitted": false,
+   "ceiling": 122.69,
+   "sim_mean": 93.15,
    "salary": 57900.0,
    "proj": 94.28,
    "players": [
@@ -266,6 +275,9 @@
   },
   {
    "n": 4,
+   "submitted": false,
+   "ceiling": 119.94,
+   "sim_mean": 90.7,
    "salary": 55700.0,
    "proj": 92.8,
    "players": [
@@ -354,6 +366,9 @@
   },
   {
    "n": 5,
+   "submitted": false,
+   "ceiling": 122.69,
+   "sim_mean": 92.68,
    "salary": 59500.0,
    "proj": 94.82,
    "players": [
@@ -442,6 +457,9 @@
   },
   {
    "n": 6,
+   "submitted": false,
+   "ceiling": 121.0,
+   "sim_mean": 91.01,
    "salary": 60000.0,
    "proj": 93.83,
    "players": [
@@ -530,6 +548,9 @@
   },
   {
    "n": 7,
+   "submitted": false,
+   "ceiling": 132.29,
+   "sim_mean": 101.12,
    "salary": 59400.0,
    "proj": 102.3,
    "players": [
@@ -618,6 +639,9 @@
   },
   {
    "n": 8,
+   "submitted": false,
+   "ceiling": 126.59,
+   "sim_mean": 96.06,
    "salary": 59900.0,
    "proj": 97.4,
    "players": [
@@ -706,6 +730,9 @@
   },
   {
    "n": 9,
+   "submitted": false,
+   "ceiling": 113.43,
+   "sim_mean": 85.15,
    "salary": 59500.0,
    "proj": 87.19,
    "players": [
@@ -794,6 +821,9 @@
   },
   {
    "n": 10,
+   "submitted": false,
+   "ceiling": 116.76,
+   "sim_mean": 88.94,
    "salary": 58600.0,
    "proj": 91.24,
    "players": [
@@ -882,6 +912,9 @@
   },
   {
    "n": 11,
+   "submitted": false,
+   "ceiling": 121.06,
+   "sim_mean": 92.11,
    "salary": 59200.0,
    "proj": 93.72,
    "players": [
@@ -970,6 +1003,9 @@
   },
   {
    "n": 12,
+   "submitted": false,
+   "ceiling": 130.31,
+   "sim_mean": 98.82,
    "salary": 59600.0,
    "proj": 100.86,
    "players": [
@@ -1058,6 +1094,9 @@
   },
   {
    "n": 13,
+   "submitted": false,
+   "ceiling": 113.37,
+   "sim_mean": 85.76,
    "salary": 57100.0,
    "proj": 87.8,
    "players": [
@@ -1146,6 +1185,9 @@
   },
   {
    "n": 14,
+   "submitted": false,
+   "ceiling": 131.44,
+   "sim_mean": 100.5,
    "salary": 58100.0,
    "proj": 102.15,
    "players": [
@@ -1234,6 +1276,9 @@
   },
   {
    "n": 15,
+   "submitted": false,
+   "ceiling": 127.74,
+   "sim_mean": 97.27,
    "salary": 56200.0,
    "proj": 98.09,
    "players": [
@@ -1322,6 +1367,9 @@
   },
   {
    "n": 16,
+   "submitted": false,
+   "ceiling": 127.57,
+   "sim_mean": 97.64,
    "salary": 58900.0,
    "proj": 98.65,
    "players": [
@@ -1410,6 +1458,9 @@
   },
   {
    "n": 17,
+   "submitted": false,
+   "ceiling": 108.85,
+   "sim_mean": 81.13,
    "salary": 53900.0,
    "proj": 81.85,
    "players": [
@@ -1498,6 +1549,9 @@
   },
   {
    "n": 18,
+   "submitted": false,
+   "ceiling": 130.55,
+   "sim_mean": 100.18,
    "salary": 58700.0,
    "proj": 102.19,
    "players": [
@@ -1586,6 +1640,9 @@
   },
   {
    "n": 19,
+   "submitted": false,
+   "ceiling": 121.84,
+   "sim_mean": 92.5,
    "salary": 55800.0,
    "proj": 93.98,
    "players": [
@@ -1674,6 +1731,9 @@
   },
   {
    "n": 20,
+   "submitted": true,
+   "ceiling": 135.87,
+   "sim_mean": 104.66,
    "salary": 60000.0,
    "proj": 106.24,
    "players": [
@@ -1762,6 +1822,9 @@
   },
   {
    "n": 21,
+   "submitted": false,
+   "ceiling": 121.89,
+   "sim_mean": 92.78,
    "salary": 56600.0,
    "proj": 93.55,
    "players": [
@@ -1850,6 +1913,9 @@
   },
   {
    "n": 22,
+   "submitted": false,
+   "ceiling": 120.03,
+   "sim_mean": 91.55,
    "salary": 59400.0,
    "proj": 94.33,
    "players": [
@@ -1938,6 +2004,9 @@
   },
   {
    "n": 23,
+   "submitted": false,
+   "ceiling": 130.57,
+   "sim_mean": 100.18,
    "salary": 59900.0,
    "proj": 101.36,
    "players": [
@@ -2026,6 +2095,9 @@
   },
   {
    "n": 24,
+   "submitted": false,
+   "ceiling": 127.93,
+   "sim_mean": 98.15,
    "salary": 59900.0,
    "proj": 100.87,
    "players": [
@@ -2114,6 +2186,9 @@
   },
   {
    "n": 25,
+   "submitted": false,
+   "ceiling": 115.54,
+   "sim_mean": 88.22,
    "salary": 55600.0,
    "proj": 90.05,
    "players": [
@@ -2202,6 +2277,9 @@
   },
   {
    "n": 26,
+   "submitted": false,
+   "ceiling": 120.25,
+   "sim_mean": 90.9,
    "salary": 58800.0,
    "proj": 92.13,
    "players": [
@@ -2290,6 +2368,9 @@
   },
   {
    "n": 27,
+   "submitted": false,
+   "ceiling": 118.96,
+   "sim_mean": 89.79,
    "salary": 59300.0,
    "proj": 91.86,
    "players": [
@@ -2378,6 +2459,9 @@
   },
   {
    "n": 28,
+   "submitted": false,
+   "ceiling": 113.56,
+   "sim_mean": 85.5,
    "salary": 57400.0,
    "proj": 87.07,
    "players": [
@@ -2466,6 +2550,9 @@
   },
   {
    "n": 29,
+   "submitted": false,
+   "ceiling": 124.64,
+   "sim_mean": 95.03,
    "salary": 59800.0,
    "proj": 96.21,
    "players": [
@@ -2554,6 +2641,9 @@
   },
   {
    "n": 30,
+   "submitted": false,
+   "ceiling": 128.41,
+   "sim_mean": 97.95,
    "salary": 56400.0,
    "proj": 98.96,
    "players": [
@@ -2642,6 +2732,9 @@
   },
   {
    "n": 31,
+   "submitted": false,
+   "ceiling": 128.94,
+   "sim_mean": 98.51,
    "salary": 59100.0,
    "proj": 100.03,
    "players": [
@@ -2730,6 +2823,9 @@
   },
   {
    "n": 32,
+   "submitted": false,
+   "ceiling": 119.6,
+   "sim_mean": 90.9,
    "salary": 59300.0,
    "proj": 92.86,
    "players": [
@@ -2818,6 +2914,9 @@
   },
   {
    "n": 33,
+   "submitted": false,
+   "ceiling": 129.59,
+   "sim_mean": 100.11,
    "salary": 59800.0,
    "proj": 102.63,
    "players": [
@@ -2906,6 +3005,9 @@
   },
   {
    "n": 34,
+   "submitted": false,
+   "ceiling": 123.91,
+   "sim_mean": 93.99,
    "salary": 54500.0,
    "proj": 95.04,
    "players": [
@@ -2994,6 +3096,9 @@
   },
   {
    "n": 35,
+   "submitted": false,
+   "ceiling": 110.6,
+   "sim_mean": 82.63,
    "salary": 59200.0,
    "proj": 84.51,
    "players": [
@@ -3082,6 +3187,9 @@
   },
   {
    "n": 36,
+   "submitted": false,
+   "ceiling": 132.96,
+   "sim_mean": 102.21,
    "salary": 58500.0,
    "proj": 104.12,
    "players": [
@@ -3170,6 +3278,9 @@
   },
   {
    "n": 37,
+   "submitted": false,
+   "ceiling": 117.51,
+   "sim_mean": 89.05,
    "salary": 59600.0,
    "proj": 90.86,
    "players": [
@@ -3258,6 +3369,9 @@
   },
   {
    "n": 38,
+   "submitted": false,
+   "ceiling": 114.96,
+   "sim_mean": 87.18,
    "salary": 57900.0,
    "proj": 89.31,
    "players": [
@@ -3346,6 +3460,9 @@
   },
   {
    "n": 39,
+   "submitted": false,
+   "ceiling": 123.2,
+   "sim_mean": 94.06,
    "salary": 59800.0,
    "proj": 96.75,
    "players": [
@@ -3434,6 +3551,9 @@
   },
   {
    "n": 40,
+   "submitted": true,
+   "ceiling": 133.95,
+   "sim_mean": 102.88,
    "salary": 59300.0,
    "proj": 104.33,
    "players": [
@@ -3522,6 +3642,9 @@
   },
   {
    "n": 41,
+   "submitted": false,
+   "ceiling": 130.66,
+   "sim_mean": 100.2,
    "salary": 59100.0,
    "proj": 102.13,
    "players": [
@@ -3610,6 +3733,9 @@
   },
   {
    "n": 42,
+   "submitted": false,
+   "ceiling": 118.11,
+   "sim_mean": 88.72,
    "salary": 59900.0,
    "proj": 90.81,
    "players": [
@@ -3698,6 +3824,9 @@
   },
   {
    "n": 43,
+   "submitted": false,
+   "ceiling": 119.92,
+   "sim_mean": 91.76,
    "salary": 56100.0,
    "proj": 93.59,
    "players": [
@@ -3786,6 +3915,9 @@
   },
   {
    "n": 44,
+   "submitted": false,
+   "ceiling": 121.51,
+   "sim_mean": 91.53,
    "salary": 56400.0,
    "proj": 93.27,
    "players": [
@@ -3874,6 +4006,9 @@
   },
   {
    "n": 45,
+   "submitted": false,
+   "ceiling": 127.86,
+   "sim_mean": 97.67,
    "salary": 58000.0,
    "proj": 99.35,
    "players": [
@@ -3962,6 +4097,9 @@
   },
   {
    "n": 46,
+   "submitted": false,
+   "ceiling": 122.46,
+   "sim_mean": 93.45,
    "salary": 58100.0,
    "proj": 95.6,
    "players": [
@@ -4050,6 +4188,9 @@
   },
   {
    "n": 47,
+   "submitted": false,
+   "ceiling": 124.83,
+   "sim_mean": 94.75,
    "salary": 57300.0,
    "proj": 96.01,
    "players": [
@@ -4138,6 +4279,9 @@
   },
   {
    "n": 48,
+   "submitted": false,
+   "ceiling": 130.63,
+   "sim_mean": 100.12,
    "salary": 59700.0,
    "proj": 101.71,
    "players": [
@@ -4226,6 +4370,9 @@
   },
   {
    "n": 49,
+   "submitted": false,
+   "ceiling": 129.81,
+   "sim_mean": 99.12,
    "salary": 60000.0,
    "proj": 101.41,
    "players": [
@@ -4314,6 +4461,9 @@
   },
   {
    "n": 50,
+   "submitted": false,
+   "ceiling": 127.83,
+   "sim_mean": 98.55,
    "salary": 58100.0,
    "proj": 99.52,
    "players": [
@@ -4402,6 +4552,9 @@
   },
   {
    "n": 51,
+   "submitted": false,
+   "ceiling": 110.69,
+   "sim_mean": 83.67,
    "salary": 59700.0,
    "proj": 85.86,
    "players": [
@@ -4490,6 +4643,9 @@
   },
   {
    "n": 52,
+   "submitted": false,
+   "ceiling": 110.79,
+   "sim_mean": 83.8,
    "salary": 58300.0,
    "proj": 85.17,
    "players": [
@@ -4578,6 +4734,9 @@
   },
   {
    "n": 53,
+   "submitted": false,
+   "ceiling": 119.92,
+   "sim_mean": 90.87,
    "salary": 59000.0,
    "proj": 92.99,
    "players": [
@@ -4666,6 +4825,9 @@
   },
   {
    "n": 54,
+   "submitted": false,
+   "ceiling": 116.54,
+   "sim_mean": 87.25,
    "salary": 56500.0,
    "proj": 88.02,
    "players": [
@@ -4754,6 +4916,9 @@
   },
   {
    "n": 55,
+   "submitted": false,
+   "ceiling": 117.37,
+   "sim_mean": 88.53,
    "salary": 59100.0,
    "proj": 91.01,
    "players": [
@@ -4842,6 +5007,9 @@
   },
   {
    "n": 56,
+   "submitted": false,
+   "ceiling": 125.86,
+   "sim_mean": 95.81,
    "salary": 59600.0,
    "proj": 96.73,
    "players": [
@@ -4930,6 +5098,9 @@
   },
   {
    "n": 57,
+   "submitted": false,
+   "ceiling": 130.58,
+   "sim_mean": 99.59,
    "salary": 58900.0,
    "proj": 101.27,
    "players": [
@@ -5018,6 +5189,9 @@
   },
   {
    "n": 58,
+   "submitted": false,
+   "ceiling": 124.99,
+   "sim_mean": 95.66,
    "salary": 60000.0,
    "proj": 98.0,
    "players": [
@@ -5106,6 +5280,9 @@
   },
   {
    "n": 59,
+   "submitted": false,
+   "ceiling": 128.0,
+   "sim_mean": 98.45,
    "salary": 59600.0,
    "proj": 99.81,
    "players": [
@@ -5194,6 +5371,9 @@
   },
   {
    "n": 60,
+   "submitted": false,
+   "ceiling": 123.89,
+   "sim_mean": 94.25,
    "salary": 56000.0,
    "proj": 95.88,
    "players": [
@@ -5282,6 +5462,9 @@
   },
   {
    "n": 61,
+   "submitted": true,
+   "ceiling": 134.43,
+   "sim_mean": 103.22,
    "salary": 59800.0,
    "proj": 105.21,
    "players": [
@@ -5370,6 +5553,9 @@
   },
   {
    "n": 62,
+   "submitted": false,
+   "ceiling": 123.4,
+   "sim_mean": 94.05,
    "salary": 60000.0,
    "proj": 95.58,
    "players": [
@@ -5458,6 +5644,9 @@
   },
   {
    "n": 63,
+   "submitted": false,
+   "ceiling": 128.34,
+   "sim_mean": 97.95,
    "salary": 57000.0,
    "proj": 99.23,
    "players": [
@@ -5546,6 +5735,9 @@
   },
   {
    "n": 64,
+   "submitted": true,
+   "ceiling": 135.0,
+   "sim_mean": 104.46,
    "salary": 59200.0,
    "proj": 106.08,
    "players": [
@@ -5634,6 +5826,9 @@
   },
   {
    "n": 65,
+   "submitted": true,
+   "ceiling": 134.99,
+   "sim_mean": 103.69,
    "salary": 59100.0,
    "proj": 104.76,
    "players": [
@@ -5722,6 +5917,9 @@
   },
   {
    "n": 66,
+   "submitted": false,
+   "ceiling": 114.85,
+   "sim_mean": 86.75,
    "salary": 56900.0,
    "proj": 88.54,
    "players": [
@@ -5810,6 +6008,9 @@
   },
   {
    "n": 67,
+   "submitted": false,
+   "ceiling": 129.84,
+   "sim_mean": 99.27,
    "salary": 58700.0,
    "proj": 100.81,
    "players": [
@@ -5898,6 +6099,9 @@
   },
   {
    "n": 68,
+   "submitted": false,
+   "ceiling": 115.82,
+   "sim_mean": 86.68,
    "salary": 59000.0,
    "proj": 88.05,
    "players": [
@@ -5986,6 +6190,9 @@
   },
   {
    "n": 69,
+   "submitted": false,
+   "ceiling": 129.16,
+   "sim_mean": 98.23,
    "salary": 57400.0,
    "proj": 99.63,
    "players": [
@@ -6074,6 +6281,9 @@
   },
   {
    "n": 70,
+   "submitted": false,
+   "ceiling": 109.32,
+   "sim_mean": 81.73,
    "salary": 52700.0,
    "proj": 83.53,
    "players": [
@@ -6162,6 +6372,9 @@
   },
   {
    "n": 71,
+   "submitted": false,
+   "ceiling": 119.89,
+   "sim_mean": 90.22,
    "salary": 59900.0,
    "proj": 92.37,
    "players": [
@@ -6250,6 +6463,9 @@
   },
   {
    "n": 72,
+   "submitted": false,
+   "ceiling": 119.29,
+   "sim_mean": 90.25,
    "salary": 58200.0,
    "proj": 92.36,
    "players": [
@@ -6338,6 +6554,9 @@
   },
   {
    "n": 73,
+   "submitted": false,
+   "ceiling": 107.17,
+   "sim_mean": 80.21,
    "salary": 53300.0,
    "proj": 82.13,
    "players": [
@@ -6426,6 +6645,9 @@
   },
   {
    "n": 74,
+   "submitted": true,
+   "ceiling": 133.77,
+   "sim_mean": 103.09,
    "salary": 59500.0,
    "proj": 104.57,
    "players": [
@@ -6514,6 +6736,9 @@
   },
   {
    "n": 75,
+   "submitted": false,
+   "ceiling": 133.71,
+   "sim_mean": 103.07,
    "salary": 59800.0,
    "proj": 104.09,
    "players": [
@@ -6602,6 +6827,9 @@
   },
   {
    "n": 76,
+   "submitted": false,
+   "ceiling": 130.61,
+   "sim_mean": 100.01,
    "salary": 58400.0,
    "proj": 100.96,
    "players": [
@@ -6690,6 +6918,9 @@
   },
   {
    "n": 77,
+   "submitted": false,
+   "ceiling": 127.8,
+   "sim_mean": 96.99,
    "salary": 59600.0,
    "proj": 98.69,
    "players": [
@@ -6778,6 +7009,9 @@
   },
   {
    "n": 78,
+   "submitted": false,
+   "ceiling": 117.82,
+   "sim_mean": 89.71,
    "salary": 57300.0,
    "proj": 90.75,
    "players": [
@@ -6866,6 +7100,9 @@
   },
   {
    "n": 79,
+   "submitted": false,
+   "ceiling": 122.92,
+   "sim_mean": 93.98,
    "salary": 58700.0,
    "proj": 95.59,
    "players": [
@@ -6954,6 +7191,9 @@
   },
   {
    "n": 80,
+   "submitted": false,
+   "ceiling": 118.58,
+   "sim_mean": 89.08,
    "salary": 60000.0,
    "proj": 91.63,
    "players": [
@@ -7042,6 +7282,9 @@
   },
   {
    "n": 81,
+   "submitted": false,
+   "ceiling": 129.1,
+   "sim_mean": 99.11,
    "salary": 57900.0,
    "proj": 100.67,
    "players": [
@@ -7130,6 +7373,9 @@
   },
   {
    "n": 82,
+   "submitted": true,
+   "ceiling": 133.97,
+   "sim_mean": 102.86,
    "salary": 59900.0,
    "proj": 104.19,
    "players": [
@@ -7218,6 +7464,9 @@
   },
   {
    "n": 83,
+   "submitted": false,
+   "ceiling": 118.54,
+   "sim_mean": 89.53,
    "salary": 59800.0,
    "proj": 91.19,
    "players": [
@@ -7306,6 +7555,9 @@
   },
   {
    "n": 84,
+   "submitted": false,
+   "ceiling": 119.13,
+   "sim_mean": 90.34,
    "salary": 60000.0,
    "proj": 92.98,
    "players": [
@@ -7394,6 +7646,9 @@
   },
   {
    "n": 85,
+   "submitted": false,
+   "ceiling": 129.33,
+   "sim_mean": 98.84,
    "salary": 58500.0,
    "proj": 100.39,
    "players": [
@@ -7482,6 +7737,9 @@
   },
   {
    "n": 86,
+   "submitted": false,
+   "ceiling": 119.04,
+   "sim_mean": 90.75,
    "salary": 58700.0,
    "proj": 92.98,
    "players": [
@@ -7570,6 +7828,9 @@
   },
   {
    "n": 87,
+   "submitted": false,
+   "ceiling": 127.73,
+   "sim_mean": 98.07,
    "salary": 57900.0,
    "proj": 99.45,
    "players": [
@@ -7658,6 +7919,9 @@
   },
   {
    "n": 88,
+   "submitted": false,
+   "ceiling": 121.48,
+   "sim_mean": 91.86,
    "salary": 57600.0,
    "proj": 93.34,
    "players": [
@@ -7746,6 +8010,9 @@
   },
   {
    "n": 89,
+   "submitted": false,
+   "ceiling": 126.88,
+   "sim_mean": 96.4,
    "salary": 57100.0,
    "proj": 98.19,
    "players": [
@@ -7834,6 +8101,9 @@
   },
   {
    "n": 90,
+   "submitted": false,
+   "ceiling": 118.85,
+   "sim_mean": 89.68,
    "salary": 59800.0,
    "proj": 91.29,
    "players": [
@@ -7922,6 +8192,9 @@
   },
   {
    "n": 91,
+   "submitted": false,
+   "ceiling": 122.61,
+   "sim_mean": 93.88,
    "salary": 60000.0,
    "proj": 96.35,
    "players": [
@@ -8010,6 +8283,9 @@
   },
   {
    "n": 92,
+   "submitted": false,
+   "ceiling": 119.85,
+   "sim_mean": 91.11,
    "salary": 59800.0,
    "proj": 92.54,
    "players": [
@@ -8098,6 +8374,9 @@
   },
   {
    "n": 93,
+   "submitted": false,
+   "ceiling": 124.82,
+   "sim_mean": 94.87,
    "salary": 58600.0,
    "proj": 96.35,
    "players": [
@@ -8186,6 +8465,9 @@
   },
   {
    "n": 94,
+   "submitted": false,
+   "ceiling": 116.72,
+   "sim_mean": 88.65,
    "salary": 57500.0,
    "proj": 90.39,
    "players": [
@@ -8274,6 +8556,9 @@
   },
   {
    "n": 95,
+   "submitted": false,
+   "ceiling": 107.84,
+   "sim_mean": 81.27,
    "salary": 54500.0,
    "proj": 83.26,
    "players": [
@@ -8362,6 +8647,9 @@
   },
   {
    "n": 96,
+   "submitted": false,
+   "ceiling": 114.02,
+   "sim_mean": 85.31,
    "salary": 57800.0,
    "proj": 86.99,
    "players": [
@@ -8450,6 +8738,9 @@
   },
   {
    "n": 97,
+   "submitted": false,
+   "ceiling": 124.1,
+   "sim_mean": 94.25,
    "salary": 58500.0,
    "proj": 96.12,
    "players": [
@@ -8538,6 +8829,9 @@
   },
   {
    "n": 98,
+   "submitted": false,
+   "ceiling": 126.45,
+   "sim_mean": 96.17,
    "salary": 59000.0,
    "proj": 99.0,
    "players": [
@@ -8626,6 +8920,9 @@
   },
   {
    "n": 99,
+   "submitted": false,
+   "ceiling": 133.45,
+   "sim_mean": 102.89,
    "salary": 59200.0,
    "proj": 104.49,
    "players": [
@@ -8714,6 +9011,9 @@
   },
   {
    "n": 100,
+   "submitted": false,
+   "ceiling": 119.31,
+   "sim_mean": 90.29,
    "salary": 59500.0,
    "proj": 92.6,
    "players": [
@@ -8802,6 +9102,9 @@
   },
   {
    "n": 101,
+   "submitted": false,
+   "ceiling": 130.98,
+   "sim_mean": 99.89,
    "salary": 58900.0,
    "proj": 101.83,
    "players": [
@@ -8890,6 +9193,9 @@
   },
   {
    "n": 102,
+   "submitted": false,
+   "ceiling": 121.4,
+   "sim_mean": 93.1,
    "salary": 60000.0,
    "proj": 95.93,
    "players": [
@@ -8978,6 +9284,9 @@
   },
   {
    "n": 103,
+   "submitted": false,
+   "ceiling": 118.78,
+   "sim_mean": 90.08,
    "salary": 58400.0,
    "proj": 92.47,
    "players": [
@@ -9066,6 +9375,9 @@
   },
   {
    "n": 104,
+   "submitted": false,
+   "ceiling": 120.87,
+   "sim_mean": 91.78,
    "salary": 58900.0,
    "proj": 93.73,
    "players": [
@@ -9154,6 +9466,9 @@
   },
   {
    "n": 105,
+   "submitted": false,
+   "ceiling": 130.69,
+   "sim_mean": 100.08,
    "salary": 58700.0,
    "proj": 101.52,
    "players": [
@@ -9242,6 +9557,9 @@
   },
   {
    "n": 106,
+   "submitted": false,
+   "ceiling": 133.13,
+   "sim_mean": 102.57,
    "salary": 59800.0,
    "proj": 104.22,
    "players": [
@@ -9330,6 +9648,9 @@
   },
   {
    "n": 107,
+   "submitted": false,
+   "ceiling": 119.67,
+   "sim_mean": 91.55,
    "salary": 59300.0,
    "proj": 93.89,
    "players": [
@@ -9418,6 +9739,9 @@
   },
   {
    "n": 108,
+   "submitted": false,
+   "ceiling": 118.48,
+   "sim_mean": 89.68,
    "salary": 59500.0,
    "proj": 91.22,
    "players": [
@@ -9506,6 +9830,9 @@
   },
   {
    "n": 109,
+   "submitted": false,
+   "ceiling": 118.53,
+   "sim_mean": 90.2,
    "salary": 58600.0,
    "proj": 91.06,
    "players": [
@@ -9594,6 +9921,9 @@
   },
   {
    "n": 110,
+   "submitted": false,
+   "ceiling": 112.51,
+   "sim_mean": 84.8,
    "salary": 55400.0,
    "proj": 86.88,
    "players": [
@@ -9682,6 +10012,9 @@
   },
   {
    "n": 111,
+   "submitted": false,
+   "ceiling": 119.45,
+   "sim_mean": 91.43,
    "salary": 55500.0,
    "proj": 93.59,
    "players": [
@@ -9770,6 +10103,9 @@
   },
   {
    "n": 112,
+   "submitted": false,
+   "ceiling": 120.8,
+   "sim_mean": 91.61,
    "salary": 59900.0,
    "proj": 93.14,
    "players": [
@@ -9858,6 +10194,9 @@
   },
   {
    "n": 113,
+   "submitted": false,
+   "ceiling": 127.65,
+   "sim_mean": 96.67,
    "salary": 59600.0,
    "proj": 98.73,
    "players": [
@@ -9946,6 +10285,9 @@
   },
   {
    "n": 114,
+   "submitted": false,
+   "ceiling": 130.99,
+   "sim_mean": 100.23,
    "salary": 58900.0,
    "proj": 101.93,
    "players": [
@@ -10034,6 +10376,9 @@
   },
   {
    "n": 115,
+   "submitted": false,
+   "ceiling": 132.18,
+   "sim_mean": 101.1,
    "salary": 58700.0,
    "proj": 102.75,
    "players": [
@@ -10122,6 +10467,9 @@
   },
   {
    "n": 116,
+   "submitted": false,
+   "ceiling": 119.16,
+   "sim_mean": 89.57,
    "salary": 55500.0,
    "proj": 90.94,
    "players": [
@@ -10210,6 +10558,9 @@
   },
   {
    "n": 117,
+   "submitted": false,
+   "ceiling": 118.41,
+   "sim_mean": 90.51,
    "salary": 59200.0,
    "proj": 93.03,
    "players": [
@@ -10298,6 +10649,9 @@
   },
   {
    "n": 118,
+   "submitted": false,
+   "ceiling": 110.39,
+   "sim_mean": 84.06,
    "salary": 53000.0,
    "proj": 85.36,
    "players": [
@@ -10386,6 +10740,9 @@
   },
   {
    "n": 119,
+   "submitted": false,
+   "ceiling": 121.08,
+   "sim_mean": 92.35,
    "salary": 58900.0,
    "proj": 94.24,
    "players": [
@@ -10474,6 +10831,9 @@
   },
   {
    "n": 120,
+   "submitted": false,
+   "ceiling": 123.39,
+   "sim_mean": 94.35,
    "salary": 57800.0,
    "proj": 95.45,
    "players": [
@@ -10562,6 +10922,9 @@
   },
   {
    "n": 121,
+   "submitted": false,
+   "ceiling": 120.9,
+   "sim_mean": 91.15,
    "salary": 56500.0,
    "proj": 92.33,
    "players": [
@@ -10650,6 +11013,9 @@
   },
   {
    "n": 122,
+   "submitted": false,
+   "ceiling": 121.55,
+   "sim_mean": 91.41,
    "salary": 57500.0,
    "proj": 92.85,
    "players": [
@@ -10738,6 +11104,9 @@
   },
   {
    "n": 123,
+   "submitted": false,
+   "ceiling": 114.55,
+   "sim_mean": 86.9,
    "salary": 57100.0,
    "proj": 89.19,
    "players": [
@@ -10826,6 +11195,9 @@
   },
   {
    "n": 124,
+   "submitted": false,
+   "ceiling": 127.2,
+   "sim_mean": 96.7,
    "salary": 59300.0,
    "proj": 97.67,
    "players": [
@@ -10914,6 +11286,9 @@
   },
   {
    "n": 125,
+   "submitted": false,
+   "ceiling": 122.4,
+   "sim_mean": 92.94,
    "salary": 58000.0,
    "proj": 94.31,
    "players": [
@@ -11002,6 +11377,9 @@
   },
   {
    "n": 126,
+   "submitted": false,
+   "ceiling": 125.97,
+   "sim_mean": 96.19,
    "salary": 60000.0,
    "proj": 97.64,
    "players": [
@@ -11090,6 +11468,9 @@
   },
   {
    "n": 127,
+   "submitted": false,
+   "ceiling": 130.38,
+   "sim_mean": 99.28,
    "salary": 58000.0,
    "proj": 100.59,
    "players": [
@@ -11178,6 +11559,9 @@
   },
   {
    "n": 128,
+   "submitted": true,
+   "ceiling": 133.88,
+   "sim_mean": 102.83,
    "salary": 59600.0,
    "proj": 104.74,
    "players": [
@@ -11266,6 +11650,9 @@
   },
   {
    "n": 129,
+   "submitted": false,
+   "ceiling": 114.52,
+   "sim_mean": 85.7,
    "salary": 58500.0,
    "proj": 87.55,
    "players": [
@@ -11354,6 +11741,9 @@
   },
   {
    "n": 130,
+   "submitted": false,
+   "ceiling": 133.53,
+   "sim_mean": 101.77,
    "salary": 59500.0,
    "proj": 103.53,
    "players": [
@@ -11442,6 +11832,9 @@
   },
   {
    "n": 131,
+   "submitted": false,
+   "ceiling": 113.81,
+   "sim_mean": 85.62,
    "salary": 57600.0,
    "proj": 87.32,
    "players": [
@@ -11530,6 +11923,9 @@
   },
   {
    "n": 132,
+   "submitted": false,
+   "ceiling": 100.19,
+   "sim_mean": 74.47,
    "salary": 52500.0,
    "proj": 76.73,
    "players": [
@@ -11618,6 +12014,9 @@
   },
   {
    "n": 133,
+   "submitted": false,
+   "ceiling": 124.75,
+   "sim_mean": 95.16,
    "salary": 59200.0,
    "proj": 97.03,
    "players": [
@@ -11706,6 +12105,9 @@
   },
   {
    "n": 134,
+   "submitted": false,
+   "ceiling": 124.61,
+   "sim_mean": 94.96,
    "salary": 58500.0,
    "proj": 96.29,
    "players": [
@@ -11794,6 +12196,9 @@
   },
   {
    "n": 135,
+   "submitted": false,
+   "ceiling": 128.45,
+   "sim_mean": 97.37,
    "salary": 59500.0,
    "proj": 99.31,
    "players": [
@@ -11882,6 +12287,9 @@
   },
   {
    "n": 136,
+   "submitted": false,
+   "ceiling": 114.19,
+   "sim_mean": 86.1,
    "salary": 58000.0,
    "proj": 88.0,
    "players": [
@@ -11970,6 +12378,9 @@
   },
   {
    "n": 137,
+   "submitted": false,
+   "ceiling": 127.11,
+   "sim_mean": 96.6,
    "salary": 57800.0,
    "proj": 98.28,
    "players": [
@@ -12058,6 +12469,9 @@
   },
   {
    "n": 138,
+   "submitted": false,
+   "ceiling": 118.13,
+   "sim_mean": 89.24,
    "salary": 58000.0,
    "proj": 91.69,
    "players": [
@@ -12146,6 +12560,9 @@
   },
   {
    "n": 139,
+   "submitted": true,
+   "ceiling": 135.95,
+   "sim_mean": 104.71,
    "salary": 59500.0,
    "proj": 106.38,
    "players": [
@@ -12234,6 +12651,9 @@
   },
   {
    "n": 140,
+   "submitted": false,
+   "ceiling": 117.69,
+   "sim_mean": 88.8,
    "salary": 58100.0,
    "proj": 91.17,
    "players": [
@@ -12322,6 +12742,9 @@
   },
   {
    "n": 141,
+   "submitted": false,
+   "ceiling": 104.66,
+   "sim_mean": 77.16,
    "salary": 54900.0,
    "proj": 78.4,
    "players": [
@@ -12410,6 +12833,9 @@
   },
   {
    "n": 142,
+   "submitted": false,
+   "ceiling": 130.9,
+   "sim_mean": 100.15,
    "salary": 60000.0,
    "proj": 101.52,
    "players": [
@@ -12498,6 +12924,9 @@
   },
   {
    "n": 143,
+   "submitted": false,
+   "ceiling": 114.84,
+   "sim_mean": 86.43,
    "salary": 59200.0,
    "proj": 88.85,
    "players": [
@@ -12586,6 +13015,9 @@
   },
   {
    "n": 144,
+   "submitted": false,
+   "ceiling": 112.28,
+   "sim_mean": 84.63,
    "salary": 54100.0,
    "proj": 86.65,
    "players": [
@@ -12674,6 +13106,9 @@
   },
   {
    "n": 145,
+   "submitted": false,
+   "ceiling": 114.71,
+   "sim_mean": 85.88,
    "salary": 59600.0,
    "proj": 87.75,
    "players": [
@@ -12762,6 +13197,9 @@
   },
   {
    "n": 146,
+   "submitted": false,
+   "ceiling": 126.42,
+   "sim_mean": 97.09,
    "salary": 59200.0,
    "proj": 98.2,
    "players": [
@@ -12850,6 +13288,9 @@
   },
   {
    "n": 147,
+   "submitted": false,
+   "ceiling": 122.33,
+   "sim_mean": 92.93,
    "salary": 57800.0,
    "proj": 93.93,
    "players": [
@@ -12938,6 +13379,9 @@
   },
   {
    "n": 148,
+   "submitted": false,
+   "ceiling": 107.41,
+   "sim_mean": 79.82,
    "salary": 55800.0,
    "proj": 81.82,
    "players": [
@@ -13026,6 +13470,9 @@
   },
   {
    "n": 149,
+   "submitted": false,
+   "ceiling": 124.21,
+   "sim_mean": 94.78,
    "salary": 59400.0,
    "proj": 96.8,
    "players": [
@@ -13114,6 +13561,9 @@
   },
   {
    "n": 150,
+   "submitted": false,
+   "ceiling": 121.94,
+   "sim_mean": 93.5,
    "salary": 57100.0,
    "proj": 96.09,
    "players": [
