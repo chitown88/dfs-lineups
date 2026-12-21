@@ -2,6 +2,9 @@
  "lineups": [
   {
    "n": 1,
+   "submitted": true,
+   "ceiling": 163.94,
+   "sim_mean": 129.17,
    "salary": 60000.0,
    "proj": 130.64,
    "players": [
@@ -90,26 +93,20 @@
   },
   {
    "n": 2,
-   "salary": 54000.0,
-   "proj": 91.61,
+   "submitted": true,
+   "ceiling": 118.08,
+   "sim_mean": 90.19,
+   "salary": 52500.0,
+   "proj": 91.81,
    "players": [
     {
-     "id": "138000-53729",
-     "name": "Mason Rudolph",
+     "id": "138000-184183",
+     "name": "Shedeur Sanders",
      "pos": "QB",
      "slot": "QB",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 16.29
-    },
-    {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
+     "team": "CLE",
+     "salary": 6900.0,
+     "proj": 16.74
     },
     {
      "id": "138000-39280",
@@ -121,13 +118,22 @@
      "proj": 12.53
     },
     {
-     "id": "138000-73048",
-     "name": "D.K. Metcalf",
+     "id": "138000-167622",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "DEN",
+     "salary": 7300.0,
+     "proj": 14.34
+    },
+    {
+     "id": "138000-183649",
+     "name": "KC Concepcion",
      "pos": "WR",
      "slot": "WR",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 9.65
+     "team": "CLE",
+     "salary": 6000.0,
+     "proj": 9.1
     },
     {
      "id": "138000-89613",
@@ -178,6 +184,9 @@
   },
   {
    "n": 3,
+   "submitted": true,
+   "ceiling": 131.13,
+   "sim_mean": 100.76,
    "salary": 53400.0,
    "proj": 101.97,
    "players": [
@@ -266,17 +275,20 @@
   },
   {
    "n": 4,
-   "salary": 58800.0,
-   "proj": 101.27,
+   "submitted": true,
+   "ceiling": 122.8,
+   "sim_mean": 93.04,
+   "salary": 57500.0,
+   "proj": 95.42,
    "players": [
     {
-     "id": "138000-168356",
-     "name": "Cam Ward",
+     "id": "138000-129315",
+     "name": "Anthony Richardson",
      "pos": "QB",
      "slot": "QB",
-     "team": "TEN",
-     "salary": 7000.0,
-     "proj": 18.37
+     "team": "IND",
+     "salary": 7500.0,
+     "proj": 18.13
     },
     {
      "id": "138000-89675",
@@ -297,13 +309,13 @@
      "proj": 4.5
     },
     {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
+     "id": "138000-102882",
+     "name": "Anthony Gould",
      "pos": "WR",
      "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
+     "team": "IND",
+     "salary": 5400.0,
+     "proj": 6.13
     },
     {
      "id": "138000-86631",
@@ -354,8 +366,11 @@
   },
   {
    "n": 5,
-   "salary": 60000.0,
-   "proj": 118.74,
+   "submitted": true,
+   "ceiling": 147.08,
+   "sim_mean": 115.66,
+   "salary": 58300.0,
+   "proj": 116.82,
    "players": [
     {
      "id": "138000-69017",
@@ -385,15 +400,6 @@
      "proj": 16.15
     },
     {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
-    },
-    {
      "id": "138000-86631",
      "name": "CeeDee Lamb",
      "pos": "WR",
@@ -401,6 +407,15 @@
      "team": "DAL",
      "salary": 8700.0,
      "proj": 15.58
+    },
+    {
+     "id": "138000-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5500.0,
+     "proj": 9.82
     },
     {
      "id": "138000-166916",
@@ -442,8 +457,11 @@
   },
   {
    "n": 6,
-   "salary": 53400.0,
-   "proj": 90.56,
+   "submitted": true,
+   "ceiling": 111.53,
+   "sim_mean": 84.96,
+   "salary": 52600.0,
+   "proj": 86.9,
    "players": [
     {
      "id": "138000-6654",
@@ -464,13 +482,13 @@
      "proj": 13.34
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-137059",
+     "name": "Sean Tucker",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "TB",
+     "salary": 4700.0,
+     "proj": 16.15
     },
     {
      "id": "138000-73048",
@@ -491,13 +509,13 @@
      "proj": 4.56
     },
     {
-     "id": "138000-92976",
-     "name": "Tutu Atwell",
+     "id": "138000-25079",
+     "name": "Stefon Diggs",
      "pos": "WR",
      "slot": "WR",
-     "team": "LAR",
-     "salary": 5600.0,
-     "proj": 4.02
+     "team": "WAS",
+     "salary": 6200.0,
+     "proj": 9.4
     },
     {
      "id": "138000-154124",
@@ -509,13 +527,13 @@
      "proj": 3.22
     },
     {
-     "id": "138000-137059",
-     "name": "Sean Tucker",
-     "pos": "RB",
+     "id": "138000-92976",
+     "name": "Tutu Atwell",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "TB",
-     "salary": 4700.0,
-     "proj": 16.15
+     "team": "LAR",
+     "salary": 5600.0,
+     "proj": 4.02
     },
     {
      "id": "138000-12555",
@@ -530,6 +548,9 @@
   },
   {
    "n": 7,
+   "submitted": true,
+   "ceiling": 146.65,
+   "sim_mean": 114.22,
    "salary": 59500.0,
    "proj": 116.78,
    "players": [
@@ -618,6 +639,9 @@
   },
   {
    "n": 8,
+   "submitted": true,
+   "ceiling": 122.29,
+   "sim_mean": 92.38,
    "salary": 59700.0,
    "proj": 94.34,
    "players": [
@@ -706,6 +730,9 @@
   },
   {
    "n": 9,
+   "submitted": true,
+   "ceiling": 136.58,
+   "sim_mean": 104.76,
    "salary": 59400.0,
    "proj": 107.7,
    "players": [
@@ -794,17 +821,20 @@
   },
   {
    "n": 10,
-   "salary": 57000.0,
-   "proj": 104.52,
+   "submitted": true,
+   "ceiling": 136.78,
+   "sim_mean": 105.59,
+   "salary": 57600.0,
+   "proj": 107.48,
    "players": [
     {
-     "id": "138000-53729",
-     "name": "Mason Rudolph",
+     "id": "138000-6654",
+     "name": "Matthew Stafford",
      "pos": "QB",
      "slot": "QB",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 16.29
+     "team": "LAR",
+     "salary": 7200.0,
+     "proj": 19.25
     },
     {
      "id": "138000-183240",
@@ -882,8 +912,11 @@
   },
   {
    "n": 11,
-   "salary": 59700.0,
-   "proj": 109.68,
+   "submitted": true,
+   "ceiling": 141.81,
+   "sim_mean": 110.76,
+   "salary": 57200.0,
+   "proj": 112.72,
    "players": [
     {
      "id": "138000-6654",
@@ -895,15 +928,6 @@
      "proj": 19.25
     },
     {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
-    },
-    {
      "id": "138000-183240",
      "name": "Cam Skattebo",
      "pos": "RB",
@@ -911,6 +935,15 @@
      "team": "NYG",
      "salary": 6300.0,
      "proj": 12.79
+    },
+    {
+     "id": "138000-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 12.53
     },
     {
      "id": "138000-152655",
@@ -949,27 +982,30 @@
      "proj": 7.47
     },
     {
-     "id": "138000-39280",
-     "name": "Derrick Henry",
+     "id": "138000-137059",
+     "name": "Sean Tucker",
      "pos": "RB",
      "slot": "FLEX",
-     "team": "BAL",
-     "salary": 8200.0,
-     "proj": 12.53
+     "team": "TB",
+     "salary": 4700.0,
+     "proj": 16.15
     },
     {
-     "id": "138000-12525",
-     "name": "Falcons",
+     "id": "138000-12555",
+     "name": "Ravens",
      "pos": "DST",
      "slot": "DEF",
-     "team": "ATL",
-     "salary": 3300.0,
-     "proj": 6.38
+     "team": "BAL",
+     "salary": 4600.0,
+     "proj": 7.31
     }
    ]
   },
   {
    "n": 12,
+   "submitted": true,
+   "ceiling": 116.84,
+   "sim_mean": 88.61,
    "salary": 51500.0,
    "proj": 90.05,
    "players": [
@@ -1058,17 +1094,20 @@
   },
   {
    "n": 13,
-   "salary": 58100.0,
-   "proj": 104.92,
+   "submitted": true,
+   "ceiling": 138.99,
+   "sim_mean": 108.18,
+   "salary": 59700.0,
+   "proj": 109.6,
    "players": [
     {
-     "id": "138000-168356",
-     "name": "Cam Ward",
+     "id": "138000-31716",
+     "name": "Dak Prescott",
      "pos": "QB",
      "slot": "QB",
-     "team": "TEN",
-     "salary": 7000.0,
-     "proj": 18.37
+     "team": "DAL",
+     "salary": 8200.0,
+     "proj": 20.89
     },
     {
      "id": "138000-112057",
@@ -1080,22 +1119,13 @@
      "proj": 13.13
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-89675",
+     "name": "Jonathan Taylor",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
-    },
-    {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
+     "team": "IND",
+     "salary": 8300.0,
+     "proj": 15.99
     },
     {
      "id": "138000-169776",
@@ -1116,6 +1146,15 @@
      "proj": 9.65
     },
     {
+     "id": "138000-110246",
+     "name": "George Pickens",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "DAL",
+     "salary": 7000.0,
+     "proj": 12.6
+    },
+    {
      "id": "138000-48116",
      "name": "Jonnu Smith",
      "pos": "TE",
@@ -1125,13 +1164,13 @@
      "proj": 7.61
     },
     {
-     "id": "138000-183649",
-     "name": "KC Concepcion",
-     "pos": "WR",
+     "id": "138000-137530",
+     "name": "Tyler Warren",
+     "pos": "TE",
      "slot": "FLEX",
-     "team": "CLE",
-     "salary": 6000.0,
-     "proj": 9.1
+     "team": "IND",
+     "salary": 5300.0,
+     "proj": 7.47
     },
     {
      "id": "138000-12533",
@@ -1146,8 +1185,11 @@
   },
   {
    "n": 14,
-   "salary": 55500.0,
-   "proj": 109.42,
+   "submitted": true,
+   "ceiling": 141.55,
+   "sim_mean": 110.72,
+   "salary": 56800.0,
+   "proj": 112.35,
    "players": [
     {
      "id": "138000-168356",
@@ -1168,13 +1210,13 @@
      "proj": 12.41
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-89675",
+     "name": "Jonathan Taylor",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "IND",
+     "salary": 8300.0,
+     "proj": 15.99
     },
     {
      "id": "138000-169776",
@@ -1234,17 +1276,29 @@
   },
   {
    "n": 15,
-   "salary": 58000.0,
-   "proj": 101.01,
+   "submitted": true,
+   "ceiling": 137.56,
+   "sim_mean": 106.53,
+   "salary": 60000.0,
+   "proj": 108.29,
    "players": [
     {
-     "id": "138000-53729",
-     "name": "Mason Rudolph",
+     "id": "138000-69017",
+     "name": "Jordan Love",
      "pos": "QB",
      "slot": "QB",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 16.29
+     "team": "GB",
+     "salary": 8000.0,
+     "proj": 21.25
+    },
+    {
+     "id": "138000-183240",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYG",
+     "salary": 6300.0,
+     "proj": 12.79
     },
     {
      "id": "138000-93541",
@@ -1256,24 +1310,6 @@
      "proj": 14.7
     },
     {
-     "id": "138000-167622",
-     "name": "Jonah Coleman",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "DEN",
-     "salary": 7300.0,
-     "proj": 14.34
-    },
-    {
-     "id": "138000-73048",
-     "name": "D.K. Metcalf",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 9.65
-    },
-    {
      "id": "138000-152593",
      "name": "Harrison Wallace",
      "pos": "WR",
@@ -1281,6 +1317,15 @@
      "team": "ARI",
      "salary": 5800.0,
      "proj": 9.98
+    },
+    {
+     "id": "138000-166916",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "GB",
+     "salary": 7900.0,
+     "proj": 12.24
     },
     {
      "id": "138000-137516",
@@ -1301,13 +1346,13 @@
      "proj": 4.1
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-167622",
+     "name": "Jonah Coleman",
      "pos": "RB",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "DEN",
+     "salary": 7300.0,
+     "proj": 14.34
     },
     {
      "id": "138000-12547",
@@ -1322,6 +1367,9 @@
   },
   {
    "n": 16,
+   "submitted": true,
+   "ceiling": 134.01,
+   "sim_mean": 103.48,
    "salary": 59400.0,
    "proj": 104.96,
    "players": [
@@ -1410,8 +1458,11 @@
   },
   {
    "n": 17,
-   "salary": 57500.0,
-   "proj": 108.54,
+   "submitted": true,
+   "ceiling": 139.23,
+   "sim_mean": 107.68,
+   "salary": 57300.0,
+   "proj": 109.62,
    "players": [
     {
      "id": "138000-6654",
@@ -1441,15 +1492,6 @@
      "proj": 14.85
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
-    },
-    {
      "id": "138000-183649",
      "name": "KC Concepcion",
      "pos": "WR",
@@ -1468,6 +1510,15 @@
      "proj": 13.12
     },
     {
+     "id": "138000-129291",
+     "name": "Tank Dell",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "HOU",
+     "salary": 5400.0,
+     "proj": 6.82
+    },
+    {
      "id": "138000-172699",
      "name": "Harold Fannin",
      "pos": "TE",
@@ -1477,13 +1528,13 @@
      "proj": 7.87
     },
     {
-     "id": "138000-129291",
-     "name": "Tank Dell",
+     "id": "138000-89981",
+     "name": "Tee Higgins",
      "pos": "WR",
      "slot": "FLEX",
-     "team": "HOU",
-     "salary": 5400.0,
-     "proj": 6.82
+     "team": "CIN",
+     "salary": 7100.0,
+     "proj": 11.5
     },
     {
      "id": "138000-12552",
@@ -1498,6 +1549,9 @@
   },
   {
    "n": 18,
+   "submitted": true,
+   "ceiling": 123.7,
+   "sim_mean": 92.94,
    "salary": 54300.0,
    "proj": 95.21,
    "players": [
@@ -1586,6 +1640,9 @@
   },
   {
    "n": 19,
+   "submitted": true,
+   "ceiling": 117.95,
+   "sim_mean": 89.41,
    "salary": 54900.0,
    "proj": 91.62,
    "players": [
@@ -1674,6 +1731,9 @@
   },
   {
    "n": 20,
+   "submitted": true,
+   "ceiling": 129.3,
+   "sim_mean": 99.66,
    "salary": 55900.0,
    "proj": 102.09,
    "players": [
@@ -1762,6 +1822,9 @@
   },
   {
    "n": 21,
+   "submitted": true,
+   "ceiling": 140.96,
+   "sim_mean": 108.71,
    "salary": 59800.0,
    "proj": 110.14,
    "players": [
@@ -1850,6 +1913,9 @@
   },
   {
    "n": 22,
+   "submitted": true,
+   "ceiling": 127.48,
+   "sim_mean": 98.34,
    "salary": 53200.0,
    "proj": 99.96,
    "players": [
@@ -1938,17 +2004,20 @@
   },
   {
    "n": 23,
-   "salary": 57600.0,
-   "proj": 113.74,
+   "submitted": true,
+   "ceiling": 147.44,
+   "sim_mean": 114.59,
+   "salary": 57000.0,
+   "proj": 115.92,
    "players": [
     {
-     "id": "138000-53729",
-     "name": "Mason Rudolph",
+     "id": "138000-26483",
+     "name": "Geno Smith",
      "pos": "QB",
      "slot": "QB",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 16.29
+     "team": "NYJ",
+     "salary": 6800.0,
+     "proj": 17.58
     },
     {
      "id": "138000-103064",
@@ -1969,13 +2038,13 @@
      "proj": 18.12
     },
     {
-     "id": "138000-73048",
-     "name": "D.K. Metcalf",
+     "id": "138000-152655",
+     "name": "Emeka Egbuka",
      "pos": "WR",
      "slot": "WR",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 9.65
+     "team": "TB",
+     "salary": 5800.0,
+     "proj": 10.54
     },
     {
      "id": "138000-103564",
@@ -2026,6 +2095,9 @@
   },
   {
    "n": 24,
+   "submitted": true,
+   "ceiling": 119.57,
+   "sim_mean": 90.98,
    "salary": 55400.0,
    "proj": 92.5,
    "players": [
@@ -2114,17 +2186,20 @@
   },
   {
    "n": 25,
-   "salary": 59600.0,
-   "proj": 103.7,
+   "submitted": true,
+   "ceiling": 122.1,
+   "sim_mean": 92.6,
+   "salary": 58000.0,
+   "proj": 94.77,
    "players": [
     {
-     "id": "138000-53729",
-     "name": "Mason Rudolph",
+     "id": "138000-102785",
+     "name": "Jayden Daniels",
      "pos": "QB",
      "slot": "QB",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 16.29
+     "team": "WAS",
+     "salary": 7900.0,
+     "proj": 17.6
     },
     {
      "id": "138000-87467",
@@ -2154,15 +2229,6 @@
      "proj": 15.58
     },
     {
-     "id": "138000-167636",
-     "name": "Germie Bernard",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "PIT",
-     "salary": 5700.0,
-     "proj": 7.95
-    },
-    {
      "id": "138000-166916",
      "name": "Matthew Golden",
      "pos": "WR",
@@ -2170,6 +2236,15 @@
      "team": "GB",
      "salary": 7900.0,
      "proj": 12.24
+    },
+    {
+     "id": "138000-120642",
+     "name": "Savion Williams",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "GB",
+     "salary": 5300.0,
+     "proj": 5.23
     },
     {
      "id": "138000-91931",
@@ -2181,13 +2256,13 @@
      "proj": 5.69
     },
     {
-     "id": "138000-63759",
-     "name": "Tony Pollard",
-     "pos": "RB",
+     "id": "138000-110259",
+     "name": "Treylon Burks",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "TEN",
-     "salary": 7600.0,
-     "proj": 14.85
+     "team": "WAS",
+     "salary": 5100.0,
+     "proj": 7.33
     },
     {
      "id": "138000-12556",
@@ -2202,6 +2277,9 @@
   },
   {
    "n": 26,
+   "submitted": true,
+   "ceiling": 128.61,
+   "sim_mean": 98.77,
    "salary": 51300.0,
    "proj": 100.82,
    "players": [
@@ -2290,6 +2368,9 @@
   },
   {
    "n": 27,
+   "submitted": true,
+   "ceiling": 115.13,
+   "sim_mean": 85.23,
    "salary": 53400.0,
    "proj": 86.74,
    "players": [
@@ -2378,6 +2459,9 @@
   },
   {
    "n": 28,
+   "submitted": true,
+   "ceiling": 145.43,
+   "sim_mean": 111.2,
    "salary": 58100.0,
    "proj": 112.86,
    "players": [
@@ -2466,8 +2550,11 @@
   },
   {
    "n": 29,
-   "salary": 58300.0,
-   "proj": 109.73,
+   "submitted": true,
+   "ceiling": 137.03,
+   "sim_mean": 106.12,
+   "salary": 57300.0,
+   "proj": 107.32,
    "players": [
     {
      "id": "138000-63336",
@@ -2488,13 +2575,13 @@
      "proj": 13.13
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-63759",
+     "name": "Tony Pollard",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "TEN",
+     "salary": 7600.0,
+     "proj": 14.85
     },
     {
      "id": "138000-152655",
@@ -2533,13 +2620,13 @@
      "proj": 8.98
     },
     {
-     "id": "138000-63759",
-     "name": "Tony Pollard",
+     "id": "138000-89956",
+     "name": "Travis Etienne",
      "pos": "RB",
      "slot": "FLEX",
-     "team": "TEN",
-     "salary": 7600.0,
-     "proj": 14.85
+     "team": "NO",
+     "salary": 6000.0,
+     "proj": 10.65
     },
     {
      "id": "138000-12552",
@@ -2554,6 +2641,9 @@
   },
   {
    "n": 30,
+   "submitted": true,
+   "ceiling": 132.52,
+   "sim_mean": 102.38,
    "salary": 59900.0,
    "proj": 104.33,
    "players": [
@@ -2642,17 +2732,20 @@
   },
   {
    "n": 31,
-   "salary": 58300.0,
-   "proj": 106.31,
+   "submitted": true,
+   "ceiling": 131.88,
+   "sim_mean": 100.64,
+   "salary": 59100.0,
+   "proj": 102.9,
    "players": [
     {
-     "id": "138000-168356",
-     "name": "Cam Ward",
+     "id": "138000-111557",
+     "name": "Spencer Rattler",
      "pos": "QB",
      "slot": "QB",
-     "team": "TEN",
-     "salary": 7000.0,
-     "proj": 18.37
+     "team": "NO",
+     "salary": 6900.0,
+     "proj": 16.94
     },
     {
      "id": "138000-112057",
@@ -2673,15 +2766,6 @@
      "proj": 12.61
     },
     {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
-    },
-    {
      "id": "138000-86631",
      "name": "CeeDee Lamb",
      "pos": "WR",
@@ -2689,6 +2773,15 @@
      "team": "DAL",
      "salary": 8700.0,
      "proj": 15.58
+    },
+    {
+     "id": "138000-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8100.0,
+     "proj": 9.76
     },
     {
      "id": "138000-110246",
@@ -2730,6 +2823,9 @@
   },
   {
    "n": 32,
+   "submitted": true,
+   "ceiling": 140.3,
+   "sim_mean": 108.54,
    "salary": 56500.0,
    "proj": 110.91,
    "players": [
@@ -2818,8 +2914,11 @@
   },
   {
    "n": 33,
-   "salary": 57700.0,
-   "proj": 102.01,
+   "submitted": true,
+   "ceiling": 137.81,
+   "sim_mean": 105.22,
+   "salary": 58800.0,
+   "proj": 107.06,
    "players": [
     {
      "id": "138000-129315",
@@ -2831,22 +2930,22 @@
      "proj": 18.13
     },
     {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
+     "id": "138000-87467",
+     "name": "Chuba Hubbard",
      "pos": "RB",
      "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
+     "team": "CAR",
+     "salary": 8600.0,
+     "proj": 18.12
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-93541",
+     "name": "Javonte Williams",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "DAL",
+     "salary": 8100.0,
+     "proj": 14.7
     },
     {
      "id": "138000-104012",
@@ -2906,8 +3005,11 @@
   },
   {
    "n": 34,
-   "salary": 59900.0,
-   "proj": 109.33,
+   "submitted": true,
+   "ceiling": 134.0,
+   "sim_mean": 102.87,
+   "salary": 59500.0,
+   "proj": 105.05,
    "players": [
     {
      "id": "138000-31716",
@@ -2919,15 +3021,6 @@
      "proj": 20.89
     },
     {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
-    },
-    {
      "id": "138000-63759",
      "name": "Tony Pollard",
      "pos": "RB",
@@ -2935,6 +3028,15 @@
      "team": "TEN",
      "salary": 7600.0,
      "proj": 14.85
+    },
+    {
+     "id": "138000-138774",
+     "name": "Woody Marks",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "HOU",
+     "salary": 5900.0,
+     "proj": 12.61
     },
     {
      "id": "138000-104012",
@@ -2946,6 +3048,15 @@
      "proj": 4.61
     },
     {
+     "id": "138000-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8100.0,
+     "proj": 9.76
+    },
+    {
      "id": "138000-103564",
      "name": "Garrett Wilson",
      "pos": "WR",
@@ -2953,15 +3064,6 @@
      "team": "NYJ",
      "salary": 6700.0,
      "proj": 12.18
-    },
-    {
-     "id": "138000-110246",
-     "name": "George Pickens",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "DAL",
-     "salary": 7000.0,
-     "proj": 12.6
     },
     {
      "id": "138000-91750",
@@ -2973,13 +3075,13 @@
      "proj": 9.96
     },
     {
-     "id": "138000-138774",
-     "name": "Woody Marks",
-     "pos": "RB",
+     "id": "138000-110246",
+     "name": "George Pickens",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "HOU",
-     "salary": 5900.0,
-     "proj": 12.61
+     "team": "DAL",
+     "salary": 7000.0,
+     "proj": 12.6
     },
     {
      "id": "138000-12556",
@@ -2994,6 +3096,9 @@
   },
   {
    "n": 35,
+   "submitted": true,
+   "ceiling": 141.21,
+   "sim_mean": 110.52,
    "salary": 60000.0,
    "proj": 112.12,
    "players": [
@@ -3082,6 +3187,9 @@
   },
   {
    "n": 36,
+   "submitted": true,
+   "ceiling": 130.91,
+   "sim_mean": 100.36,
    "salary": 57300.0,
    "proj": 101.74,
    "players": [
@@ -3170,6 +3278,9 @@
   },
   {
    "n": 37,
+   "submitted": true,
+   "ceiling": 133.11,
+   "sim_mean": 102.28,
    "salary": 59200.0,
    "proj": 104.28,
    "players": [
@@ -3258,6 +3369,9 @@
   },
   {
    "n": 38,
+   "submitted": true,
+   "ceiling": 121.74,
+   "sim_mean": 94.06,
    "salary": 53700.0,
    "proj": 96.57,
    "players": [
@@ -3346,6 +3460,9 @@
   },
   {
    "n": 39,
+   "submitted": true,
+   "ceiling": 125.84,
+   "sim_mean": 93.79,
    "salary": 53400.0,
    "proj": 96.15,
    "players": [
@@ -3434,6 +3551,9 @@
   },
   {
    "n": 40,
+   "submitted": true,
+   "ceiling": 136.02,
+   "sim_mean": 105.47,
    "salary": 54700.0,
    "proj": 107.56,
    "players": [
@@ -3522,26 +3642,20 @@
   },
   {
    "n": 41,
-   "salary": 59100.0,
-   "proj": 113.07,
+   "submitted": true,
+   "ceiling": 145.6,
+   "sim_mean": 112.58,
+   "salary": 59800.0,
+   "proj": 114.85,
    "players": [
     {
-     "id": "138000-119606",
-     "name": "Bryce Young",
+     "id": "138000-31716",
+     "name": "Dak Prescott",
      "pos": "QB",
      "slot": "QB",
-     "team": "CAR",
-     "salary": 7400.0,
-     "proj": 19.73
-    },
-    {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
+     "team": "DAL",
+     "salary": 8200.0,
+     "proj": 20.89
     },
     {
      "id": "138000-87467",
@@ -3553,6 +3667,15 @@
      "proj": 18.12
     },
     {
+     "id": "138000-138774",
+     "name": "Woody Marks",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "HOU",
+     "salary": 5900.0,
+     "proj": 12.61
+    },
+    {
      "id": "138000-172647",
      "name": "Caleb Douglas",
      "pos": "WR",
@@ -3560,6 +3683,15 @@
      "team": "MIA",
      "salary": 5900.0,
      "proj": 9.1
+    },
+    {
+     "id": "138000-86631",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "DAL",
+     "salary": 8700.0,
+     "proj": 15.58
     },
     {
      "id": "138000-103564",
@@ -3571,15 +3703,6 @@
      "proj": 12.18
     },
     {
-     "id": "138000-201547",
-     "name": "Jalen Coker",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "CAR",
-     "salary": 6100.0,
-     "proj": 11.86
-    },
-    {
      "id": "138000-86244",
      "name": "Pat Freiermuth",
      "pos": "TE",
@@ -3589,29 +3712,32 @@
      "proj": 5.78
     },
     {
-     "id": "138000-138774",
-     "name": "Woody Marks",
-     "pos": "RB",
+     "id": "138000-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "HOU",
-     "salary": 5900.0,
-     "proj": 12.61
+     "team": "CAR",
+     "salary": 6100.0,
+     "proj": 11.86
     },
     {
-     "id": "138000-12533",
-     "name": "Packers",
+     "id": "138000-12544",
+     "name": "Jets",
      "pos": "DST",
      "slot": "DEF",
-     "team": "GB",
-     "salary": 5000.0,
-     "proj": 9.65
+     "team": "NYJ",
+     "salary": 4700.0,
+     "proj": 8.73
     }
    ]
   },
   {
    "n": 42,
-   "salary": 57200.0,
-   "proj": 105.36,
+   "submitted": true,
+   "ceiling": 134.5,
+   "sim_mean": 102.65,
+   "salary": 56500.0,
+   "proj": 105.09,
    "players": [
     {
      "id": "138000-129315",
@@ -3623,6 +3749,15 @@
      "proj": 18.13
     },
     {
+     "id": "138000-183240",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYG",
+     "salary": 6300.0,
+     "proj": 12.79
+    },
+    {
      "id": "138000-167622",
      "name": "Jonah Coleman",
      "pos": "RB",
@@ -3630,15 +3765,6 @@
      "team": "DEN",
      "salary": 7300.0,
      "proj": 14.34
-    },
-    {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
     },
     {
      "id": "138000-152655",
@@ -3698,6 +3824,9 @@
   },
   {
    "n": 43,
+   "submitted": true,
+   "ceiling": 141.04,
+   "sim_mean": 107.0,
    "salary": 57100.0,
    "proj": 109.61,
    "players": [
@@ -3786,6 +3915,9 @@
   },
   {
    "n": 44,
+   "submitted": true,
+   "ceiling": 128.09,
+   "sim_mean": 96.88,
    "salary": 52200.0,
    "proj": 98.94,
    "players": [
@@ -3874,6 +4006,9 @@
   },
   {
    "n": 45,
+   "submitted": true,
+   "ceiling": 121.94,
+   "sim_mean": 92.35,
    "salary": 57300.0,
    "proj": 94.23,
    "players": [
@@ -3962,8 +4097,11 @@
   },
   {
    "n": 46,
+   "submitted": true,
+   "ceiling": 130.77,
+   "sim_mean": 100.0,
    "salary": 59800.0,
-   "proj": 104.3,
+   "proj": 102.25,
    "players": [
     {
      "id": "138000-129471",
@@ -3993,13 +4131,22 @@
      "proj": 14.34
     },
     {
-     "id": "138000-137516",
-     "name": "Parker Washington",
+     "id": "138000-91419",
+     "name": "Nico Collins",
      "pos": "WR",
      "slot": "WR",
-     "team": "JAX",
-     "salary": 6800.0,
-     "proj": 9.72
+     "team": "HOU",
+     "salary": 7600.0,
+     "proj": 11.33
+    },
+    {
+     "id": "138000-25079",
+     "name": "Stefon Diggs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "WAS",
+     "salary": 6200.0,
+     "proj": 9.4
     },
     {
      "id": "138000-119788",
@@ -4011,15 +4158,6 @@
      "proj": 8.77
     },
     {
-     "id": "138000-112295",
-     "name": "Zay Flowers",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "BAL",
-     "salary": 7800.0,
-     "proj": 9.62
-    },
-    {
      "id": "138000-91750",
      "name": "Trey McBride",
      "pos": "TE",
@@ -4029,13 +4167,13 @@
      "proj": 9.96
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
+     "id": "138000-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 9.62
     },
     {
      "id": "138000-12543",
@@ -4050,6 +4188,9 @@
   },
   {
    "n": 47,
+   "submitted": true,
+   "ceiling": 119.82,
+   "sim_mean": 91.54,
    "salary": 54700.0,
    "proj": 93.83,
    "players": [
@@ -4138,6 +4279,9 @@
   },
   {
    "n": 48,
+   "submitted": true,
+   "ceiling": 121.67,
+   "sim_mean": 93.47,
    "salary": 57100.0,
    "proj": 96.13,
    "players": [
@@ -4226,6 +4370,9 @@
   },
   {
    "n": 49,
+   "submitted": true,
+   "ceiling": 134.19,
+   "sim_mean": 103.67,
    "salary": 56600.0,
    "proj": 105.32,
    "players": [
@@ -4314,6 +4461,9 @@
   },
   {
    "n": 50,
+   "submitted": true,
+   "ceiling": 147.65,
+   "sim_mean": 113.75,
    "salary": 59600.0,
    "proj": 115.1,
    "players": [
@@ -4402,8 +4552,11 @@
   },
   {
    "n": 51,
-   "salary": 53500.0,
-   "proj": 89.31,
+   "submitted": true,
+   "ceiling": 107.92,
+   "sim_mean": 81.09,
+   "salary": 51000.0,
+   "proj": 83.22,
    "players": [
     {
      "id": "138000-41535",
@@ -4424,22 +4577,13 @@
      "proj": 8.12
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-160620",
+     "name": "Bhayshul Tuten",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
-    },
-    {
-     "id": "138000-112745",
-     "name": "Drake London",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
+     "team": "JAX",
+     "salary": 6700.0,
+     "proj": 12.29
     },
     {
      "id": "138000-152655",
@@ -4458,6 +4602,15 @@
      "team": "CLE",
      "salary": 5300.0,
      "proj": 4.88
+    },
+    {
+     "id": "138000-171332",
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 5100.0,
+     "proj": 5.1
     },
     {
      "id": "138000-172699",
@@ -4490,6 +4643,9 @@
   },
   {
    "n": 52,
+   "submitted": true,
+   "ceiling": 150.35,
+   "sim_mean": 117.74,
    "salary": 57300.0,
    "proj": 118.89,
    "players": [
@@ -4578,6 +4734,9 @@
   },
   {
    "n": 53,
+   "submitted": true,
+   "ceiling": 140.22,
+   "sim_mean": 109.11,
    "salary": 59700.0,
    "proj": 110.36,
    "players": [
@@ -4666,6 +4825,9 @@
   },
   {
    "n": 54,
+   "submitted": true,
+   "ceiling": 131.51,
+   "sim_mean": 100.83,
    "salary": 55500.0,
    "proj": 102.69,
    "players": [
@@ -4754,17 +4916,20 @@
   },
   {
    "n": 55,
-   "salary": 57900.0,
-   "proj": 102.39,
+   "submitted": true,
+   "ceiling": 123.63,
+   "sim_mean": 95.19,
+   "salary": 56300.0,
+   "proj": 96.85,
    "players": [
     {
-     "id": "138000-41535",
-     "name": "Baker Mayfield",
+     "id": "138000-129315",
+     "name": "Anthony Richardson",
      "pos": "QB",
      "slot": "QB",
-     "team": "TB",
-     "salary": 7300.0,
-     "proj": 18.06
+     "team": "IND",
+     "salary": 7500.0,
+     "proj": 18.13
     },
     {
      "id": "138000-87467",
@@ -4785,13 +4950,13 @@
      "proj": 12.53
     },
     {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
+     "id": "138000-102882",
+     "name": "Anthony Gould",
      "pos": "WR",
      "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
+     "team": "IND",
+     "salary": 5400.0,
+     "proj": 6.13
     },
     {
      "id": "138000-152655",
@@ -4842,6 +5007,9 @@
   },
   {
    "n": 56,
+   "submitted": true,
+   "ceiling": 133.47,
+   "sim_mean": 102.1,
    "salary": 53800.0,
    "proj": 104.34,
    "players": [
@@ -4930,6 +5098,9 @@
   },
   {
    "n": 57,
+   "submitted": true,
+   "ceiling": 127.5,
+   "sim_mean": 96.77,
    "salary": 59300.0,
    "proj": 99.22,
    "players": [
@@ -5018,6 +5189,9 @@
   },
   {
    "n": 58,
+   "submitted": true,
+   "ceiling": 125.31,
+   "sim_mean": 94.2,
    "salary": 56300.0,
    "proj": 96.67,
    "players": [
@@ -5106,8 +5280,11 @@
   },
   {
    "n": 59,
-   "salary": 59200.0,
-   "proj": 109.1,
+   "submitted": true,
+   "ceiling": 141.49,
+   "sim_mean": 108.95,
+   "salary": 58800.0,
+   "proj": 111.13,
    "players": [
     {
      "id": "138000-6654",
@@ -5119,6 +5296,15 @@
      "proj": 19.25
     },
     {
+     "id": "138000-93541",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "DAL",
+     "salary": 8100.0,
+     "proj": 14.7
+    },
+    {
      "id": "138000-112057",
      "name": "Jaylen Warren",
      "pos": "RB",
@@ -5126,24 +5312,6 @@
      "team": "PIT",
      "salary": 7200.0,
      "proj": 13.13
-    },
-    {
-     "id": "138000-138774",
-     "name": "Woody Marks",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "HOU",
-     "salary": 5900.0,
-     "proj": 12.61
-    },
-    {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
     },
     {
      "id": "138000-110246",
@@ -5164,6 +5332,15 @@
      "proj": 13.56
     },
     {
+     "id": "138000-154000",
+     "name": "Konata Mumpfield",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAR",
+     "salary": 5900.0,
+     "proj": 13.12
+    },
+    {
      "id": "138000-86244",
      "name": "Pat Freiermuth",
      "pos": "TE",
@@ -5173,27 +5350,30 @@
      "proj": 5.78
     },
     {
-     "id": "138000-154000",
-     "name": "Konata Mumpfield",
-     "pos": "WR",
+     "id": "138000-138774",
+     "name": "Woody Marks",
+     "pos": "RB",
      "slot": "FLEX",
-     "team": "LAR",
+     "team": "HOU",
      "salary": 5900.0,
-     "proj": 13.12
+     "proj": 12.61
     },
     {
-     "id": "138000-12555",
-     "name": "Ravens",
+     "id": "138000-12525",
+     "name": "Falcons",
      "pos": "DST",
      "slot": "DEF",
-     "team": "BAL",
-     "salary": 4600.0,
-     "proj": 7.31
+     "team": "ATL",
+     "salary": 3300.0,
+     "proj": 6.38
     }
    ]
   },
   {
    "n": 60,
+   "submitted": true,
+   "ceiling": 130.85,
+   "sim_mean": 101.14,
    "salary": 59700.0,
    "proj": 103.64,
    "players": [
@@ -5282,6 +5462,9 @@
   },
   {
    "n": 61,
+   "submitted": true,
+   "ceiling": 124.84,
+   "sim_mean": 96.24,
    "salary": 56700.0,
    "proj": 98.68,
    "players": [
@@ -5370,35 +5553,38 @@
   },
   {
    "n": 62,
-   "salary": 59000.0,
-   "proj": 101.92,
+   "submitted": true,
+   "ceiling": 134.63,
+   "sim_mean": 104.35,
+   "salary": 59200.0,
+   "proj": 106.5,
    "players": [
     {
-     "id": "138000-14225",
-     "name": "Andy Dalton",
+     "id": "138000-69017",
+     "name": "Jordan Love",
      "pos": "QB",
      "slot": "QB",
-     "team": "ATL",
-     "salary": 6700.0,
-     "proj": 13.74
-    },
-    {
-     "id": "138000-89493",
-     "name": "Chase Brown",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
-    },
-    {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "slot": "RB",
      "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "salary": 8000.0,
+     "proj": 21.25
+    },
+    {
+     "id": "138000-167622",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "DEN",
+     "salary": 7300.0,
+     "proj": 14.34
+    },
+    {
+     "id": "138000-89675",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "IND",
+     "salary": 8300.0,
+     "proj": 15.99
     },
     {
      "id": "138000-169776",
@@ -5410,13 +5596,13 @@
      "proj": 12.61
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
+     "id": "138000-103511",
+     "name": "Devaughn Vele",
      "pos": "WR",
      "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 5.86
     },
     {
      "id": "138000-172861",
@@ -5437,13 +5623,13 @@
      "proj": 8.98
     },
     {
-     "id": "138000-166916",
-     "name": "Matthew Golden",
+     "id": "138000-151761",
+     "name": "Malik Nabers",
      "pos": "WR",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7900.0,
-     "proj": 12.24
+     "team": "NYG",
+     "salary": 6900.0,
+     "proj": 10.33
     },
     {
      "id": "138000-12552",
@@ -5458,8 +5644,11 @@
   },
   {
    "n": 63,
-   "salary": 54500.0,
-   "proj": 101.71,
+   "submitted": true,
+   "ceiling": 128.92,
+   "sim_mean": 99.28,
+   "salary": 55300.0,
+   "proj": 101.99,
    "players": [
     {
      "id": "138000-129315",
@@ -5471,6 +5660,15 @@
      "proj": 18.13
     },
     {
+     "id": "138000-137967",
+     "name": "Blake Corum",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAR",
+     "salary": 7800.0,
+     "proj": 13.34
+    },
+    {
      "id": "138000-112057",
      "name": "Jaylen Warren",
      "pos": "RB",
@@ -5478,15 +5676,6 @@
      "team": "PIT",
      "salary": 7200.0,
      "proj": 13.13
-    },
-    {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
     },
     {
      "id": "138000-152593",
@@ -5546,8 +5735,11 @@
   },
   {
    "n": 64,
-   "salary": 59200.0,
-   "proj": 107.1,
+   "submitted": true,
+   "ceiling": 131.6,
+   "sim_mean": 101.17,
+   "salary": 60000.0,
+   "proj": 103.66,
    "players": [
     {
      "id": "138000-63336",
@@ -5613,13 +5805,13 @@
      "proj": 9.96
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
+     "id": "138000-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 9.62
     },
     {
      "id": "138000-12531",
@@ -5634,6 +5826,9 @@
   },
   {
    "n": 65,
+   "submitted": true,
+   "ceiling": 119.14,
+   "sim_mean": 90.62,
    "salary": 52500.0,
    "proj": 91.72,
    "players": [
@@ -5722,6 +5917,9 @@
   },
   {
    "n": 66,
+   "submitted": true,
+   "ceiling": 138.54,
+   "sim_mean": 107.09,
    "salary": 58200.0,
    "proj": 108.91,
    "players": [
@@ -5810,8 +6008,11 @@
   },
   {
    "n": 67,
-   "salary": 55900.0,
-   "proj": 102.78,
+   "submitted": true,
+   "ceiling": 131.54,
+   "sim_mean": 101.21,
+   "salary": 56900.0,
+   "proj": 103.75,
    "players": [
     {
      "id": "138000-41535",
@@ -5832,13 +6033,13 @@
      "proj": 12.29
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-93541",
+     "name": "Javonte Williams",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "DAL",
+     "salary": 8100.0,
+     "proj": 14.7
     },
     {
      "id": "138000-152655",
@@ -5898,8 +6099,11 @@
   },
   {
    "n": 68,
-   "salary": 60000.0,
-   "proj": 106.37,
+   "submitted": true,
+   "ceiling": 140.71,
+   "sim_mean": 108.79,
+   "salary": 58700.0,
+   "proj": 110.43,
    "players": [
     {
      "id": "138000-69017",
@@ -5920,13 +6124,13 @@
      "proj": 12.29
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-93541",
+     "name": "Javonte Williams",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "DAL",
+     "salary": 8100.0,
+     "proj": 14.7
     },
     {
      "id": "138000-85798",
@@ -5965,13 +6169,13 @@
      "proj": 7.22
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-137059",
+     "name": "Sean Tucker",
      "pos": "RB",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "TB",
+     "salary": 4700.0,
+     "proj": 16.15
     },
     {
      "id": "138000-12547",
@@ -5986,8 +6190,11 @@
   },
   {
    "n": 69,
-   "salary": 56900.0,
-   "proj": 102.12,
+   "submitted": true,
+   "ceiling": 132.7,
+   "sim_mean": 101.26,
+   "salary": 57900.0,
+   "proj": 103.09,
    "players": [
     {
      "id": "138000-63336",
@@ -5999,13 +6206,13 @@
      "proj": 23.58
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-93541",
+     "name": "Javonte Williams",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "DAL",
+     "salary": 8100.0,
+     "proj": 14.7
     },
     {
      "id": "138000-104433",
@@ -6074,6 +6281,9 @@
   },
   {
    "n": 70,
+   "submitted": true,
+   "ceiling": 109.66,
+   "sim_mean": 82.92,
    "salary": 52700.0,
    "proj": 85.05,
    "players": [
@@ -6162,8 +6372,11 @@
   },
   {
    "n": 71,
-   "salary": 55700.0,
-   "proj": 95.93,
+   "submitted": true,
+   "ceiling": 129.69,
+   "sim_mean": 99.38,
+   "salary": 57300.0,
+   "proj": 100.99,
    "players": [
     {
      "id": "138000-63336",
@@ -6184,13 +6397,13 @@
      "proj": 13.31
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-87467",
+     "name": "Chuba Hubbard",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "CAR",
+     "salary": 8600.0,
+     "proj": 18.12
     },
     {
      "id": "138000-151789",
@@ -6250,6 +6463,9 @@
   },
   {
    "n": 72,
+   "submitted": true,
+   "ceiling": 140.85,
+   "sim_mean": 109.6,
    "salary": 59500.0,
    "proj": 111.36,
    "players": [
@@ -6338,6 +6554,9 @@
   },
   {
    "n": 73,
+   "submitted": true,
+   "ceiling": 127.27,
+   "sim_mean": 95.6,
    "salary": 59000.0,
    "proj": 97.44,
    "players": [
@@ -6426,8 +6645,11 @@
   },
   {
    "n": 74,
-   "salary": 52000.0,
-   "proj": 89.1,
+   "submitted": true,
+   "ceiling": 107.64,
+   "sim_mean": 80.82,
+   "salary": 51200.0,
+   "proj": 82.87,
    "players": [
     {
      "id": "138000-14225",
@@ -6439,13 +6661,13 @@
      "proj": 13.74
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-158412",
+     "name": "Braelon Allen",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "NYJ",
+     "salary": 6200.0,
+     "proj": 6.83
     },
     {
      "id": "138000-138774",
@@ -6514,6 +6736,9 @@
   },
   {
    "n": 75,
+   "submitted": true,
+   "ceiling": 127.34,
+   "sim_mean": 97.25,
    "salary": 53000.0,
    "proj": 99.25,
    "players": [
@@ -6602,8 +6827,11 @@
   },
   {
    "n": 76,
-   "salary": 57300.0,
-   "proj": 96.73,
+   "submitted": true,
+   "ceiling": 122.79,
+   "sim_mean": 93.11,
+   "salary": 57000.0,
+   "proj": 95.41,
    "players": [
     {
      "id": "138000-129471",
@@ -6624,13 +6852,13 @@
      "proj": 13.31
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-117178",
+     "name": "Jacory Croskey-Merritt",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "WAS",
+     "salary": 6800.0,
+     "proj": 12.41
     },
     {
      "id": "138000-152593",
@@ -6690,6 +6918,9 @@
   },
   {
    "n": 77,
+   "submitted": true,
+   "ceiling": 130.52,
+   "sim_mean": 100.86,
    "salary": 58200.0,
    "proj": 102.43,
    "players": [
@@ -6778,26 +7009,29 @@
   },
   {
    "n": 78,
-   "salary": 55800.0,
-   "proj": 104.06,
+   "submitted": true,
+   "ceiling": 123.4,
+   "sim_mean": 95.33,
+   "salary": 56200.0,
+   "proj": 96.89,
    "players": [
     {
-     "id": "138000-6654",
-     "name": "Matthew Stafford",
+     "id": "138000-168356",
+     "name": "Cam Ward",
      "pos": "QB",
      "slot": "QB",
-     "team": "LAR",
-     "salary": 7200.0,
-     "proj": 19.25
+     "team": "TEN",
+     "salary": 7000.0,
+     "proj": 18.37
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-39280",
+     "name": "Derrick Henry",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 12.53
     },
     {
      "id": "138000-112057",
@@ -6809,6 +7043,15 @@
      "proj": 13.13
     },
     {
+     "id": "138000-167110",
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5400.0,
+     "proj": 8.03
+    },
+    {
      "id": "138000-172861",
      "name": "Elic Ayomanor",
      "pos": "WR",
@@ -6816,15 +7059,6 @@
      "team": "TEN",
      "salary": 5300.0,
      "proj": 8.15
-    },
-    {
-     "id": "138000-154000",
-     "name": "Konata Mumpfield",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "LAR",
-     "salary": 5900.0,
-     "proj": 13.12
     },
     {
      "id": "138000-206341",
@@ -6866,6 +7100,9 @@
   },
   {
    "n": 79,
+   "submitted": true,
+   "ceiling": 133.08,
+   "sim_mean": 102.52,
    "salary": 59600.0,
    "proj": 104.63,
    "players": [
@@ -6954,8 +7191,11 @@
   },
   {
    "n": 80,
-   "salary": 57400.0,
-   "proj": 110.33,
+   "submitted": true,
+   "ceiling": 142.77,
+   "sim_mean": 110.86,
+   "salary": 58000.0,
+   "proj": 112.15,
    "players": [
     {
      "id": "138000-63336",
@@ -6994,15 +7234,6 @@
      "proj": 4.29
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
-    },
-    {
      "id": "138000-172861",
      "name": "Elic Ayomanor",
      "pos": "WR",
@@ -7010,6 +7241,15 @@
      "team": "TEN",
      "salary": 5300.0,
      "proj": 8.15
+    },
+    {
+     "id": "138000-166916",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "GB",
+     "salary": 7900.0,
+     "proj": 12.24
     },
     {
      "id": "138000-103587",
@@ -7042,8 +7282,11 @@
   },
   {
    "n": 81,
-   "salary": 59700.0,
-   "proj": 109.33,
+   "submitted": true,
+   "ceiling": 136.47,
+   "sim_mean": 106.17,
+   "salary": 58300.0,
+   "proj": 108.13,
    "players": [
     {
      "id": "138000-31716",
@@ -7073,15 +7316,6 @@
      "proj": 5.96
     },
     {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
-    },
-    {
      "id": "138000-86631",
      "name": "CeeDee Lamb",
      "pos": "WR",
@@ -7089,6 +7323,15 @@
      "team": "DAL",
      "salary": 8700.0,
      "proj": 15.58
+    },
+    {
+     "id": "138000-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5800.0,
+     "proj": 10.54
     },
     {
      "id": "138000-112295",
@@ -7130,6 +7373,9 @@
   },
   {
    "n": 82,
+   "submitted": true,
+   "ceiling": 140.4,
+   "sim_mean": 109.04,
    "salary": 59500.0,
    "proj": 111.52,
    "players": [
@@ -7218,6 +7464,9 @@
   },
   {
    "n": 83,
+   "submitted": true,
+   "ceiling": 146.32,
+   "sim_mean": 113.1,
    "salary": 59700.0,
    "proj": 115.96,
    "players": [
@@ -7306,8 +7555,11 @@
   },
   {
    "n": 84,
-   "salary": 59700.0,
-   "proj": 104.37,
+   "submitted": true,
+   "ceiling": 129.06,
+   "sim_mean": 99.11,
+   "salary": 59500.0,
+   "proj": 100.34,
    "players": [
     {
      "id": "138000-129471",
@@ -7337,13 +7589,13 @@
      "proj": 5.49
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
+     "id": "138000-87770",
+     "name": "Chris Olave",
      "pos": "WR",
      "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
+     "team": "NO",
+     "salary": 8100.0,
+     "proj": 9.76
     },
     {
      "id": "138000-172675",
@@ -7382,18 +7634,21 @@
      "proj": 18.12
     },
     {
-     "id": "138000-12533",
-     "name": "Packers",
+     "id": "138000-12538",
+     "name": "Rams",
      "pos": "DST",
      "slot": "DEF",
-     "team": "GB",
-     "salary": 5000.0,
-     "proj": 9.65
+     "team": "LAR",
+     "salary": 4000.0,
+     "proj": 6.28
     }
    ]
   },
   {
    "n": 85,
+   "submitted": true,
+   "ceiling": 131.32,
+   "sim_mean": 101.26,
    "salary": 57400.0,
    "proj": 102.79,
    "players": [
@@ -7482,6 +7737,9 @@
   },
   {
    "n": 86,
+   "submitted": true,
+   "ceiling": 139.24,
+   "sim_mean": 108.76,
    "salary": 57200.0,
    "proj": 109.55,
    "players": [
@@ -7570,17 +7828,20 @@
   },
   {
    "n": 87,
-   "salary": 59400.0,
-   "proj": 108.54,
+   "submitted": true,
+   "ceiling": 135.53,
+   "sim_mean": 105.06,
+   "salary": 57700.0,
+   "proj": 107.28,
    "players": [
     {
-     "id": "138000-129315",
-     "name": "Anthony Richardson",
+     "id": "138000-63336",
+     "name": "Joe Burrow",
      "pos": "QB",
      "slot": "QB",
-     "team": "IND",
-     "salary": 7500.0,
-     "proj": 18.13
+     "team": "CIN",
+     "salary": 8500.0,
+     "proj": 23.58
     },
     {
      "id": "138000-160620",
@@ -7592,13 +7853,13 @@
      "proj": 12.29
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-89675",
+     "name": "Jonathan Taylor",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "IND",
+     "salary": 8300.0,
+     "proj": 15.99
     },
     {
      "id": "138000-103564",
@@ -7619,13 +7880,13 @@
      "proj": 13.56
     },
     {
-     "id": "138000-41806",
-     "name": "Laquon Treadwell",
+     "id": "138000-92859",
+     "name": "Jalen Nailor",
      "pos": "WR",
      "slot": "WR",
-     "team": "IND",
-     "salary": 5200.0,
-     "proj": 10.57
+     "team": "LV",
+     "salary": 4400.0,
+     "proj": 7.02
     },
     {
      "id": "138000-172699",
@@ -7637,13 +7898,13 @@
      "proj": 7.87
     },
     {
-     "id": "138000-89675",
-     "name": "Jonathan Taylor",
-     "pos": "RB",
+     "id": "138000-41806",
+     "name": "Laquon Treadwell",
+     "pos": "WR",
      "slot": "FLEX",
      "team": "IND",
-     "salary": 8300.0,
-     "proj": 15.99
+     "salary": 5200.0,
+     "proj": 10.57
     },
     {
      "id": "138000-12539",
@@ -7658,6 +7919,9 @@
   },
   {
    "n": 88,
+   "submitted": true,
+   "ceiling": 111.66,
+   "sim_mean": 85.04,
    "salary": 53100.0,
    "proj": 87.04,
    "players": [
@@ -7746,6 +8010,9 @@
   },
   {
    "n": 89,
+   "submitted": true,
+   "ceiling": 139.06,
+   "sim_mean": 107.21,
    "salary": 55900.0,
    "proj": 108.84,
    "players": [
@@ -7834,6 +8101,9 @@
   },
   {
    "n": 90,
+   "submitted": true,
+   "ceiling": 132.13,
+   "sim_mean": 102.45,
    "salary": 58500.0,
    "proj": 104.78,
    "players": [
@@ -7922,17 +8192,20 @@
   },
   {
    "n": 91,
-   "salary": 59300.0,
-   "proj": 115.98,
+   "submitted": true,
+   "ceiling": 146.3,
+   "sim_mean": 113.08,
+   "salary": 59200.0,
+   "proj": 115.2,
    "players": [
     {
-     "id": "138000-31716",
-     "name": "Dak Prescott",
+     "id": "138000-63336",
+     "name": "Joe Burrow",
      "pos": "QB",
      "slot": "QB",
-     "team": "DAL",
-     "salary": 8200.0,
-     "proj": 20.89
+     "team": "CIN",
+     "salary": 8500.0,
+     "proj": 23.58
     },
     {
      "id": "138000-117178",
@@ -7971,13 +8244,13 @@
      "proj": 13.12
     },
     {
-     "id": "138000-156740",
-     "name": "Malachi Fields",
+     "id": "138000-89981",
+     "name": "Tee Higgins",
      "pos": "WR",
      "slot": "WR",
-     "team": "NYG",
-     "salary": 5400.0,
-     "proj": 8.61
+     "team": "CIN",
+     "salary": 7100.0,
+     "proj": 11.5
     },
     {
      "id": "138000-87260",
@@ -7989,13 +8262,13 @@
      "proj": 8.98
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
+     "id": "138000-47870",
+     "name": "Tyler Higbee",
+     "pos": "TE",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "LAR",
+     "salary": 4900.0,
+     "proj": 6.7
     },
     {
      "id": "138000-12552",
@@ -8010,8 +8283,11 @@
   },
   {
    "n": 92,
-   "salary": 52500.0,
-   "proj": 83.96,
+   "submitted": true,
+   "ceiling": 103.84,
+   "sim_mean": 77.26,
+   "salary": 51500.0,
+   "proj": 80.0,
    "players": [
     {
      "id": "138000-41535",
@@ -8032,13 +8308,13 @@
      "proj": 5.96
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-71521",
+     "name": "Justice Hill",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "BAL",
+     "salary": 5600.0,
+     "proj": 6.98
     },
     {
      "id": "138000-152655",
@@ -8050,6 +8326,15 @@
      "proj": 10.54
     },
     {
+     "id": "138000-183649",
+     "name": "KC Concepcion",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 6000.0,
+     "proj": 9.1
+    },
+    {
      "id": "138000-151761",
      "name": "Malik Nabers",
      "pos": "WR",
@@ -8057,15 +8342,6 @@
      "team": "NYG",
      "salary": 6900.0,
      "proj": 10.33
-    },
-    {
-     "id": "138000-129291",
-     "name": "Tank Dell",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "HOU",
-     "salary": 5400.0,
-     "proj": 6.82
     },
     {
      "id": "138000-152148",
@@ -8077,13 +8353,13 @@
      "proj": 5.93
     },
     {
-     "id": "138000-71521",
-     "name": "Justice Hill",
-     "pos": "RB",
+     "id": "138000-129291",
+     "name": "Tank Dell",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "BAL",
-     "salary": 5600.0,
-     "proj": 6.98
+     "team": "HOU",
+     "salary": 5400.0,
+     "proj": 6.82
     },
     {
      "id": "138000-12538",
@@ -8098,8 +8374,11 @@
   },
   {
    "n": 93,
-   "salary": 58300.0,
-   "proj": 99.35,
+   "submitted": true,
+   "ceiling": 125.95,
+   "sim_mean": 95.74,
+   "salary": 54900.0,
+   "proj": 97.33,
    "players": [
     {
      "id": "138000-69017",
@@ -8120,13 +8399,13 @@
      "proj": 12.29
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-154008",
+     "name": "Mike Washington",
      "pos": "RB",
      "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "LV",
+     "salary": 5100.0,
+     "proj": 4.28
     },
     {
      "id": "138000-169776",
@@ -8156,22 +8435,22 @@
      "proj": 12.24
     },
     {
-     "id": "138000-151794",
-     "name": "Brock Bowers",
+     "id": "138000-48116",
+     "name": "Jonnu Smith",
      "pos": "TE",
      "slot": "TE",
-     "team": "LV",
-     "salary": 6800.0,
-     "proj": 7.22
+     "team": "GB",
+     "salary": 4400.0,
+     "proj": 7.61
     },
     {
-     "id": "138000-154008",
-     "name": "Mike Washington",
+     "id": "138000-89956",
+     "name": "Travis Etienne",
      "pos": "RB",
      "slot": "FLEX",
-     "team": "LV",
-     "salary": 5100.0,
-     "proj": 4.28
+     "team": "NO",
+     "salary": 6000.0,
+     "proj": 10.65
     },
     {
      "id": "138000-12553",
@@ -8186,6 +8465,9 @@
   },
   {
    "n": 94,
+   "submitted": true,
+   "ceiling": 141.94,
+   "sim_mean": 110.09,
    "salary": 57200.0,
    "proj": 111.43,
    "players": [
@@ -8274,6 +8556,9 @@
   },
   {
    "n": 95,
+   "submitted": true,
+   "ceiling": 136.67,
+   "sim_mean": 105.36,
    "salary": 59100.0,
    "proj": 108.07,
    "players": [
@@ -8362,6 +8647,9 @@
   },
   {
    "n": 96,
+   "submitted": true,
+   "ceiling": 137.62,
+   "sim_mean": 105.48,
    "salary": 59400.0,
    "proj": 107.59,
    "players": [
@@ -8450,8 +8738,11 @@
   },
   {
    "n": 97,
-   "salary": 57900.0,
-   "proj": 103.66,
+   "submitted": true,
+   "ceiling": 132.46,
+   "sim_mean": 101.79,
+   "salary": 56700.0,
+   "proj": 103.96,
    "players": [
     {
      "id": "138000-175137",
@@ -8463,15 +8754,6 @@
      "proj": 16.75
     },
     {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
-    },
-    {
      "id": "138000-87467",
      "name": "Chuba Hubbard",
      "pos": "RB",
@@ -8479,6 +8761,15 @@
      "team": "CAR",
      "salary": 8600.0,
      "proj": 18.12
+    },
+    {
+     "id": "138000-167622",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "DEN",
+     "salary": 7300.0,
+     "proj": 14.34
     },
     {
      "id": "138000-87770",
@@ -8538,8 +8829,11 @@
   },
   {
    "n": 98,
-   "salary": 59000.0,
-   "proj": 103.11,
+   "submitted": true,
+   "ceiling": 121.27,
+   "sim_mean": 92.04,
+   "salary": 57300.0,
+   "proj": 93.88,
    "players": [
     {
      "id": "138000-119606",
@@ -8551,15 +8845,6 @@
      "proj": 19.73
     },
     {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
-    },
-    {
      "id": "138000-137967",
      "name": "Blake Corum",
      "pos": "RB",
@@ -8569,13 +8854,13 @@
      "proj": 13.34
     },
     {
-     "id": "138000-103564",
-     "name": "Garrett Wilson",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "NYJ",
-     "salary": 6700.0,
-     "proj": 12.18
+     "id": "138000-174486",
+     "name": "Dylan Sampson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CLE",
+     "salary": 5700.0,
+     "proj": 7.37
     },
     {
      "id": "138000-167620",
@@ -8594,6 +8879,15 @@
      "team": "HOU",
      "salary": 5700.0,
      "proj": 8.77
+    },
+    {
+     "id": "138000-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 9.62
     },
     {
      "id": "138000-91101",
@@ -8626,8 +8920,11 @@
   },
   {
    "n": 99,
-   "salary": 57300.0,
-   "proj": 101.31,
+   "submitted": true,
+   "ceiling": 129.63,
+   "sim_mean": 98.85,
+   "salary": 55200.0,
+   "proj": 100.18,
    "players": [
     {
      "id": "138000-30231",
@@ -8639,6 +8936,15 @@
      "proj": 14.1
     },
     {
+     "id": "138000-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6400.0,
+     "proj": 12.91
+    },
+    {
      "id": "138000-160620",
      "name": "Bhayshul Tuten",
      "pos": "RB",
@@ -8646,15 +8952,6 @@
      "team": "JAX",
      "salary": 6700.0,
      "proj": 12.29
-    },
-    {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
     },
     {
      "id": "138000-57403",
@@ -8714,6 +9011,9 @@
   },
   {
    "n": 100,
+   "submitted": true,
+   "ceiling": 118.99,
+   "sim_mean": 90.77,
    "salary": 55200.0,
    "proj": 92.58,
    "players": [
@@ -8802,6 +9102,9 @@
   },
   {
    "n": 101,
+   "submitted": true,
+   "ceiling": 132.61,
+   "sim_mean": 101.52,
    "salary": 58900.0,
    "proj": 102.9,
    "players": [
@@ -8890,8 +9193,11 @@
   },
   {
    "n": 102,
-   "salary": 52100.0,
-   "proj": 100.98,
+   "submitted": true,
+   "ceiling": 128.45,
+   "sim_mean": 99.07,
+   "salary": 52800.0,
+   "proj": 100.59,
    "players": [
     {
      "id": "138000-6654",
@@ -8903,13 +9209,13 @@
      "proj": 19.25
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-137967",
+     "name": "Blake Corum",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "LAR",
+     "salary": 7800.0,
+     "proj": 13.34
     },
     {
      "id": "138000-137059",
@@ -8978,8 +9284,11 @@
   },
   {
    "n": 103,
-   "salary": 56900.0,
-   "proj": 93.71,
+   "submitted": true,
+   "ceiling": 122.4,
+   "sim_mean": 93.29,
+   "salary": 57400.0,
+   "proj": 94.58,
    "players": [
     {
      "id": "138000-111557",
@@ -9009,13 +9318,13 @@
      "proj": 4.5
     },
     {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
+     "id": "138000-169776",
+     "name": "Christian Watson",
      "pos": "WR",
      "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
+     "team": "GB",
+     "salary": 7700.0,
+     "proj": 12.61
     },
     {
      "id": "138000-172675",
@@ -9066,8 +9375,11 @@
   },
   {
    "n": 104,
-   "salary": 55400.0,
-   "proj": 103.63,
+   "submitted": true,
+   "ceiling": 135.07,
+   "sim_mean": 105.04,
+   "salary": 53000.0,
+   "proj": 106.05,
    "players": [
     {
      "id": "138000-102965",
@@ -9088,13 +9400,13 @@
      "proj": 12.91
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-89675",
+     "name": "Jonathan Taylor",
      "pos": "RB",
      "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "IND",
+     "salary": 8300.0,
+     "proj": 15.99
     },
     {
      "id": "138000-154000",
@@ -9133,13 +9445,13 @@
      "proj": 7.23
     },
     {
-     "id": "138000-89675",
-     "name": "Jonathan Taylor",
+     "id": "138000-137059",
+     "name": "Sean Tucker",
      "pos": "RB",
      "slot": "FLEX",
-     "team": "IND",
-     "salary": 8300.0,
-     "proj": 15.99
+     "team": "TB",
+     "salary": 4700.0,
+     "proj": 16.15
     },
     {
      "id": "138000-12543",
@@ -9154,8 +9466,11 @@
   },
   {
    "n": 105,
-   "salary": 59000.0,
-   "proj": 105.53,
+   "submitted": true,
+   "ceiling": 134.6,
+   "sim_mean": 103.87,
+   "salary": 58600.0,
+   "proj": 105.44,
    "players": [
     {
      "id": "138000-168356",
@@ -9185,15 +9500,6 @@
      "proj": 18.12
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
-    },
-    {
      "id": "138000-110246",
      "name": "George Pickens",
      "pos": "WR",
@@ -9201,6 +9507,15 @@
      "team": "DAL",
      "salary": 7000.0,
      "proj": 12.6
+    },
+    {
+     "id": "138000-151761",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYG",
+     "salary": 6900.0,
+     "proj": 10.33
     },
     {
      "id": "138000-129560",
@@ -9242,6 +9557,9 @@
   },
   {
    "n": 106,
+   "submitted": true,
+   "ceiling": 116.33,
+   "sim_mean": 88.48,
    "salary": 53900.0,
    "proj": 90.54,
    "players": [
@@ -9330,8 +9648,11 @@
   },
   {
    "n": 107,
-   "salary": 54700.0,
-   "proj": 104.48,
+   "submitted": true,
+   "ceiling": 134.79,
+   "sim_mean": 104.03,
+   "salary": 56200.0,
+   "proj": 106.07,
    "players": [
     {
      "id": "138000-168356",
@@ -9343,15 +9664,6 @@
      "proj": 18.37
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
-    },
-    {
      "id": "138000-87467",
      "name": "Chuba Hubbard",
      "pos": "RB",
@@ -9359,6 +9671,15 @@
      "team": "CAR",
      "salary": 8600.0,
      "proj": 18.12
+    },
+    {
+     "id": "138000-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7200.0,
+     "proj": 13.13
     },
     {
      "id": "138000-136172",
@@ -9370,15 +9691,6 @@
      "proj": 5.96
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
-    },
-    {
      "id": "138000-172861",
      "name": "Elic Ayomanor",
      "pos": "WR",
@@ -9386,6 +9698,15 @@
      "team": "TEN",
      "salary": 5300.0,
      "proj": 8.15
+    },
+    {
+     "id": "138000-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 6700.0,
+     "proj": 12.18
     },
     {
      "id": "138000-48116",
@@ -9397,13 +9718,13 @@
      "proj": 7.61
     },
     {
-     "id": "138000-112057",
-     "name": "Jaylen Warren",
-     "pos": "RB",
+     "id": "138000-85701",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "PIT",
-     "salary": 7200.0,
-     "proj": 13.13
+     "team": "CIN",
+     "salary": 9200.0,
+     "proj": 13.56
     },
     {
      "id": "138000-12552",
@@ -9418,6 +9739,9 @@
   },
   {
    "n": 108,
+   "submitted": true,
+   "ceiling": 125.41,
+   "sim_mean": 95.97,
    "salary": 56300.0,
    "proj": 97.36,
    "players": [
@@ -9506,8 +9830,11 @@
   },
   {
    "n": 109,
-   "salary": 56100.0,
-   "proj": 104.07,
+   "submitted": true,
+   "ceiling": 133.64,
+   "sim_mean": 102.17,
+   "salary": 55000.0,
+   "proj": 103.62,
    "players": [
     {
      "id": "138000-31716",
@@ -9573,13 +9900,13 @@
      "proj": 8.98
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-138774",
+     "name": "Woody Marks",
      "pos": "RB",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "HOU",
+     "salary": 5900.0,
+     "proj": 12.61
     },
     {
      "id": "138000-12553",
@@ -9594,8 +9921,11 @@
   },
   {
    "n": 110,
-   "salary": 59000.0,
-   "proj": 103.11,
+   "submitted": true,
+   "ceiling": 125.61,
+   "sim_mean": 95.06,
+   "salary": 58700.0,
+   "proj": 97.8,
    "players": [
     {
      "id": "138000-152575",
@@ -9607,22 +9937,22 @@
      "proj": 16.09
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
-    },
-    {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
+     "id": "138000-91488",
+     "name": "Chris Brooks",
      "pos": "RB",
      "slot": "RB",
      "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "salary": 5500.0,
+     "proj": 5.49
+    },
+    {
+     "id": "138000-89675",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "IND",
+     "salary": 8300.0,
+     "proj": 15.99
     },
     {
      "id": "138000-110246",
@@ -9682,6 +10012,9 @@
   },
   {
    "n": 111,
+   "submitted": true,
+   "ceiling": 144.08,
+   "sim_mean": 111.89,
    "salary": 60000.0,
    "proj": 113.86,
    "players": [
@@ -9770,8 +10103,11 @@
   },
   {
    "n": 112,
-   "salary": 54700.0,
-   "proj": 87.07,
+   "submitted": true,
+   "ceiling": 106.16,
+   "sim_mean": 79.54,
+   "salary": 52500.0,
+   "proj": 81.46,
    "players": [
     {
      "id": "138000-41535",
@@ -9783,6 +10119,15 @@
      "proj": 18.06
     },
     {
+     "id": "138000-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6600.0,
+     "proj": 13.31
+    },
+    {
      "id": "138000-112057",
      "name": "Jaylen Warren",
      "pos": "RB",
@@ -9790,15 +10135,6 @@
      "team": "PIT",
      "salary": 7200.0,
      "proj": 13.13
-    },
-    {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
     },
     {
      "id": "138000-55635",
@@ -9810,13 +10146,13 @@
      "proj": 4.96
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
+     "id": "138000-158529",
+     "name": "Josh Cameron",
      "pos": "WR",
      "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
+     "team": "JAX",
+     "salary": 5500.0,
+     "proj": 4.56
     },
     {
      "id": "138000-183828",
@@ -9858,6 +10194,9 @@
   },
   {
    "n": 113,
+   "submitted": true,
+   "ceiling": 135.15,
+   "sim_mean": 104.21,
    "salary": 59300.0,
    "proj": 105.95,
    "players": [
@@ -9946,8 +10285,11 @@
   },
   {
    "n": 114,
-   "salary": 58000.0,
-   "proj": 99.91,
+   "submitted": true,
+   "ceiling": 126.18,
+   "sim_mean": 96.32,
+   "salary": 57600.0,
+   "proj": 97.96,
    "players": [
     {
      "id": "138000-129471",
@@ -9986,13 +10328,13 @@
      "proj": 9.1
     },
     {
-     "id": "138000-152593",
-     "name": "Harrison Wallace",
+     "id": "138000-167110",
+     "name": "Denzel Boston",
      "pos": "WR",
      "slot": "WR",
-     "team": "ARI",
-     "salary": 5800.0,
-     "proj": 9.98
+     "team": "CLE",
+     "salary": 5400.0,
+     "proj": 8.03
     },
     {
      "id": "138000-91419",
@@ -10034,17 +10376,29 @@
   },
   {
    "n": 115,
-   "salary": 57800.0,
-   "proj": 100.89,
+   "submitted": true,
+   "ceiling": 121.14,
+   "sim_mean": 92.0,
+   "salary": 57000.0,
+   "proj": 94.31,
    "players": [
     {
-     "id": "138000-53729",
-     "name": "Mason Rudolph",
+     "id": "138000-119606",
+     "name": "Bryce Young",
      "pos": "QB",
      "slot": "QB",
-     "team": "PIT",
-     "salary": 6600.0,
-     "proj": 16.29
+     "team": "CAR",
+     "salary": 7400.0,
+     "proj": 19.73
+    },
+    {
+     "id": "138000-168916",
+     "name": "Kaleb Johnson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "GB",
+     "salary": 5600.0,
+     "proj": 1.72
     },
     {
      "id": "138000-104433",
@@ -10054,24 +10408,6 @@
      "team": "LAR",
      "salary": 6500.0,
      "proj": 9.83
-    },
-    {
-     "id": "138000-138774",
-     "name": "Woody Marks",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "HOU",
-     "salary": 5900.0,
-     "proj": 12.61
-    },
-    {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
     },
     {
      "id": "138000-169776",
@@ -10092,6 +10428,15 @@
      "proj": 9.65
     },
     {
+     "id": "138000-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7400.0,
+     "proj": 11.98
+    },
+    {
      "id": "138000-86811",
      "name": "Cade Otton",
      "pos": "TE",
@@ -10101,13 +10446,13 @@
      "proj": 7.45
     },
     {
-     "id": "138000-167620",
-     "name": "Tetairoa McMillan",
-     "pos": "WR",
+     "id": "138000-138774",
+     "name": "Woody Marks",
+     "pos": "RB",
      "slot": "FLEX",
-     "team": "CAR",
-     "salary": 7400.0,
-     "proj": 11.98
+     "team": "HOU",
+     "salary": 5900.0,
+     "proj": 12.61
     },
     {
      "id": "138000-12544",
@@ -10122,8 +10467,11 @@
   },
   {
    "n": 116,
-   "salary": 54800.0,
-   "proj": 93.34,
+   "submitted": true,
+   "ceiling": 110.8,
+   "sim_mean": 83.65,
+   "salary": 51800.0,
+   "proj": 86.24,
    "players": [
     {
      "id": "138000-129315",
@@ -10153,6 +10501,15 @@
      "proj": 5.96
     },
     {
+     "id": "138000-136172",
+     "name": "CJ Daniels",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAR",
+     "salary": 4000.0,
+     "proj": 5.96
+    },
+    {
      "id": "138000-110246",
      "name": "George Pickens",
      "pos": "WR",
@@ -10171,15 +10528,6 @@
      "proj": 7.95
     },
     {
-     "id": "138000-41806",
-     "name": "Laquon Treadwell",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "IND",
-     "salary": 5200.0,
-     "proj": 10.57
-    },
-    {
      "id": "138000-52436",
      "name": "Mark Andrews",
      "pos": "TE",
@@ -10189,13 +10537,13 @@
      "proj": 5.45
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
+     "id": "138000-41806",
+     "name": "Laquon Treadwell",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "IND",
+     "salary": 5200.0,
+     "proj": 10.57
     },
     {
      "id": "138000-12538",
@@ -10210,6 +10558,9 @@
   },
   {
    "n": 117,
+   "submitted": true,
+   "ceiling": 144.43,
+   "sim_mean": 112.74,
    "salary": 59200.0,
    "proj": 114.69,
    "players": [
@@ -10298,8 +10649,11 @@
   },
   {
    "n": 118,
-   "salary": 59000.0,
-   "proj": 101.53,
+   "submitted": true,
+   "ceiling": 131.72,
+   "sim_mean": 101.07,
+   "salary": 59600.0,
+   "proj": 103.35,
    "players": [
     {
      "id": "138000-26483",
@@ -10338,15 +10692,6 @@
      "proj": 9.1
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
-    },
-    {
      "id": "138000-103564",
      "name": "Garrett Wilson",
      "pos": "WR",
@@ -10354,6 +10699,15 @@
      "team": "NYJ",
      "salary": 6700.0,
      "proj": 12.18
+    },
+    {
+     "id": "138000-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 5800.0,
+     "proj": 9.98
     },
     {
      "id": "138000-87260",
@@ -10365,13 +10719,13 @@
      "proj": 8.98
     },
     {
-     "id": "138000-152593",
-     "name": "Harrison Wallace",
+     "id": "138000-166916",
+     "name": "Matthew Golden",
      "pos": "WR",
      "slot": "FLEX",
-     "team": "ARI",
-     "salary": 5800.0,
-     "proj": 9.98
+     "team": "GB",
+     "salary": 7900.0,
+     "proj": 12.24
     },
     {
      "id": "138000-12531",
@@ -10386,6 +10740,9 @@
   },
   {
    "n": 119,
+   "submitted": true,
+   "ceiling": 112.61,
+   "sim_mean": 84.87,
    "salary": 56700.0,
    "proj": 87.22,
    "players": [
@@ -10474,6 +10831,9 @@
   },
   {
    "n": 120,
+   "submitted": true,
+   "ceiling": 123.02,
+   "sim_mean": 94.29,
    "salary": 53600.0,
    "proj": 95.68,
    "players": [
@@ -10562,6 +10922,9 @@
   },
   {
    "n": 121,
+   "submitted": true,
+   "ceiling": 130.6,
+   "sim_mean": 100.55,
    "salary": 57700.0,
    "proj": 101.74,
    "players": [
@@ -10650,6 +11013,9 @@
   },
   {
    "n": 122,
+   "submitted": true,
+   "ceiling": 136.87,
+   "sim_mean": 104.97,
    "salary": 59400.0,
    "proj": 106.77,
    "players": [
@@ -10738,6 +11104,9 @@
   },
   {
    "n": 123,
+   "submitted": true,
+   "ceiling": 135.44,
+   "sim_mean": 105.35,
    "salary": 54600.0,
    "proj": 106.91,
    "players": [
@@ -10826,6 +11195,9 @@
   },
   {
    "n": 124,
+   "submitted": true,
+   "ceiling": 150.79,
+   "sim_mean": 117.59,
    "salary": 59900.0,
    "proj": 119.73,
    "players": [
@@ -10914,6 +11286,9 @@
   },
   {
    "n": 125,
+   "submitted": true,
+   "ceiling": 119.81,
+   "sim_mean": 92.05,
    "salary": 49700.0,
    "proj": 93.45,
    "players": [
@@ -11002,8 +11377,11 @@
   },
   {
    "n": 126,
-   "salary": 59000.0,
-   "proj": 105.85,
+   "submitted": true,
+   "ceiling": 133.06,
+   "sim_mean": 100.65,
+   "salary": 58600.0,
+   "proj": 103.09,
    "players": [
     {
      "id": "138000-69017",
@@ -11033,15 +11411,6 @@
      "proj": 12.61
     },
     {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
-    },
-    {
      "id": "138000-110246",
      "name": "George Pickens",
      "pos": "WR",
@@ -11060,22 +11429,31 @@
      "proj": 10.33
     },
     {
-     "id": "138000-88297",
-     "name": "Chigoziem Okonkwo",
-     "pos": "TE",
-     "slot": "TE",
-     "team": "WAS",
-     "salary": 4800.0,
-     "proj": 6.08
-    },
-    {
      "id": "138000-166916",
      "name": "Matthew Golden",
      "pos": "WR",
-     "slot": "FLEX",
+     "slot": "WR",
      "team": "GB",
      "salary": 7900.0,
      "proj": 12.24
+    },
+    {
+     "id": "138000-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 9.96
+    },
+    {
+     "id": "138000-171332",
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 5100.0,
+     "proj": 5.1
     },
     {
      "id": "138000-12547",
@@ -11090,6 +11468,9 @@
   },
   {
    "n": 127,
+   "submitted": true,
+   "ceiling": 126.65,
+   "sim_mean": 98.15,
    "salary": 55000.0,
    "proj": 99.58,
    "players": [
@@ -11178,8 +11559,11 @@
   },
   {
    "n": 128,
-   "salary": 57400.0,
-   "proj": 100.58,
+   "submitted": true,
+   "ceiling": 127.99,
+   "sim_mean": 98.52,
+   "salary": 57000.0,
+   "proj": 101.24,
    "players": [
     {
      "id": "138000-63336",
@@ -11191,13 +11575,13 @@
      "proj": 23.58
     },
     {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
+     "id": "138000-93541",
+     "name": "Javonte Williams",
      "pos": "RB",
      "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
+     "team": "DAL",
+     "salary": 8100.0,
+     "proj": 14.7
     },
     {
      "id": "138000-71521",
@@ -11266,6 +11650,9 @@
   },
   {
    "n": 129,
+   "submitted": true,
+   "ceiling": 122.15,
+   "sim_mean": 93.5,
    "salary": 58600.0,
    "proj": 95.13,
    "players": [
@@ -11354,6 +11741,9 @@
   },
   {
    "n": 130,
+   "submitted": true,
+   "ceiling": 125.3,
+   "sim_mean": 96.61,
    "salary": 56500.0,
    "proj": 98.46,
    "players": [
@@ -11442,17 +11832,20 @@
   },
   {
    "n": 131,
-   "salary": 58300.0,
-   "proj": 100.59,
+   "submitted": true,
+   "ceiling": 125.49,
+   "sim_mean": 97.03,
+   "salary": 56900.0,
+   "proj": 99.01,
    "players": [
     {
-     "id": "138000-175137",
-     "name": "Fernando Mendoza",
+     "id": "138000-26483",
+     "name": "Geno Smith",
      "pos": "QB",
      "slot": "QB",
-     "team": "LV",
-     "salary": 6500.0,
-     "proj": 16.75
+     "team": "NYJ",
+     "salary": 6800.0,
+     "proj": 17.58
     },
     {
      "id": "138000-87467",
@@ -11473,6 +11866,15 @@
      "proj": 12.53
     },
     {
+     "id": "138000-151789",
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 5600.0,
+     "proj": 8.01
+    },
+    {
      "id": "138000-169776",
      "name": "Christian Watson",
      "pos": "WR",
@@ -11480,15 +11882,6 @@
      "team": "GB",
      "salary": 7700.0,
      "proj": 12.61
-    },
-    {
-     "id": "138000-112745",
-     "name": "Drake London",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
     },
     {
      "id": "138000-103619",
@@ -11530,6 +11923,9 @@
   },
   {
    "n": 132,
+   "submitted": true,
+   "ceiling": 130.58,
+   "sim_mean": 99.97,
    "salary": 57200.0,
    "proj": 101.74,
    "players": [
@@ -11618,8 +12014,11 @@
   },
   {
    "n": 133,
-   "salary": 56500.0,
-   "proj": 102.66,
+   "submitted": true,
+   "ceiling": 126.83,
+   "sim_mean": 96.64,
+   "salary": 54600.0,
+   "proj": 99.07,
    "players": [
     {
      "id": "138000-168356",
@@ -11649,13 +12048,13 @@
      "proj": 14.85
     },
     {
-     "id": "138000-183756",
-     "name": "Carnell Tate",
+     "id": "138000-172861",
+     "name": "Elic Ayomanor",
      "pos": "WR",
      "slot": "WR",
      "team": "TEN",
-     "salary": 7200.0,
-     "proj": 11.74
+     "salary": 5300.0,
+     "proj": 8.15
     },
     {
      "id": "138000-103564",
@@ -11706,26 +12105,20 @@
   },
   {
    "n": 134,
-   "salary": 59600.0,
-   "proj": 105.26,
+   "submitted": true,
+   "ceiling": 137.31,
+   "sim_mean": 105.62,
+   "salary": 59800.0,
+   "proj": 108.43,
    "players": [
     {
-     "id": "138000-129471",
-     "name": "C.J. Stroud",
+     "id": "138000-63336",
+     "name": "Joe Burrow",
      "pos": "QB",
      "slot": "QB",
-     "team": "HOU",
-     "salary": 7600.0,
-     "proj": 17.65
-    },
-    {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "ATL",
+     "team": "CIN",
      "salary": 8500.0,
-     "proj": 14.04
+     "proj": 23.58
     },
     {
      "id": "138000-103064",
@@ -11737,6 +12130,15 @@
      "proj": 13.31
     },
     {
+     "id": "138000-110868",
+     "name": "Josh Williams",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 4000.0,
+     "proj": 4.54
+    },
+    {
      "id": "138000-86631",
      "name": "CeeDee Lamb",
      "pos": "WR",
@@ -11744,6 +12146,15 @@
      "team": "DAL",
      "salary": 8700.0,
      "proj": 15.58
+    },
+    {
+     "id": "138000-85701",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CIN",
+     "salary": 9200.0,
+     "proj": 13.56
     },
     {
      "id": "138000-166916",
@@ -11755,15 +12166,6 @@
      "proj": 12.24
     },
     {
-     "id": "138000-25079",
-     "name": "Stefon Diggs",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "WAS",
-     "salary": 6200.0,
-     "proj": 9.4
-    },
-    {
      "id": "138000-168054",
      "name": "Mason Taylor",
      "pos": "TE",
@@ -11773,13 +12175,13 @@
      "proj": 7.23
     },
     {
-     "id": "138000-129291",
-     "name": "Tank Dell",
+     "id": "138000-25079",
+     "name": "Stefon Diggs",
      "pos": "WR",
      "slot": "FLEX",
-     "team": "HOU",
-     "salary": 5400.0,
-     "proj": 6.82
+     "team": "WAS",
+     "salary": 6200.0,
+     "proj": 9.4
     },
     {
      "id": "138000-12552",
@@ -11794,6 +12196,9 @@
   },
   {
    "n": 135,
+   "submitted": true,
+   "ceiling": 126.48,
+   "sim_mean": 97.32,
    "salary": 56500.0,
    "proj": 99.27,
    "players": [
@@ -11882,6 +12287,9 @@
   },
   {
    "n": 136,
+   "submitted": true,
+   "ceiling": 135.03,
+   "sim_mean": 103.43,
    "salary": 57800.0,
    "proj": 104.58,
    "players": [
@@ -11970,6 +12378,9 @@
   },
   {
    "n": 137,
+   "submitted": true,
+   "ceiling": 140.15,
+   "sim_mean": 107.9,
    "salary": 59500.0,
    "proj": 110.4,
    "players": [
@@ -12058,6 +12469,9 @@
   },
   {
    "n": 138,
+   "submitted": true,
+   "ceiling": 131.26,
+   "sim_mean": 100.81,
    "salary": 59400.0,
    "proj": 102.47,
    "players": [
@@ -12146,8 +12560,11 @@
   },
   {
    "n": 139,
-   "salary": 55700.0,
-   "proj": 106.15,
+   "submitted": true,
+   "ceiling": 135.73,
+   "sim_mean": 105.16,
+   "salary": 55500.0,
+   "proj": 107.6,
    "players": [
     {
      "id": "138000-31716",
@@ -12177,13 +12594,13 @@
      "proj": 16.15
     },
     {
-     "id": "138000-57403",
-     "name": "Courtland Sutton",
+     "id": "138000-167110",
+     "name": "Denzel Boston",
      "pos": "WR",
      "slot": "WR",
-     "team": "DEN",
-     "salary": 5600.0,
-     "proj": 6.58
+     "team": "CLE",
+     "salary": 5400.0,
+     "proj": 8.03
     },
     {
      "id": "138000-110246",
@@ -12234,6 +12651,9 @@
   },
   {
    "n": 140,
+   "submitted": true,
+   "ceiling": 131.87,
+   "sim_mean": 101.49,
    "salary": 59100.0,
    "proj": 103.2,
    "players": [
@@ -12322,8 +12742,11 @@
   },
   {
    "n": 141,
-   "salary": 55900.0,
-   "proj": 98.81,
+   "submitted": true,
+   "ceiling": 116.98,
+   "sim_mean": 90.08,
+   "salary": 54900.0,
+   "proj": 91.6,
    "players": [
     {
      "id": "138000-69017",
@@ -12335,15 +12758,6 @@
      "proj": 21.25
     },
     {
-     "id": "138000-167031",
-     "name": "Ashton Jeanty",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "LV",
-     "salary": 6400.0,
-     "proj": 12.91
-    },
-    {
      "id": "138000-137967",
      "name": "Blake Corum",
      "pos": "RB",
@@ -12351,6 +12765,15 @@
      "team": "LAR",
      "salary": 7800.0,
      "proj": 13.34
+    },
+    {
+     "id": "138000-52451",
+     "name": "Samaje Perine",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CIN",
+     "salary": 5400.0,
+     "proj": 5.7
     },
     {
      "id": "138000-151789",
@@ -12410,6 +12833,9 @@
   },
   {
    "n": 142,
+   "submitted": true,
+   "ceiling": 151.16,
+   "sim_mean": 118.7,
    "salary": 57500.0,
    "proj": 120.77,
    "players": [
@@ -12498,6 +12924,9 @@
   },
   {
    "n": 143,
+   "submitted": true,
+   "ceiling": 133.32,
+   "sim_mean": 102.74,
    "salary": 58400.0,
    "proj": 105.28,
    "players": [
@@ -12586,6 +13015,9 @@
   },
   {
    "n": 144,
+   "submitted": true,
+   "ceiling": 142.43,
+   "sim_mean": 110.56,
    "salary": 57700.0,
    "proj": 112.24,
    "players": [
@@ -12674,8 +13106,11 @@
   },
   {
    "n": 145,
-   "salary": 55300.0,
-   "proj": 100.66,
+   "submitted": true,
+   "ceiling": 129.44,
+   "sim_mean": 98.35,
+   "salary": 55000.0,
+   "proj": 99.89,
    "players": [
     {
      "id": "138000-26483",
@@ -12687,6 +13122,15 @@
      "proj": 17.58
     },
     {
+     "id": "138000-160620",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "JAX",
+     "salary": 6700.0,
+     "proj": 12.29
+    },
+    {
      "id": "138000-87467",
      "name": "Chuba Hubbard",
      "pos": "RB",
@@ -12694,15 +13138,6 @@
      "team": "CAR",
      "salary": 8600.0,
      "proj": 18.12
-    },
-    {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "slot": "RB",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
     },
     {
      "id": "138000-103564",
@@ -12762,8 +13197,11 @@
   },
   {
    "n": 146,
-   "salary": 58800.0,
-   "proj": 97.47,
+   "submitted": true,
+   "ceiling": 116.22,
+   "sim_mean": 87.63,
+   "salary": 55800.0,
+   "proj": 89.39,
    "players": [
     {
      "id": "138000-30231",
@@ -12784,13 +13222,13 @@
      "proj": 8.12
     },
     {
-     "id": "138000-136855",
-     "name": "Bijan Robinson",
+     "id": "138000-103308",
+     "name": "Jawhar Jordan",
      "pos": "RB",
      "slot": "RB",
-     "team": "ATL",
-     "salary": 8500.0,
-     "proj": 14.04
+     "team": "HOU",
+     "salary": 5500.0,
+     "proj": 5.96
     },
     {
      "id": "138000-169776",
@@ -12850,17 +13288,20 @@
   },
   {
    "n": 147,
-   "salary": 57200.0,
-   "proj": 102.68,
+   "submitted": true,
+   "ceiling": 132.04,
+   "sim_mean": 101.09,
+   "salary": 56400.0,
+   "proj": 103.15,
    "players": [
     {
-     "id": "138000-26483",
-     "name": "Geno Smith",
+     "id": "138000-119606",
+     "name": "Bryce Young",
      "pos": "QB",
      "slot": "QB",
-     "team": "NYJ",
-     "salary": 6800.0,
-     "proj": 17.58
+     "team": "CAR",
+     "salary": 7400.0,
+     "proj": 19.73
     },
     {
      "id": "138000-167031",
@@ -12881,15 +13322,6 @@
      "proj": 12.79
     },
     {
-     "id": "138000-112745",
-     "name": "Drake London",
-     "pos": "WR",
-     "slot": "WR",
-     "team": "ATL",
-     "salary": 7300.0,
-     "proj": 10.42
-    },
-    {
      "id": "138000-103564",
      "name": "Garrett Wilson",
      "pos": "WR",
@@ -12897,6 +13329,15 @@
      "team": "NYJ",
      "salary": 6700.0,
      "proj": 12.18
+    },
+    {
+     "id": "138000-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5500.0,
+     "proj": 9.82
     },
     {
      "id": "138000-166916",
@@ -12917,13 +13358,13 @@
      "proj": 3.45
     },
     {
-     "id": "138000-72731",
-     "name": "Josh Jacobs",
-     "pos": "RB",
+     "id": "138000-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
      "slot": "FLEX",
-     "team": "GB",
-     "salary": 7000.0,
-     "proj": 13.06
+     "team": "CAR",
+     "salary": 7400.0,
+     "proj": 11.98
     },
     {
      "id": "138000-12543",
@@ -12938,6 +13379,9 @@
   },
   {
    "n": 148,
+   "submitted": true,
+   "ceiling": 143.37,
+   "sim_mean": 112.26,
    "salary": 60000.0,
    "proj": 114.04,
    "players": [
@@ -13026,6 +13470,9 @@
   },
   {
    "n": 149,
+   "submitted": true,
+   "ceiling": 128.28,
+   "sim_mean": 96.26,
    "salary": 56200.0,
    "proj": 99.13,
    "players": [
@@ -13114,17 +13561,20 @@
   },
   {
    "n": 150,
-   "salary": 58000.0,
-   "proj": 99.57,
+   "submitted": true,
+   "ceiling": 141.97,
+   "sim_mean": 109.21,
+   "salary": 59800.0,
+   "proj": 110.77,
    "players": [
     {
-     "id": "138000-102933",
-     "name": "Kedon Slovis",
+     "id": "138000-119606",
+     "name": "Bryce Young",
      "pos": "QB",
      "slot": "QB",
-     "team": "ARI",
-     "salary": 6700.0,
-     "proj": 14.69
+     "team": "CAR",
+     "salary": 7400.0,
+     "proj": 19.73
     },
     {
      "id": "138000-167031",
@@ -13154,13 +13604,13 @@
      "proj": 12.6
     },
     {
-     "id": "138000-171332",
-     "name": "Reggie Virgil",
+     "id": "138000-201547",
+     "name": "Jalen Coker",
      "pos": "WR",
      "slot": "WR",
-     "team": "ARI",
-     "salary": 5100.0,
-     "proj": 5.1
+     "team": "CAR",
+     "salary": 6100.0,
+     "proj": 11.86
     },
     {
      "id": "138000-112295",
@@ -13181,13 +13631,13 @@
      "proj": 8.98
     },
     {
-     "id": "138000-89493",
-     "name": "Chase Brown",
+     "id": "138000-112057",
+     "name": "Jaylen Warren",
      "pos": "RB",
      "slot": "FLEX",
-     "team": "CIN",
-     "salary": 7100.0,
-     "proj": 13.73
+     "team": "PIT",
+     "salary": 7200.0,
+     "proj": 13.13
     },
     {
      "id": "138000-12533",
