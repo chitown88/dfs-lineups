@@ -5,6 +5,14 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = x => (Math.round(x * 10) / 10).toFixed(1);
 
+  // times in the viewer's own time zone, 12-hour: '2:05pm'
+  const clock = d => d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit', hour12: true })
+    .replace(/\s*([ap])\.?\s*m\.?/i, (_, a) => a.toLowerCase() + 'm');
+  const day = d => d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
+  const zone = d => (new Intl.DateTimeFormat(undefined, { timeZoneName: 'short' })
+    .formatToParts(d).find(p => p.type === 'timeZoneName') || {}).value || '';
+  const when = d => `${day(d)}, ${clock(d)} ${zone(d)}`.trim();
+
   let rules = null, weeks = [], week = null, lineups = [], view = 'L', scope = 'S', open = new Set();
   // column sorting per table: key + direction (1 = ascending, -1 = descending)
   const sort = { L: { key: 'rank', dir: 1 }, P: { key: 'pos', dir: 1 } };
@@ -58,9 +66,10 @@
     if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
     $('title').innerHTML = `Week ${week.week} <span>${esc(week.source)} ${esc(week.slate)}</span>`;
     const nSub = week.submitted ?? week.lineups;
+    const built = week.generated_utc ? when(new Date(week.generated_utc)) : week.generated;
     $('meta').textContent = nSub < week.lineups
-      ? `${nSub} submitted of ${week.lineups} built · ${week.generated}`
-      : `${week.lineups} lineups · built ${week.generated}`;
+      ? `${nSub} submitted of ${week.lineups} built · ${built}`
+      : `${week.lineups} lineups · built ${built}`;
     $('files').innerHTML = week.files.map(f =>
       `<a class="btn" href="weeks/${encodeURIComponent(week.id)}/${encodeURIComponent(f.file)}" download>${esc(f.label)}</a>`).join('');
     lineups = (await getJSON(`weeks/${encodeURIComponent(id)}/lineups.json`)).lineups
@@ -90,7 +99,10 @@
         if (state === 'pre') {
           const teams = {};
           (ev.competitions?.[0]?.competitors || []).forEach(c => { teams[Scoring.team(c.team?.abbreviation)] = { score: 0 }; });
-          return { id: ev.id, state: 'pre', detail: ev.status?.type?.shortDetail || '', teams, players: [], fgs: [], tds: {} };
+          const kick = ev.date ? new Date(ev.date) : null;           // kickoff in the viewer's time zone
+          const detail = kick && !isNaN(kick) ? `${kick.toLocaleDateString(undefined, { weekday: 'short' })} ${clock(kick)}`
+                                             : (ev.status?.type?.shortDetail || '');
+          return { id: ev.id, state: 'pre', detail, teams, players: [], fgs: [], tds: {} };
         }
         const g = Scoring.parseGame(await getJSON(`${ESPN}/summary?event=${ev.id}`));
         if (g.state === 'post') finished[ev.id] = g;
@@ -98,7 +110,7 @@
       }));
       games = parsed;
       showError('');
-      $('sUpd').textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      $('sUpd').textContent = clock(new Date());
     } catch (err) {
       showError(`Couldn't reach ESPN for live scores (${err.message}). Downloads still work; try Refresh in a minute.`);
     }
