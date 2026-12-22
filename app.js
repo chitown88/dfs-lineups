@@ -4,6 +4,8 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = x => (Math.round(x * 10) / 10).toFixed(1);
+  const PLAYOFF_NAMES = { 19: 'Wild Card', 20: 'Divisional', 21: 'Conference', 22: 'Super Bowl' };
+  const weekLabel = w => PLAYOFF_NAMES[w] || `Week ${w}`;
 
   // times in the viewer's own time zone, 12-hour: '2:05pm'
   const clock = d => d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit', hour12: true })
@@ -53,8 +55,9 @@
     try {
       [rules, weeks] = await Promise.all([getJSON('rules.json'), getJSON('weeks.json').then(d => d.weeks)]);
     } catch (e) { showError(`Couldn't load the site data: ${e.message}`); return; }
-    $('week').innerHTML = weeks.map(w =>
-      `<option value="${esc(w.id)}">${w.season} week ${w.week} · ${esc(w.source)} ${esc(w.slate)}</option>`).join('');
+    // first dropdown: seasons, newest first (weeks.json is already newest first)
+    const seasons = [...new Set(weeks.map(w => w.season))];
+    $('season').innerHTML = seasons.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
     const fromHash = weeks.find(w => '#' + w.id === location.hash);
     await loadWeek((fromHash || weeks[0])?.id);
   }
@@ -62,9 +65,17 @@
   async function loadWeek(id) {
     week = weeks.find(w => w.id === id);
     if (!week) { showError('No weeks published yet.'); return; }
-    $('week').value = id;
+    // season -> its weeks -> that week's platform + slate entries
+    $('season').value = String(week.season);
+    const inSeason = weeks.filter(w => w.season === week.season);
+    const wks = [...new Set(inSeason.map(w => w.week))];
+    $('week').innerHTML = wks.map(k => `<option value="${esc(k)}">${esc(weekLabel(k))}</option>`).join('');
+    $('week').value = String(week.week);
+    $('slate').innerHTML = inSeason.filter(w => w.week === week.week)
+      .map(w => `<option value="${esc(w.id)}">${esc(w.source)} ${esc(w.slate)}</option>`).join('');
+    $('slate').value = id;
     if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
-    $('title').innerHTML = `Week ${week.week} <span>${esc(week.source)} ${esc(week.slate)}</span>`;
+    $('title').innerHTML = `${esc(weekLabel(week.week))} <span>${esc(week.source)} ${esc(week.slate)}</span>`;
     const nSub = week.submitted ?? week.lineups;
     const built = week.generated_utc ? when(new Date(week.generated_utc)) : week.generated;
     $('meta').textContent = nSub < week.lineups
@@ -221,7 +232,15 @@
     const tr = e.target.closest('tr.lu');
     if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(tr); }
   });
-  $('week').addEventListener('change', e => loadWeek(e.target.value));
+  $('season').addEventListener('change', e => {
+    const first = weeks.find(w => String(w.season) === e.target.value);   // latest week, newest slate
+    if (first) loadWeek(first.id);
+  });
+  $('week').addEventListener('change', e => {
+    const first = weeks.find(w => w.season === week.season && String(w.week) === e.target.value);
+    if (first) loadWeek(first.id);
+  });
+  $('slate').addEventListener('change', e => loadWeek(e.target.value));
   $('refresh').addEventListener('click', refresh);
   for (const [id, v] of [['tabL', 'L'], ['tabP', 'P']]) {
     $(id).addEventListener('click', () => {
