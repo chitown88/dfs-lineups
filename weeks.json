@@ -13,8 +13,8 @@
    "slate": "Main",
    "lineups": 500,
    "submitted": 150,
-   "generated": "2026-12-24 08:31",
-   "generated_utc": "2026-12-24T08:31:02+00:00",
+   "generated": "2026-12-24 09:08",
+   "generated_utc": "2026-12-24T09:08:50+00:00",
    "files": [
     {
      "file": "ids.csv",
@@ -47,8 +47,8 @@
    "slate": "Sat Main",
    "lineups": 300,
    "submitted": 150,
-   "generated": "2026-12-24 08:28",
-   "generated_utc": "2026-12-24T08:28:59+00:00",
+   "generated": "2026-12-24 09:07",
+   "generated_utc": "2026-12-24T09:07:02+00:00",
    "files": [
     {
      "file": "ids.csv",
@@ -81,8 +81,8 @@
    "slate": "Fri Main",
    "lineups": 300,
    "submitted": 150,
-   "generated": "2026-12-24 08:25",
-   "generated_utc": "2026-12-24T08:25:15+00:00",
+   "generated": "2026-12-24 09:06",
+   "generated_utc": "2026-12-24T09:06:11+00:00",
    "files": [
     {
      "file": "ids.csv",
