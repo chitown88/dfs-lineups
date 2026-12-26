@@ -1,6 +1,40 @@
 {
  "weeks": [
   {
+   "id": "2026_wk16_fanduel_fri-main",
+   "season": 2026,
+   "week": 16,
+   "espn": {
+    "season": 2026,
+    "seasontype": 2,
+    "week": 16
+   },
+   "source": "FanDuel",
+   "slate": "Fri Main",
+   "lineups": 300,
+   "submitted": 150,
+   "generated": "2026-12-26 11:06",
+   "generated_utc": "2026-12-26T11:06:06+00:00",
+   "files": [
+    {
+     "file": "ids.csv",
+     "label": "Upload file (IDs)"
+    },
+    {
+     "file": "names_ids.csv",
+     "label": "Upload file (ID:Name)"
+    },
+    {
+     "file": "names.csv",
+     "label": "Lineups with names"
+    },
+    {
+     "file": "exposure.csv",
+     "label": "Player exposure"
+    }
+   ]
+  },
+  {
    "id": "2026_wk16_fanduel_main",
    "season": 2026,
    "week": 16,
@@ -49,40 +83,6 @@
    "submitted": 150,
    "generated": "2026-12-26 10:44",
    "generated_utc": "2026-12-26T10:44:04+00:00",
-   "files": [
-    {
-     "file": "ids.csv",
-     "label": "Upload file (IDs)"
-    },
-    {
-     "file": "names_ids.csv",
-     "label": "Upload file (ID:Name)"
-    },
-    {
-     "file": "names.csv",
-     "label": "Lineups with names"
-    },
-    {
-     "file": "exposure.csv",
-     "label": "Player exposure"
-    }
-   ]
-  },
-  {
-   "id": "2026_wk16_fanduel_fri-main",
-   "season": 2026,
-   "week": 16,
-   "espn": {
-    "season": 2026,
-    "seasontype": 2,
-    "week": 16
-   },
-   "source": "FanDuel",
-   "slate": "Fri Main",
-   "lineups": 300,
-   "submitted": 150,
-   "generated": "2026-12-26 10:20",
-   "generated_utc": "2026-12-26T10:20:09+00:00",
    "files": [
     {
      "file": "ids.csv",
