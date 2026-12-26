@@ -1,7 +1,7 @@
 {
  "weeks": [
   {
-   "id": "2026_wk16_fanduel_fri-main",
+   "id": "2026_wk16_fanduel_sat-main",
    "season": 2026,
    "week": 16,
    "espn": {
@@ -10,11 +10,11 @@
     "week": 16
    },
    "source": "FanDuel",
-   "slate": "Fri Main",
+   "slate": "Sat Main",
    "lineups": 300,
    "submitted": 150,
-   "generated": "2026-12-26 11:06",
-   "generated_utc": "2026-12-26T11:06:06+00:00",
+   "generated": "2026-12-26 20:04",
+   "generated_utc": "2026-12-26T20:04:31+00:00",
    "files": [
     {
      "file": "ids.csv",
@@ -47,8 +47,8 @@
    "slate": "Main",
    "lineups": 500,
    "submitted": 150,
-   "generated": "2026-12-26 10:46",
-   "generated_utc": "2026-12-26T10:46:01+00:00",
+   "generated": "2026-12-26 11:11",
+   "generated_utc": "2026-12-26T11:11:06+00:00",
    "files": [
     {
      "file": "ids.csv",
@@ -69,7 +69,7 @@
    ]
   },
   {
-   "id": "2026_wk16_fanduel_sat-main",
+   "id": "2026_wk16_fanduel_fri-main",
    "season": 2026,
    "week": 16,
    "espn": {
@@ -78,11 +78,11 @@
     "week": 16
    },
    "source": "FanDuel",
-   "slate": "Sat Main",
+   "slate": "Fri Main",
    "lineups": 300,
    "submitted": 150,
-   "generated": "2026-12-26 10:44",
-   "generated_utc": "2026-12-26T10:44:04+00:00",
+   "generated": "2026-12-26 11:06",
+   "generated_utc": "2026-12-26T11:06:06+00:00",
    "files": [
     {
      "file": "ids.csv",
