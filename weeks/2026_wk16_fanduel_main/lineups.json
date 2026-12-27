@@ -1731,7 +1731,7 @@
   },
   {
    "n": 20,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 136.02,
    "sim_mean": 104.41,
    "salary": 56600.0,
@@ -2732,7 +2732,7 @@
   },
   {
    "n": 31,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 137.07,
    "sim_mean": 104.59,
    "salary": 58700.0,
@@ -5280,7 +5280,7 @@
   },
   {
    "n": 59,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 132.01,
    "sim_mean": 99.26,
    "salary": 56600.0,
@@ -6281,7 +6281,7 @@
   },
   {
    "n": 70,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 136.6,
    "sim_mean": 105.56,
    "salary": 57200.0,
@@ -7646,7 +7646,7 @@
   },
   {
    "n": 85,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 127.65,
    "sim_mean": 96.68,
    "salary": 55500.0,
@@ -9557,7 +9557,7 @@
   },
   {
    "n": 106,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 135.52,
    "sim_mean": 104.99,
    "salary": 56100.0,
@@ -10012,7 +10012,7 @@
   },
   {
    "n": 111,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 134.71,
    "sim_mean": 103.26,
    "salary": 59500.0,
@@ -14289,7 +14289,7 @@
   },
   {
    "n": 158,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 135.56,
    "sim_mean": 102.4,
    "salary": 56600.0,
@@ -14653,7 +14653,7 @@
   },
   {
    "n": 162,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 131.24,
    "sim_mean": 100.33,
    "salary": 58200.0,
@@ -14926,7 +14926,7 @@
   },
   {
    "n": 165,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 139.49,
    "sim_mean": 107.05,
    "salary": 53200.0,
@@ -15472,7 +15472,7 @@
   },
   {
    "n": 171,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 136.04,
    "sim_mean": 104.32,
    "salary": 58300.0,
@@ -15836,7 +15836,7 @@
   },
   {
    "n": 175,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 128.73,
    "sim_mean": 95.28,
    "salary": 54400.0,
@@ -19021,7 +19021,7 @@
   },
   {
    "n": 210,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 136.02,
    "sim_mean": 104.26,
    "salary": 56900.0,
@@ -20750,7 +20750,7 @@
   },
   {
    "n": 229,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 128.59,
    "sim_mean": 97.83,
    "salary": 55800.0,
@@ -22024,7 +22024,7 @@
   },
   {
    "n": 243,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 128.97,
    "sim_mean": 97.67,
    "salary": 56600.0,
@@ -23935,7 +23935,7 @@
   },
   {
    "n": 264,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 127.91,
    "sim_mean": 96.51,
    "salary": 57600.0,
@@ -24208,7 +24208,7 @@
   },
   {
    "n": 267,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 130.65,
    "sim_mean": 99.19,
    "salary": 55400.0,
@@ -25118,7 +25118,7 @@
   },
   {
    "n": 277,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 132.26,
    "sim_mean": 99.6,
    "salary": 54700.0,
@@ -25482,7 +25482,7 @@
   },
   {
    "n": 281,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 128.38,
    "sim_mean": 97.53,
    "salary": 59900.0,
@@ -28212,7 +28212,7 @@
   },
   {
    "n": 311,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 136.48,
    "sim_mean": 103.96,
    "salary": 53900.0,
@@ -29304,7 +29304,7 @@
   },
   {
    "n": 323,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 137.57,
    "sim_mean": 104.91,
    "salary": 52500.0,
@@ -29668,7 +29668,7 @@
   },
   {
    "n": 327,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 139.84,
    "sim_mean": 107.59,
    "salary": 59600.0,
@@ -33581,7 +33581,7 @@
   },
   {
    "n": 370,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 131.56,
    "sim_mean": 98.93,
    "salary": 55400.0,
@@ -33945,7 +33945,7 @@
   },
   {
    "n": 374,
-   "submitted": true,
+   "submitted": false,
    "ceiling": 134.56,
    "sim_mean": 103.38,
    "salary": 57700.0,
@@ -45497,6 +45497,9106 @@
      "team": "NYJ",
      "salary": 4200.0,
      "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 501,
+   "submitted": true,
+   "ceiling": 138.3,
+   "sim_mean": 104.15,
+   "salary": 59700.0,
+   "proj": 106.32,
+   "players": [
+    {
+     "id": "138337-119670",
+     "name": "Carson Beck",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ARI",
+     "salary": 6600.0,
+     "proj": 15.01
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-167636",
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5500.0,
+     "proj": 8.57
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-12555",
+     "name": "Ravens",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "BAL",
+     "salary": 4900.0,
+     "proj": 7.74
+    }
+   ]
+  },
+  {
+   "n": 502,
+   "submitted": false,
+   "ceiling": 131.1,
+   "sim_mean": 99.85,
+   "salary": 58800.0,
+   "proj": 101.43,
+   "players": [
+    {
+     "id": "138337-57439",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "KC",
+     "salary": 8300.0,
+     "proj": 17.86
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-171332",
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 5300.0,
+     "proj": 6.79
+    },
+    {
+     "id": "138337-86080",
+     "name": "Kyle Pitts",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ATL",
+     "salary": 5400.0,
+     "proj": 5.04
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-12529",
+     "name": "Browns",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CLE",
+     "salary": 4600.0,
+     "proj": 6.84
+    }
+   ]
+  },
+  {
+   "n": 503,
+   "submitted": false,
+   "ceiling": 120.1,
+   "sim_mean": 90.38,
+   "salary": 51700.0,
+   "proj": 92.26,
+   "players": [
+    {
+     "id": "138337-63519",
+     "name": "Daniel Jones",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ATL",
+     "salary": 6400.0,
+     "proj": 15.79
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-39793",
+     "name": "George Kittle",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SF",
+     "salary": 6700.0,
+     "proj": 8.58
+    },
+    {
+     "id": "138337-154124",
+     "name": "Mitchell Evans",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "CAR",
+     "salary": 4400.0,
+     "proj": 3.2
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 504,
+   "submitted": false,
+   "ceiling": 129.97,
+   "sim_mean": 98.66,
+   "salary": 56700.0,
+   "proj": 100.04,
+   "players": [
+    {
+     "id": "138337-168356",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TEN",
+     "salary": 7300.0,
+     "proj": 18.68
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-111876",
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5600.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-92859",
+     "name": "Jalen Nailor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 4400.0,
+     "proj": 6.37
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-12555",
+     "name": "Ravens",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "BAL",
+     "salary": 4900.0,
+     "proj": 7.74
+    }
+   ]
+  },
+  {
+   "n": 505,
+   "submitted": true,
+   "ceiling": 137.67,
+   "sim_mean": 104.75,
+   "salary": 57900.0,
+   "proj": 107.02,
+   "players": [
+    {
+     "id": "138337-168356",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TEN",
+     "salary": 7300.0,
+     "proj": 18.68
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-12536",
+     "name": "Chiefs",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "KC",
+     "salary": 3800.0,
+     "proj": 5.52
+    }
+   ]
+  },
+  {
+   "n": 506,
+   "submitted": false,
+   "ceiling": 126.96,
+   "sim_mean": 96.2,
+   "salary": 58400.0,
+   "proj": 98.97,
+   "players": [
+    {
+     "id": "138337-57439",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "KC",
+     "salary": 8300.0,
+     "proj": 17.86
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-174486",
+     "name": "Dylan Sampson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CLE",
+     "salary": 5700.0,
+     "proj": 7.25
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-183649",
+     "name": "KC Concepcion",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5800.0,
+     "proj": 9.15
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-154124",
+     "name": "Mitchell Evans",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CAR",
+     "salary": 4400.0,
+     "proj": 3.2
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 507,
+   "submitted": true,
+   "ceiling": 139.28,
+   "sim_mean": 105.84,
+   "salary": 53800.0,
+   "proj": 107.4,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-92859",
+     "name": "Jalen Nailor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 4400.0,
+     "proj": 6.37
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 508,
+   "submitted": false,
+   "ceiling": 126.26,
+   "sim_mean": 96.42,
+   "salary": 57300.0,
+   "proj": 98.05,
+   "players": [
+    {
+     "id": "138337-57439",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "KC",
+     "salary": 8300.0,
+     "proj": 17.86
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-167110",
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5200.0,
+     "proj": 7.6
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-91101",
+     "name": "Tommy Tremble",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CAR",
+     "salary": 5200.0,
+     "proj": 6.39
+    },
+    {
+     "id": "138337-72297",
+     "name": "Rico Dowdle",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "PIT",
+     "salary": 5600.0,
+     "proj": 6.4
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 509,
+   "submitted": false,
+   "ceiling": 136.43,
+   "sim_mean": 104.73,
+   "salary": 57800.0,
+   "proj": 106.97,
+   "players": [
+    {
+     "id": "138337-119606",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CAR",
+     "salary": 7900.0,
+     "proj": 19.52
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-152148",
+     "name": "Gunnar Helm",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TEN",
+     "salary": 5100.0,
+     "proj": 6.97
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 510,
+   "submitted": false,
+   "ceiling": 118.45,
+   "sim_mean": 88.28,
+   "salary": 52600.0,
+   "proj": 90.04,
+   "players": [
+    {
+     "id": "138337-26483",
+     "name": "Geno Smith",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NYJ",
+     "salary": 7100.0,
+     "proj": 16.36
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-29253",
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 6500.0,
+     "proj": 9.11
+    },
+    {
+     "id": "138337-85635",
+     "name": "Charlie Kolar",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LAC",
+     "salary": 4800.0,
+     "proj": 3.84
+    },
+    {
+     "id": "138337-33076",
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "KC",
+     "salary": 6200.0,
+     "proj": 8.01
+    },
+    {
+     "id": "138337-12536",
+     "name": "Chiefs",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "KC",
+     "salary": 3800.0,
+     "proj": 5.52
+    }
+   ]
+  },
+  {
+   "n": 511,
+   "submitted": false,
+   "ceiling": 141.21,
+   "sim_mean": 108.05,
+   "salary": 54900.0,
+   "proj": 109.76,
+   "players": [
+    {
+     "id": "138337-168356",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TEN",
+     "salary": 7300.0,
+     "proj": 18.68
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 512,
+   "submitted": false,
+   "ceiling": 121.22,
+   "sim_mean": 92.33,
+   "salary": 51700.0,
+   "proj": 94.46,
+   "players": [
+    {
+     "id": "138337-57439",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "KC",
+     "salary": 8300.0,
+     "proj": 17.86
+    },
+    {
+     "id": "138337-157150",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NO",
+     "salary": 5400.0,
+     "proj": 7.78
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-72515",
+     "name": "Ian Thomas",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 4100.0,
+     "proj": 4.95
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 513,
+   "submitted": false,
+   "ceiling": 136.84,
+   "sim_mean": 105.08,
+   "salary": 54900.0,
+   "proj": 107.11,
+   "players": [
+    {
+     "id": "138337-119606",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CAR",
+     "salary": 7900.0,
+     "proj": 19.52
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-168054",
+     "name": "Mason Taylor",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NYJ",
+     "salary": 5000.0,
+     "proj": 6.34
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 514,
+   "submitted": false,
+   "ceiling": 135.26,
+   "sim_mean": 103.85,
+   "salary": 57700.0,
+   "proj": 105.81,
+   "players": [
+    {
+     "id": "138337-69189",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LAC",
+     "salary": 7600.0,
+     "proj": 18.57
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-71521",
+     "name": "Justice Hill",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 5600.0,
+     "proj": 7.09
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-86811",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TB",
+     "salary": 5000.0,
+     "proj": 7.33
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 515,
+   "submitted": false,
+   "ceiling": 117.58,
+   "sim_mean": 88.29,
+   "salary": 51500.0,
+   "proj": 91.34,
+   "players": [
+    {
+     "id": "138337-87691",
+     "name": "Malik Willis",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "MIA",
+     "salary": 6700.0,
+     "proj": 14.89
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-158968",
+     "name": "Jonathon Brooks",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 5400.0,
+     "proj": 4.16
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-133477",
+     "name": "Darnell Washington",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "PIT",
+     "salary": 4700.0,
+     "proj": 6.14
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 516,
+   "submitted": false,
+   "ceiling": 131.28,
+   "sim_mean": 100.02,
+   "salary": 57800.0,
+   "proj": 102.29,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-152103",
+     "name": "Jaylen Wright",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 3.8
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-33076",
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "KC",
+     "salary": 6200.0,
+     "proj": 8.01
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 517,
+   "submitted": false,
+   "ceiling": 113.08,
+   "sim_mean": 84.99,
+   "salary": 53200.0,
+   "proj": 86.83,
+   "players": [
+    {
+     "id": "138337-30231",
+     "name": "Jacoby Brissett",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BAL",
+     "salary": 6800.0,
+     "proj": 16.33
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-167110",
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5200.0,
+     "proj": 7.6
+    },
+    {
+     "id": "138337-184917",
+     "name": "Elijah Sarratt",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 4000.0,
+     "proj": 4.25
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-52436",
+     "name": "Mark Andrews",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "BAL",
+     "salary": 5300.0,
+     "proj": 5.04
+    },
+    {
+     "id": "138337-158974",
+     "name": "Xavier Worthy",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "KC",
+     "salary": 5400.0,
+     "proj": 4.46
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 518,
+   "submitted": false,
+   "ceiling": 111.69,
+   "sim_mean": 83.31,
+   "salary": 58100.0,
+   "proj": 85.41,
+   "players": [
+    {
+     "id": "138337-119606",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CAR",
+     "salary": 7900.0,
+     "proj": 19.52
+    },
+    {
+     "id": "138337-167881",
+     "name": "Kaelon Black",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 5300.0,
+     "proj": 3.26
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-111876",
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5600.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-133477",
+     "name": "Darnell Washington",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "PIT",
+     "salary": 4700.0,
+     "proj": 6.14
+    },
+    {
+     "id": "138337-90428",
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 6000.0,
+     "proj": 4.66
+    },
+    {
+     "id": "138337-12555",
+     "name": "Ravens",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "BAL",
+     "salary": 4900.0,
+     "proj": 7.74
+    }
+   ]
+  },
+  {
+   "n": 519,
+   "submitted": false,
+   "ceiling": 129.39,
+   "sim_mean": 98.47,
+   "salary": 59500.0,
+   "proj": 99.8,
+   "players": [
+    {
+     "id": "138337-26483",
+     "name": "Geno Smith",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NYJ",
+     "salary": 7100.0,
+     "proj": 16.36
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-102696",
+     "name": "John Metchie",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 4800.0,
+     "proj": 4.49
+    },
+    {
+     "id": "138337-89613",
+     "name": "Simi Fehoko",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 4900.0,
+     "proj": 5.83
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 520,
+   "submitted": true,
+   "ceiling": 137.65,
+   "sim_mean": 105.5,
+   "salary": 54300.0,
+   "proj": 106.92,
+   "players": [
+    {
+     "id": "138337-41535",
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TB",
+     "salary": 7400.0,
+     "proj": 16.68
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-206341",
+     "name": "Ted Hurst",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5600.0,
+     "proj": 9.3
+    },
+    {
+     "id": "138337-33076",
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "KC",
+     "salary": 6200.0,
+     "proj": 8.01
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-12555",
+     "name": "Ravens",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "BAL",
+     "salary": 4900.0,
+     "proj": 7.74
+    }
+   ]
+  },
+  {
+   "n": 521,
+   "submitted": false,
+   "ceiling": 123.32,
+   "sim_mean": 93.43,
+   "salary": 55100.0,
+   "proj": 94.67,
+   "players": [
+    {
+     "id": "138337-69189",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LAC",
+     "salary": 7600.0,
+     "proj": 18.57
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-128805",
+     "name": "KeAndre Lambert-Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 4500.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-183828",
+     "name": "Kevin Coleman",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 4900.0,
+     "proj": 5.27
+    },
+    {
+     "id": "138337-89613",
+     "name": "Simi Fehoko",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 4900.0,
+     "proj": 5.83
+    },
+    {
+     "id": "138337-85635",
+     "name": "Charlie Kolar",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LAC",
+     "salary": 4800.0,
+     "proj": 3.84
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 522,
+   "submitted": true,
+   "ceiling": 137.86,
+   "sim_mean": 105.21,
+   "salary": 55100.0,
+   "proj": 106.52,
+   "players": [
+    {
+     "id": "138337-168356",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TEN",
+     "salary": 7300.0,
+     "proj": 18.68
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-103511",
+     "name": "Devaughn Vele",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5300.0,
+     "proj": 6.01
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-206341",
+     "name": "Ted Hurst",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5600.0,
+     "proj": 9.3
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 523,
+   "submitted": true,
+   "ceiling": 133.63,
+   "sim_mean": 102.25,
+   "salary": 54600.0,
+   "proj": 103.95,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-167636",
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5500.0,
+     "proj": 8.57
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-29253",
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 6500.0,
+     "proj": 9.11
+    },
+    {
+     "id": "138337-86811",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TB",
+     "salary": 5000.0,
+     "proj": 7.33
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 524,
+   "submitted": false,
+   "ceiling": 111.13,
+   "sim_mean": 82.2,
+   "salary": 53800.0,
+   "proj": 83.86,
+   "players": [
+    {
+     "id": "138337-63519",
+     "name": "Daniel Jones",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ATL",
+     "salary": 6400.0,
+     "proj": 15.79
+    },
+    {
+     "id": "138337-110868",
+     "name": "Josh Williams",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 5300.0,
+     "proj": 5.63
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-151741",
+     "name": "Jack Bech",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5100.0,
+     "proj": 4.34
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-72297",
+     "name": "Rico Dowdle",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "PIT",
+     "salary": 5600.0,
+     "proj": 6.4
+    },
+    {
+     "id": "138337-12537",
+     "name": "Raiders",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LV",
+     "salary": 4000.0,
+     "proj": 6.06
+    }
+   ]
+  },
+  {
+   "n": 525,
+   "submitted": false,
+   "ceiling": 130.4,
+   "sim_mean": 99.3,
+   "salary": 52700.0,
+   "proj": 101.2,
+   "players": [
+    {
+     "id": "138337-69189",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LAC",
+     "salary": 7600.0,
+     "proj": 18.57
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-169410",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 11.45
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-172699",
+     "name": "Harold Fannin",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 8.21
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 526,
+   "submitted": false,
+   "ceiling": 128.47,
+   "sim_mean": 98.07,
+   "salary": 56300.0,
+   "proj": 99.88,
+   "players": [
+    {
+     "id": "138337-168356",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TEN",
+     "salary": 7300.0,
+     "proj": 18.68
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-103511",
+     "name": "Devaughn Vele",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5300.0,
+     "proj": 6.01
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-86811",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TB",
+     "salary": 5000.0,
+     "proj": 7.33
+    },
+    {
+     "id": "138337-172699",
+     "name": "Harold Fannin",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 8.21
+    },
+    {
+     "id": "138337-12555",
+     "name": "Ravens",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "BAL",
+     "salary": 4900.0,
+     "proj": 7.74
+    }
+   ]
+  },
+  {
+   "n": 527,
+   "submitted": false,
+   "ceiling": 116.11,
+   "sim_mean": 86.85,
+   "salary": 51800.0,
+   "proj": 89.85,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-110868",
+     "name": "Josh Williams",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 5300.0,
+     "proj": 5.63
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-71351",
+     "name": "Charlie Woerner",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ATL",
+     "salary": 4200.0,
+     "proj": 3.53
+    },
+    {
+     "id": "138337-206341",
+     "name": "Ted Hurst",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "TB",
+     "salary": 5600.0,
+     "proj": 9.3
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 528,
+   "submitted": true,
+   "ceiling": 132.58,
+   "sim_mean": 101.88,
+   "salary": 57600.0,
+   "proj": 104.11,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-167636",
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5500.0,
+     "proj": 8.57
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 529,
+   "submitted": false,
+   "ceiling": 131.57,
+   "sim_mean": 101.07,
+   "salary": 54800.0,
+   "proj": 102.83,
+   "players": [
+    {
+     "id": "138337-69189",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LAC",
+     "salary": 7600.0,
+     "proj": 18.57
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-120639",
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 5400.0,
+     "proj": 8.17
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-152148",
+     "name": "Gunnar Helm",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TEN",
+     "salary": 5100.0,
+     "proj": 6.97
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 530,
+   "submitted": false,
+   "ceiling": 127.91,
+   "sim_mean": 97.57,
+   "salary": 51700.0,
+   "proj": 99.39,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5700.0,
+     "proj": 9.28
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-91931",
+     "name": "Greg Dulcich",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "MIA",
+     "salary": 4500.0,
+     "proj": 5.86
+    },
+    {
+     "id": "138337-40845",
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 5100.0,
+     "proj": 6.56
+    },
+    {
+     "id": "138337-12555",
+     "name": "Ravens",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "BAL",
+     "salary": 4900.0,
+     "proj": 7.74
+    }
+   ]
+  },
+  {
+   "n": 531,
+   "submitted": false,
+   "ceiling": 111.61,
+   "sim_mean": 83.03,
+   "salary": 50200.0,
+   "proj": 84.53,
+   "players": [
+    {
+     "id": "138337-94748",
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NE",
+     "salary": 6700.0,
+     "proj": 16.66
+    },
+    {
+     "id": "138337-157150",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NO",
+     "salary": 5400.0,
+     "proj": 7.78
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-111876",
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5600.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-90561",
+     "name": "Jerry Jeudy",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5100.0,
+     "proj": 5.12
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-39793",
+     "name": "George Kittle",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SF",
+     "salary": 6700.0,
+     "proj": 8.58
+    },
+    {
+     "id": "138337-169410",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 11.45
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 532,
+   "submitted": true,
+   "ceiling": 139.84,
+   "sim_mean": 105.57,
+   "salary": 51500.0,
+   "proj": 107.03,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-72515",
+     "name": "Ian Thomas",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 4100.0,
+     "proj": 4.95
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-12546",
+     "name": "Cardinals",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ARI",
+     "salary": 3300.0,
+     "proj": 5.58
+    }
+   ]
+  },
+  {
+   "n": 533,
+   "submitted": true,
+   "ceiling": 133.14,
+   "sim_mean": 101.31,
+   "salary": 59900.0,
+   "proj": 103.34,
+   "players": [
+    {
+     "id": "138337-30231",
+     "name": "Jacoby Brissett",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BAL",
+     "salary": 6800.0,
+     "proj": 16.33
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-172699",
+     "name": "Harold Fannin",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 8.21
+    },
+    {
+     "id": "138337-169410",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 11.45
+    },
+    {
+     "id": "138337-12537",
+     "name": "Raiders",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LV",
+     "salary": 4000.0,
+     "proj": 6.06
+    }
+   ]
+  },
+  {
+   "n": 534,
+   "submitted": false,
+   "ceiling": 133.4,
+   "sim_mean": 101.61,
+   "salary": 53700.0,
+   "proj": 103.73,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-86811",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TB",
+     "salary": 5000.0,
+     "proj": 7.33
+    },
+    {
+     "id": "138337-40845",
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 5100.0,
+     "proj": 6.56
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 535,
+   "submitted": false,
+   "ceiling": 117.79,
+   "sim_mean": 88.98,
+   "salary": 52800.0,
+   "proj": 90.41,
+   "players": [
+    {
+     "id": "138337-69189",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LAC",
+     "salary": 7600.0,
+     "proj": 18.57
+    },
+    {
+     "id": "138337-157150",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NO",
+     "salary": 5400.0,
+     "proj": 7.78
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-55635",
+     "name": "Chris Godwin",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5100.0,
+     "proj": 5.28
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-128805",
+     "name": "KeAndre Lambert-Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 4500.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-85635",
+     "name": "Charlie Kolar",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LAC",
+     "salary": 4800.0,
+     "proj": 3.84
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-12529",
+     "name": "Browns",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CLE",
+     "salary": 4600.0,
+     "proj": 6.84
+    }
+   ]
+  },
+  {
+   "n": 536,
+   "submitted": false,
+   "ceiling": 129.27,
+   "sim_mean": 98.24,
+   "salary": 58900.0,
+   "proj": 100.82,
+   "players": [
+    {
+     "id": "138337-57439",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "KC",
+     "salary": 8300.0,
+     "proj": 17.86
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-183649",
+     "name": "KC Concepcion",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5800.0,
+     "proj": 9.15
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-89613",
+     "name": "Simi Fehoko",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 4900.0,
+     "proj": 5.83
+    },
+    {
+     "id": "138337-133477",
+     "name": "Darnell Washington",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "PIT",
+     "salary": 4700.0,
+     "proj": 6.14
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 537,
+   "submitted": false,
+   "ceiling": 123.69,
+   "sim_mean": 93.34,
+   "salary": 56000.0,
+   "proj": 95.69,
+   "players": [
+    {
+     "id": "138337-41535",
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TB",
+     "salary": 7400.0,
+     "proj": 16.68
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5700.0,
+     "proj": 9.28
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-120639",
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 5400.0,
+     "proj": 8.17
+    },
+    {
+     "id": "138337-33076",
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "KC",
+     "salary": 6200.0,
+     "proj": 8.01
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-12537",
+     "name": "Raiders",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LV",
+     "salary": 4000.0,
+     "proj": 6.06
+    }
+   ]
+  },
+  {
+   "n": 538,
+   "submitted": false,
+   "ceiling": 128.28,
+   "sim_mean": 98.22,
+   "salary": 58000.0,
+   "proj": 100.45,
+   "players": [
+    {
+     "id": "138337-119606",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CAR",
+     "salary": 7900.0,
+     "proj": 19.52
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-129305",
+     "name": "Josh Downs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6400.0,
+     "proj": 7.01
+    },
+    {
+     "id": "138337-120639",
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 5400.0,
+     "proj": 8.17
+    },
+    {
+     "id": "138337-172699",
+     "name": "Harold Fannin",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 8.21
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 539,
+   "submitted": false,
+   "ceiling": 133.14,
+   "sim_mean": 102.93,
+   "salary": 54700.0,
+   "proj": 104.44,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-29253",
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 6500.0,
+     "proj": 9.11
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-12539",
+     "name": "Dolphins",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "MIA",
+     "salary": 3100.0,
+     "proj": 6.89
+    }
+   ]
+  },
+  {
+   "n": 540,
+   "submitted": false,
+   "ceiling": 131.21,
+   "sim_mean": 99.38,
+   "salary": 55700.0,
+   "proj": 100.78,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-151741",
+     "name": "Jack Bech",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5100.0,
+     "proj": 4.34
+    },
+    {
+     "id": "138337-29253",
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 6500.0,
+     "proj": 9.11
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-72515",
+     "name": "Ian Thomas",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 4100.0,
+     "proj": 4.95
+    },
+    {
+     "id": "138337-64808",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5000.0,
+     "proj": 7.3
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 541,
+   "submitted": true,
+   "ceiling": 136.76,
+   "sim_mean": 104.55,
+   "salary": 58200.0,
+   "proj": 106.28,
+   "players": [
+    {
+     "id": "138337-85607",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "SF",
+     "salary": 8500.0,
+     "proj": 21.0
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-71521",
+     "name": "Justice Hill",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 5600.0,
+     "proj": 7.09
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-29253",
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 6500.0,
+     "proj": 9.11
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-39793",
+     "name": "George Kittle",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SF",
+     "salary": 6700.0,
+     "proj": 8.58
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 542,
+   "submitted": false,
+   "ceiling": 131.2,
+   "sim_mean": 100.73,
+   "salary": 59400.0,
+   "proj": 103.08,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-25267",
+     "name": "Mack Hollins",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 6000.0,
+     "proj": 6.5
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 543,
+   "submitted": false,
+   "ceiling": 110.74,
+   "sim_mean": 83.45,
+   "salary": 53100.0,
+   "proj": 85.25,
+   "players": [
+    {
+     "id": "138337-85607",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "SF",
+     "salary": 8500.0,
+     "proj": 21.0
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-128633",
+     "name": "Kimani Vidal",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 4700.0,
+     "proj": 2.65
+    },
+    {
+     "id": "138337-170825",
+     "name": "Chris Bell",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5000.0,
+     "proj": 7.17
+    },
+    {
+     "id": "138337-38264",
+     "name": "Demarcus Robinson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 5200.0,
+     "proj": 5.84
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-152148",
+     "name": "Gunnar Helm",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TEN",
+     "salary": 5100.0,
+     "proj": 6.97
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 544,
+   "submitted": false,
+   "ceiling": 135.45,
+   "sim_mean": 104.57,
+   "salary": 60000.0,
+   "proj": 106.02,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-103511",
+     "name": "Devaughn Vele",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5300.0,
+     "proj": 6.01
+    },
+    {
+     "id": "138337-190930",
+     "name": "Ja'Kobi Lane",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 5500.0,
+     "proj": 8.28
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-184873",
+     "name": "Kenyon Sadiq",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NYJ",
+     "salary": 4900.0,
+     "proj": 3.25
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-12548",
+     "name": "Chargers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LAC",
+     "salary": 4700.0,
+     "proj": 8.73
+    }
+   ]
+  },
+  {
+   "n": 545,
+   "submitted": false,
+   "ceiling": 123.5,
+   "sim_mean": 94.19,
+   "salary": 52000.0,
+   "proj": 96.69,
+   "players": [
+    {
+     "id": "138337-94748",
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NE",
+     "salary": 6700.0,
+     "proj": 16.66
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-169410",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 11.45
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-120639",
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 5400.0,
+     "proj": 8.17
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-64808",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NO",
+     "salary": 5000.0,
+     "proj": 7.3
+    },
+    {
+     "id": "138337-206341",
+     "name": "Ted Hurst",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "TB",
+     "salary": 5600.0,
+     "proj": 9.3
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 546,
+   "submitted": false,
+   "ceiling": 137.73,
+   "sim_mean": 106.85,
+   "salary": 59500.0,
+   "proj": 107.49,
+   "players": [
+    {
+     "id": "138337-85607",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "SF",
+     "salary": 8500.0,
+     "proj": 21.0
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-134014",
+     "name": "Jordan Watkins",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 5000.0,
+     "proj": 5.38
+    },
+    {
+     "id": "138337-129305",
+     "name": "Josh Downs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6400.0,
+     "proj": 7.01
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 547,
+   "submitted": false,
+   "ceiling": 129.49,
+   "sim_mean": 98.43,
+   "salary": 59400.0,
+   "proj": 100.75,
+   "players": [
+    {
+     "id": "138337-119606",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CAR",
+     "salary": 7900.0,
+     "proj": 19.52
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-158412",
+     "name": "Braelon Allen",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6400.0,
+     "proj": 7.08
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-152148",
+     "name": "Gunnar Helm",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TEN",
+     "salary": 5100.0,
+     "proj": 6.97
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-12537",
+     "name": "Raiders",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LV",
+     "salary": 4000.0,
+     "proj": 6.06
+    }
+   ]
+  },
+  {
+   "n": 548,
+   "submitted": false,
+   "ceiling": 124.06,
+   "sim_mean": 94.35,
+   "salary": 54900.0,
+   "proj": 95.66,
+   "players": [
+    {
+     "id": "138337-94748",
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NE",
+     "salary": 6700.0,
+     "proj": 16.66
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-167636",
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5500.0,
+     "proj": 8.57
+    },
+    {
+     "id": "138337-25267",
+     "name": "Mack Hollins",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 6000.0,
+     "proj": 6.5
+    },
+    {
+     "id": "138337-39793",
+     "name": "George Kittle",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SF",
+     "salary": 6700.0,
+     "proj": 8.58
+    },
+    {
+     "id": "138337-40845",
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 5100.0,
+     "proj": 6.56
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 549,
+   "submitted": false,
+   "ceiling": 134.31,
+   "sim_mean": 103.01,
+   "salary": 59200.0,
+   "proj": 104.89,
+   "players": [
+    {
+     "id": "138337-119670",
+     "name": "Carson Beck",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ARI",
+     "salary": 6600.0,
+     "proj": 15.01
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-89613",
+     "name": "Simi Fehoko",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 4900.0,
+     "proj": 5.83
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-172699",
+     "name": "Harold Fannin",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 8.21
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-12548",
+     "name": "Chargers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LAC",
+     "salary": 4700.0,
+     "proj": 8.73
+    }
+   ]
+  },
+  {
+   "n": 550,
+   "submitted": false,
+   "ceiling": 137.5,
+   "sim_mean": 105.31,
+   "salary": 59300.0,
+   "proj": 107.25,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-183649",
+     "name": "KC Concepcion",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5800.0,
+     "proj": 9.15
+    },
+    {
+     "id": "138337-71351",
+     "name": "Charlie Woerner",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ATL",
+     "salary": 4200.0,
+     "proj": 3.53
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12549",
+     "name": "49ers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SF",
+     "salary": 4300.0,
+     "proj": 6.87
+    }
+   ]
+  },
+  {
+   "n": 551,
+   "submitted": false,
+   "ceiling": 126.17,
+   "sim_mean": 94.22,
+   "salary": 53800.0,
+   "proj": 96.08,
+   "players": [
+    {
+     "id": "138337-69189",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LAC",
+     "salary": 7600.0,
+     "proj": 18.57
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-120639",
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 5400.0,
+     "proj": 8.17
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-86811",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TB",
+     "salary": 5000.0,
+     "proj": 7.33
+    },
+    {
+     "id": "138337-85635",
+     "name": "Charlie Kolar",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 4800.0,
+     "proj": 3.84
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 552,
+   "submitted": false,
+   "ceiling": 131.84,
+   "sim_mean": 100.71,
+   "salary": 53100.0,
+   "proj": 102.36,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-128805",
+     "name": "KeAndre Lambert-Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 4500.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-169410",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 11.45
+    },
+    {
+     "id": "138337-12547",
+     "name": "Steelers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "PIT",
+     "salary": 4500.0,
+     "proj": 6.68
+    }
+   ]
+  },
+  {
+   "n": 553,
+   "submitted": false,
+   "ceiling": 123.69,
+   "sim_mean": 92.04,
+   "salary": 56400.0,
+   "proj": 94.11,
+   "players": [
+    {
+     "id": "138337-119670",
+     "name": "Carson Beck",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ARI",
+     "salary": 6600.0,
+     "proj": 15.01
+    },
+    {
+     "id": "138337-157150",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NO",
+     "salary": 5400.0,
+     "proj": 7.78
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-25267",
+     "name": "Mack Hollins",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 6000.0,
+     "proj": 6.5
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-171332",
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 5300.0,
+     "proj": 6.79
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 554,
+   "submitted": false,
+   "ceiling": 127.01,
+   "sim_mean": 95.45,
+   "salary": 53500.0,
+   "proj": 96.36,
+   "players": [
+    {
+     "id": "138337-119670",
+     "name": "Carson Beck",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ARI",
+     "salary": 6600.0,
+     "proj": 15.01
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-64496",
+     "name": "Olamide Zaccheaus",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 4500.0,
+     "proj": 5.21
+    },
+    {
+     "id": "138337-171332",
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 5300.0,
+     "proj": 6.79
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-39793",
+     "name": "George Kittle",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SF",
+     "salary": 6700.0,
+     "proj": 8.58
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 555,
+   "submitted": false,
+   "ceiling": 125.79,
+   "sim_mean": 96.01,
+   "salary": 52000.0,
+   "proj": 97.47,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-167636",
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5500.0,
+     "proj": 8.57
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-80353",
+     "name": "Robert Tonyan",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "PIT",
+     "salary": 4200.0,
+     "proj": 2.54
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 556,
+   "submitted": false,
+   "ceiling": 132.07,
+   "sim_mean": 100.14,
+   "salary": 53400.0,
+   "proj": 101.93,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5700.0,
+     "proj": 9.28
+    },
+    {
+     "id": "138337-167636",
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5500.0,
+     "proj": 8.57
+    },
+    {
+     "id": "138337-133477",
+     "name": "Darnell Washington",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "PIT",
+     "salary": 4700.0,
+     "proj": 6.14
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 557,
+   "submitted": false,
+   "ceiling": 133.06,
+   "sim_mean": 101.75,
+   "salary": 54400.0,
+   "proj": 103.83,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-154124",
+     "name": "Mitchell Evans",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CAR",
+     "salary": 4400.0,
+     "proj": 3.2
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 558,
+   "submitted": true,
+   "ceiling": 137.67,
+   "sim_mean": 105.84,
+   "salary": 58000.0,
+   "proj": 107.44,
+   "players": [
+    {
+     "id": "138337-119606",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CAR",
+     "salary": 7900.0,
+     "proj": 19.52
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-151789",
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 5400.0,
+     "proj": 7.17
+    },
+    {
+     "id": "138337-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5700.0,
+     "proj": 9.28
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-40845",
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NE",
+     "salary": 5100.0,
+     "proj": 6.56
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-12548",
+     "name": "Chargers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LAC",
+     "salary": 4700.0,
+     "proj": 8.73
+    }
+   ]
+  },
+  {
+   "n": 559,
+   "submitted": false,
+   "ceiling": 133.31,
+   "sim_mean": 102.71,
+   "salary": 56000.0,
+   "proj": 104.73,
+   "players": [
+    {
+     "id": "138337-63519",
+     "name": "Daniel Jones",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ATL",
+     "salary": 6400.0,
+     "proj": 15.79
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-133477",
+     "name": "Darnell Washington",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "PIT",
+     "salary": 4700.0,
+     "proj": 6.14
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 560,
+   "submitted": false,
+   "ceiling": 129.64,
+   "sim_mean": 99.64,
+   "salary": 57300.0,
+   "proj": 101.01,
+   "players": [
+    {
+     "id": "138337-57439",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "KC",
+     "salary": 8300.0,
+     "proj": 17.86
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-151741",
+     "name": "Jack Bech",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5100.0,
+     "proj": 4.34
+    },
+    {
+     "id": "138337-129305",
+     "name": "Josh Downs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6400.0,
+     "proj": 7.01
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-152148",
+     "name": "Gunnar Helm",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TEN",
+     "salary": 5100.0,
+     "proj": 6.97
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 561,
+   "submitted": false,
+   "ceiling": 130.35,
+   "sim_mean": 100.21,
+   "salary": 57200.0,
+   "proj": 102.44,
+   "players": [
+    {
+     "id": "138337-85607",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "SF",
+     "salary": 8500.0,
+     "proj": 21.0
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-151789",
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 5400.0,
+     "proj": 7.17
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-134014",
+     "name": "Jordan Watkins",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 5000.0,
+     "proj": 5.38
+    },
+    {
+     "id": "138337-85635",
+     "name": "Charlie Kolar",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LAC",
+     "salary": 4800.0,
+     "proj": 3.84
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 562,
+   "submitted": false,
+   "ceiling": 123.92,
+   "sim_mean": 94.14,
+   "salary": 51800.0,
+   "proj": 96.01,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5700.0,
+     "proj": 9.28
+    },
+    {
+     "id": "138337-69213",
+     "name": "Michael Pittman",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5200.0,
+     "proj": 4.11
+    },
+    {
+     "id": "138337-86811",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TB",
+     "salary": 5000.0,
+     "proj": 7.33
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12546",
+     "name": "Cardinals",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ARI",
+     "salary": 3300.0,
+     "proj": 5.58
+    }
+   ]
+  },
+  {
+   "n": 563,
+   "submitted": false,
+   "ceiling": 127.61,
+   "sim_mean": 97.11,
+   "salary": 58000.0,
+   "proj": 98.49,
+   "players": [
+    {
+     "id": "138337-94748",
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NE",
+     "salary": 6700.0,
+     "proj": 16.66
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-29253",
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 6500.0,
+     "proj": 9.11
+    },
+    {
+     "id": "138337-25267",
+     "name": "Mack Hollins",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 6000.0,
+     "proj": 6.5
+    },
+    {
+     "id": "138337-176734",
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NE",
+     "salary": 4800.0,
+     "proj": 3.32
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 564,
+   "submitted": false,
+   "ceiling": 123.43,
+   "sim_mean": 93.95,
+   "salary": 53300.0,
+   "proj": 95.51,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-167636",
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5500.0,
+     "proj": 8.57
+    },
+    {
+     "id": "138337-25267",
+     "name": "Mack Hollins",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 6000.0,
+     "proj": 6.5
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-40845",
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NE",
+     "salary": 5100.0,
+     "proj": 6.56
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-12539",
+     "name": "Dolphins",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "MIA",
+     "salary": 3100.0,
+     "proj": 6.89
+    }
+   ]
+  },
+  {
+   "n": 565,
+   "submitted": false,
+   "ceiling": 127.23,
+   "sim_mean": 95.89,
+   "salary": 59400.0,
+   "proj": 98.26,
+   "players": [
+    {
+     "id": "138337-119670",
+     "name": "Carson Beck",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ARI",
+     "salary": 6600.0,
+     "proj": 15.01
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-151789",
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 5400.0,
+     "proj": 7.17
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-91101",
+     "name": "Tommy Tremble",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CAR",
+     "salary": 5200.0,
+     "proj": 6.39
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 566,
+   "submitted": false,
+   "ceiling": 124.15,
+   "sim_mean": 91.77,
+   "salary": 54900.0,
+   "proj": 93.65,
+   "players": [
+    {
+     "id": "138337-119670",
+     "name": "Carson Beck",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ARI",
+     "salary": 6600.0,
+     "proj": 15.01
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-55635",
+     "name": "Chris Godwin",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5100.0,
+     "proj": 5.28
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-89613",
+     "name": "Simi Fehoko",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 4900.0,
+     "proj": 5.83
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 567,
+   "submitted": false,
+   "ceiling": 137.65,
+   "sim_mean": 105.99,
+   "salary": 57100.0,
+   "proj": 107.11,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-183251",
+     "name": "Zachariah Branch",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5700.0,
+     "proj": 6.85
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-12549",
+     "name": "49ers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SF",
+     "salary": 4300.0,
+     "proj": 6.87
+    }
+   ]
+  },
+  {
+   "n": 568,
+   "submitted": false,
+   "ceiling": 135.81,
+   "sim_mean": 104.89,
+   "salary": 55600.0,
+   "proj": 106.03,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-92859",
+     "name": "Jalen Nailor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 4400.0,
+     "proj": 6.37
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-64808",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NO",
+     "salary": 5000.0,
+     "proj": 7.3
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12529",
+     "name": "Browns",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CLE",
+     "salary": 4600.0,
+     "proj": 6.84
+    }
+   ]
+  },
+  {
+   "n": 569,
+   "submitted": false,
+   "ceiling": 127.82,
+   "sim_mean": 96.38,
+   "salary": 58000.0,
+   "proj": 98.32,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-183649",
+     "name": "KC Concepcion",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5800.0,
+     "proj": 9.15
+    },
+    {
+     "id": "138337-71705",
+     "name": "Noah Fant",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NO",
+     "salary": 4500.0,
+     "proj": 1.79
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-12537",
+     "name": "Raiders",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LV",
+     "salary": 4000.0,
+     "proj": 6.06
+    }
+   ]
+  },
+  {
+   "n": 570,
+   "submitted": true,
+   "ceiling": 136.15,
+   "sim_mean": 103.78,
+   "salary": 57200.0,
+   "proj": 105.89,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-154124",
+     "name": "Mitchell Evans",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CAR",
+     "salary": 4400.0,
+     "proj": 3.2
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 571,
+   "submitted": true,
+   "ceiling": 135.65,
+   "sim_mean": 103.56,
+   "salary": 58400.0,
+   "proj": 105.3,
+   "players": [
+    {
+     "id": "138337-94748",
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NE",
+     "salary": 6700.0,
+     "proj": 16.66
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-111876",
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5600.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-72515",
+     "name": "Ian Thomas",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 4100.0,
+     "proj": 4.95
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 572,
+   "submitted": true,
+   "ceiling": 138.63,
+   "sim_mean": 106.61,
+   "salary": 54800.0,
+   "proj": 108.48,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-91101",
+     "name": "Tommy Tremble",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CAR",
+     "salary": 5200.0,
+     "proj": 6.39
+    },
+    {
+     "id": "138337-89956",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5800.0,
+     "proj": 12.12
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 573,
+   "submitted": false,
+   "ceiling": 109.13,
+   "sim_mean": 81.68,
+   "salary": 54000.0,
+   "proj": 84.25,
+   "players": [
+    {
+     "id": "138337-26483",
+     "name": "Geno Smith",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NYJ",
+     "salary": 7100.0,
+     "proj": 16.36
+    },
+    {
+     "id": "138337-157150",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NO",
+     "salary": 5400.0,
+     "proj": 7.78
+    },
+    {
+     "id": "138337-158412",
+     "name": "Braelon Allen",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6400.0,
+     "proj": 7.08
+    },
+    {
+     "id": "138337-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5700.0,
+     "proj": 9.28
+    },
+    {
+     "id": "138337-172715",
+     "name": "Omar Cooper",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 5600.0,
+     "proj": 4.79
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-52436",
+     "name": "Mark Andrews",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "BAL",
+     "salary": 5300.0,
+     "proj": 5.04
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-12542",
+     "name": "Saints",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NO",
+     "salary": 3500.0,
+     "proj": 9.31
+    }
+   ]
+  },
+  {
+   "n": 574,
+   "submitted": false,
+   "ceiling": 136.64,
+   "sim_mean": 103.74,
+   "salary": 59100.0,
+   "proj": 105.65,
+   "players": [
+    {
+     "id": "138337-41535",
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TB",
+     "salary": 7400.0,
+     "proj": 16.68
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5700.0,
+     "proj": 9.28
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-12546",
+     "name": "Cardinals",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ARI",
+     "salary": 3300.0,
+     "proj": 5.58
+    }
+   ]
+  },
+  {
+   "n": 575,
+   "submitted": true,
+   "ceiling": 133.8,
+   "sim_mean": 101.1,
+   "salary": 59600.0,
+   "proj": 102.53,
+   "players": [
+    {
+     "id": "138337-119670",
+     "name": "Carson Beck",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ARI",
+     "salary": 6600.0,
+     "proj": 15.01
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 576,
+   "submitted": false,
+   "ceiling": 112.44,
+   "sim_mean": 83.81,
+   "salary": 51800.0,
+   "proj": 85.73,
+   "players": [
+    {
+     "id": "138337-69189",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LAC",
+     "salary": 7600.0,
+     "proj": 18.57
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-64555",
+     "name": "Calvin Ridley",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 4400.0,
+     "proj": 5.47
+    },
+    {
+     "id": "138337-55635",
+     "name": "Chris Godwin",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5100.0,
+     "proj": 5.28
+    },
+    {
+     "id": "138337-128805",
+     "name": "KeAndre Lambert-Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 4500.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-55335",
+     "name": "David Njoku",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LAC",
+     "salary": 4900.0,
+     "proj": 4.65
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-12547",
+     "name": "Steelers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "PIT",
+     "salary": 4500.0,
+     "proj": 6.68
+    }
+   ]
+  },
+  {
+   "n": 577,
+   "submitted": false,
+   "ceiling": 122.24,
+   "sim_mean": 94.04,
+   "salary": 51700.0,
+   "proj": 95.01,
+   "players": [
+    {
+     "id": "138337-85607",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "SF",
+     "salary": 8500.0,
+     "proj": 21.0
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-55635",
+     "name": "Chris Godwin",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5100.0,
+     "proj": 5.28
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-134014",
+     "name": "Jordan Watkins",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "SF",
+     "salary": 5000.0,
+     "proj": 5.38
+    },
+    {
+     "id": "138337-71351",
+     "name": "Charlie Woerner",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ATL",
+     "salary": 4200.0,
+     "proj": 3.53
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-12553",
+     "name": "Panthers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CAR",
+     "salary": 3600.0,
+     "proj": 8.34
+    }
+   ]
+  },
+  {
+   "n": 578,
+   "submitted": false,
+   "ceiling": 113.93,
+   "sim_mean": 83.9,
+   "salary": 52400.0,
+   "proj": 85.58,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-152103",
+     "name": "Jaylen Wright",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 3.8
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-190930",
+     "name": "Ja'Kobi Lane",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 5500.0,
+     "proj": 8.28
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-64808",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NO",
+     "salary": 5000.0,
+     "proj": 7.3
+    },
+    {
+     "id": "138337-184873",
+     "name": "Kenyon Sadiq",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "NYJ",
+     "salary": 4900.0,
+     "proj": 3.25
+    },
+    {
+     "id": "138337-12548",
+     "name": "Chargers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LAC",
+     "salary": 4700.0,
+     "proj": 8.73
+    }
+   ]
+  },
+  {
+   "n": 579,
+   "submitted": true,
+   "ceiling": 144.1,
+   "sim_mean": 111.19,
+   "salary": 59600.0,
+   "proj": 113.01,
+   "players": [
+    {
+     "id": "138337-168356",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TEN",
+     "salary": 7300.0,
+     "proj": 18.68
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-87770",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 8200.0,
+     "proj": 10.63
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-64808",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NO",
+     "salary": 5000.0,
+     "proj": 7.3
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-12547",
+     "name": "Steelers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "PIT",
+     "salary": 4500.0,
+     "proj": 6.68
+    }
+   ]
+  },
+  {
+   "n": 580,
+   "submitted": false,
+   "ceiling": 133.55,
+   "sim_mean": 102.05,
+   "salary": 57100.0,
+   "proj": 104.45,
+   "players": [
+    {
+     "id": "138337-94748",
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NE",
+     "salary": 6700.0,
+     "proj": 16.66
+    },
+    {
+     "id": "138337-157150",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NO",
+     "salary": 5400.0,
+     "proj": 7.78
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 581,
+   "submitted": true,
+   "ceiling": 144.99,
+   "sim_mean": 112.29,
+   "salary": 60000.0,
+   "proj": 113.79,
+   "players": [
+    {
+     "id": "138337-119606",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CAR",
+     "salary": 7900.0,
+     "proj": 19.52
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-129560",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5600.0,
+     "proj": 8.79
+    },
+    {
+     "id": "138337-172699",
+     "name": "Harold Fannin",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 8.21
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 582,
+   "submitted": false,
+   "ceiling": 123.44,
+   "sim_mean": 93.35,
+   "salary": 52600.0,
+   "proj": 94.89,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-92859",
+     "name": "Jalen Nailor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 4400.0,
+     "proj": 6.37
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-72515",
+     "name": "Ian Thomas",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 4100.0,
+     "proj": 4.95
+    },
+    {
+     "id": "138337-72297",
+     "name": "Rico Dowdle",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "PIT",
+     "salary": 5600.0,
+     "proj": 6.4
+    },
+    {
+     "id": "138337-12547",
+     "name": "Steelers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "PIT",
+     "salary": 4500.0,
+     "proj": 6.68
+    }
+   ]
+  },
+  {
+   "n": 583,
+   "submitted": true,
+   "ceiling": 140.35,
+   "sim_mean": 108.3,
+   "salary": 58200.0,
+   "proj": 109.78,
+   "players": [
+    {
+     "id": "138337-111557",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NO",
+     "salary": 7200.0,
+     "proj": 19.64
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-151789",
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 5400.0,
+     "proj": 7.17
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12536",
+     "name": "Chiefs",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "KC",
+     "salary": 3800.0,
+     "proj": 5.52
+    }
+   ]
+  },
+  {
+   "n": 584,
+   "submitted": true,
+   "ceiling": 145.04,
+   "sim_mean": 111.02,
+   "salary": 56200.0,
+   "proj": 113.12,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-12551",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "TB",
+     "salary": 4800.0,
+     "proj": 9.1
+    }
+   ]
+  },
+  {
+   "n": 585,
+   "submitted": true,
+   "ceiling": 139.75,
+   "sim_mean": 105.81,
+   "salary": 59300.0,
+   "proj": 108.1,
+   "players": [
+    {
+     "id": "138337-119670",
+     "name": "Carson Beck",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ARI",
+     "salary": 6600.0,
+     "proj": 15.01
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-152593",
+     "name": "Harrison Wallace",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ARI",
+     "salary": 6100.0,
+     "proj": 9.54
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-120639",
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "LAC",
+     "salary": 5400.0,
+     "proj": 8.17
+    },
+    {
+     "id": "138337-12548",
+     "name": "Chargers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LAC",
+     "salary": 4700.0,
+     "proj": 8.73
+    }
+   ]
+  },
+  {
+   "n": 586,
+   "submitted": false,
+   "ceiling": 127.83,
+   "sim_mean": 97.11,
+   "salary": 59100.0,
+   "proj": 100.03,
+   "players": [
+    {
+     "id": "138337-26483",
+     "name": "Geno Smith",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NYJ",
+     "salary": 7100.0,
+     "proj": 16.36
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-93143",
+     "name": "Noah Gray",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "KC",
+     "salary": 4700.0,
+     "proj": 3.15
+    },
+    {
+     "id": "138337-183649",
+     "name": "KC Concepcion",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "CLE",
+     "salary": 5800.0,
+     "proj": 9.15
+    },
+    {
+     "id": "138337-12537",
+     "name": "Raiders",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LV",
+     "salary": 4000.0,
+     "proj": 6.06
+    }
+   ]
+  },
+  {
+   "n": 587,
+   "submitted": false,
+   "ceiling": 131.75,
+   "sim_mean": 100.06,
+   "salary": 59800.0,
+   "proj": 102.22,
+   "players": [
+    {
+     "id": "138337-119606",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CAR",
+     "salary": 7900.0,
+     "proj": 19.52
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-201547",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 5900.0,
+     "proj": 10.96
+    },
+    {
+     "id": "138337-120639",
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 5400.0,
+     "proj": 8.17
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-73176",
+     "name": "Luke Farrell",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SF",
+     "salary": 4200.0,
+     "proj": 1.83
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 588,
+   "submitted": false,
+   "ceiling": 135.4,
+   "sim_mean": 104.42,
+   "salary": 59700.0,
+   "proj": 105.92,
+   "players": [
+    {
+     "id": "138337-184183",
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "CLE",
+     "salary": 6900.0,
+     "proj": 16.66
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-167110",
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5200.0,
+     "proj": 7.6
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-39793",
+     "name": "George Kittle",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "SF",
+     "salary": 6700.0,
+     "proj": 8.58
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12549",
+     "name": "49ers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SF",
+     "salary": 4300.0,
+     "proj": 6.87
+    }
+   ]
+  },
+  {
+   "n": 589,
+   "submitted": false,
+   "ceiling": 129.76,
+   "sim_mean": 99.49,
+   "salary": 57300.0,
+   "proj": 101.17,
+   "players": [
+    {
+     "id": "138337-63519",
+     "name": "Daniel Jones",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ATL",
+     "salary": 6400.0,
+     "proj": 15.79
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-39280",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "BAL",
+     "salary": 8200.0,
+     "proj": 13.05
+    },
+    {
+     "id": "138337-167620",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CAR",
+     "salary": 7700.0,
+     "proj": 11.03
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-183251",
+     "name": "Zachariah Branch",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5700.0,
+     "proj": 6.85
+    },
+    {
+     "id": "138337-86811",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TB",
+     "salary": 5000.0,
+     "proj": 7.33
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-12549",
+     "name": "49ers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SF",
+     "salary": 4300.0,
+     "proj": 6.87
+    }
+   ]
+  },
+  {
+   "n": 590,
+   "submitted": true,
+   "ceiling": 138.5,
+   "sim_mean": 106.13,
+   "salary": 59900.0,
+   "proj": 108.35,
+   "players": [
+    {
+     "id": "138337-168356",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TEN",
+     "salary": 7300.0,
+     "proj": 18.68
+    },
+    {
+     "id": "138337-55050",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "SF",
+     "salary": 9500.0,
+     "proj": 16.34
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-131266",
+     "name": "Lan Larison",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 4600.0,
+     "proj": 1.68
+    },
+    {
+     "id": "138337-12548",
+     "name": "Chargers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "LAC",
+     "salary": 4700.0,
+     "proj": 8.73
+    }
+   ]
+  },
+  {
+   "n": 591,
+   "submitted": false,
+   "ceiling": 127.41,
+   "sim_mean": 96.48,
+   "salary": 56000.0,
+   "proj": 98.84,
+   "players": [
+    {
+     "id": "138337-30231",
+     "name": "Jacoby Brissett",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "BAL",
+     "salary": 6800.0,
+     "proj": 16.33
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-86229",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5500.0,
+     "proj": 10.6
+    },
+    {
+     "id": "138337-69213",
+     "name": "Michael Pittman",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5200.0,
+     "proj": 4.11
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 592,
+   "submitted": false,
+   "ceiling": 124.11,
+   "sim_mean": 93.71,
+   "salary": 53700.0,
+   "proj": 96.39,
+   "players": [
+    {
+     "id": "138337-41535",
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TB",
+     "salary": 7400.0,
+     "proj": 16.68
+    },
+    {
+     "id": "138337-169410",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CLE",
+     "salary": 5900.0,
+     "proj": 11.45
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-111876",
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5600.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-152655",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TB",
+     "salary": 5700.0,
+     "proj": 9.28
+    },
+    {
+     "id": "138337-91101",
+     "name": "Tommy Tremble",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CAR",
+     "salary": 5200.0,
+     "proj": 6.39
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-12529",
+     "name": "Browns",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CLE",
+     "salary": 4600.0,
+     "proj": 6.84
+    }
+   ]
+  },
+  {
+   "n": 593,
+   "submitted": true,
+   "ceiling": 134.56,
+   "sim_mean": 102.65,
+   "salary": 55700.0,
+   "proj": 104.43,
+   "players": [
+    {
+     "id": "138337-168356",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "TEN",
+     "salary": 7300.0,
+     "proj": 18.68
+    },
+    {
+     "id": "138337-112057",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "PIT",
+     "salary": 7000.0,
+     "proj": 12.47
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-90561",
+     "name": "Jerry Jeudy",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5100.0,
+     "proj": 5.12
+    },
+    {
+     "id": "138337-94370",
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NE",
+     "salary": 5900.0,
+     "proj": 9.27
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 594,
+   "submitted": false,
+   "ceiling": 126.0,
+   "sim_mean": 95.03,
+   "salary": 58000.0,
+   "proj": 97.03,
+   "players": [
+    {
+     "id": "138337-26483",
+     "name": "Geno Smith",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "NYJ",
+     "salary": 7100.0,
+     "proj": 16.36
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-103564",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NYJ",
+     "salary": 7000.0,
+     "proj": 11.77
+    },
+    {
+     "id": "138337-133472",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 6700.0,
+     "proj": 10.75
+    },
+    {
+     "id": "138337-112295",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "BAL",
+     "salary": 7800.0,
+     "proj": 11.67
+    },
+    {
+     "id": "138337-86811",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "TB",
+     "salary": 5000.0,
+     "proj": 7.33
+    },
+    {
+     "id": "138337-176734",
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "slot": "FLEX",
+     "team": "NE",
+     "salary": 4800.0,
+     "proj": 3.32
+    },
+    {
+     "id": "138337-12525",
+     "name": "Falcons",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "ATL",
+     "salary": 3200.0,
+     "proj": 7.28
+    }
+   ]
+  },
+  {
+   "n": 595,
+   "submitted": false,
+   "ceiling": 122.82,
+   "sim_mean": 93.21,
+   "salary": 54500.0,
+   "proj": 95.31,
+   "players": [
+    {
+     "id": "138337-69189",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LAC",
+     "salary": 7600.0,
+     "proj": 18.57
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-166112",
+     "name": "Ollie Gordon",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "MIA",
+     "salary": 5500.0,
+     "proj": 12.0
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-129305",
+     "name": "Josh Downs",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6400.0,
+     "proj": 7.01
+    },
+    {
+     "id": "138337-128805",
+     "name": "KeAndre Lambert-Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 4500.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-29253",
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "slot": "FLEX",
+     "team": "SF",
+     "salary": 6500.0,
+     "proj": 9.11
+    },
+    {
+     "id": "138337-12544",
+     "name": "Jets",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NYJ",
+     "salary": 4200.0,
+     "proj": 8.4
+    }
+   ]
+  },
+  {
+   "n": 596,
+   "submitted": false,
+   "ceiling": 132.56,
+   "sim_mean": 102.16,
+   "salary": 55600.0,
+   "proj": 103.38,
+   "players": [
+    {
+     "id": "138337-87691",
+     "name": "Malik Willis",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "MIA",
+     "salary": 6700.0,
+     "proj": 14.89
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-174215",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LAC",
+     "salary": 6300.0,
+     "proj": 13.88
+    },
+    {
+     "id": "138337-170825",
+     "name": "Chris Bell",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5000.0,
+     "proj": 7.17
+    },
+    {
+     "id": "138337-172675",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "NO",
+     "salary": 5700.0,
+     "proj": 11.25
+    },
+    {
+     "id": "138337-183649",
+     "name": "KC Concepcion",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5800.0,
+     "proj": 9.15
+    },
+    {
+     "id": "138337-151794",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "LV",
+     "salary": 6900.0,
+     "proj": 8.98
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12529",
+     "name": "Browns",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CLE",
+     "salary": 4600.0,
+     "proj": 6.84
+    }
+   ]
+  },
+  {
+   "n": 597,
+   "submitted": true,
+   "ceiling": 137.56,
+   "sim_mean": 105.04,
+   "salary": 52500.0,
+   "proj": 106.71,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-103064",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NYJ",
+     "salary": 6100.0,
+     "proj": 14.17
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-128805",
+     "name": "KeAndre Lambert-Smith",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LAC",
+     "salary": 4500.0,
+     "proj": 5.69
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-40845",
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "NE",
+     "salary": 5100.0,
+     "proj": 6.56
+    },
+    {
+     "id": "138337-63759",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TEN",
+     "salary": 7800.0,
+     "proj": 16.74
+    },
+    {
+     "id": "138337-12549",
+     "name": "49ers",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "SF",
+     "salary": 4300.0,
+     "proj": 6.87
+    }
+   ]
+  },
+  {
+   "n": 598,
+   "submitted": true,
+   "ceiling": 146.07,
+   "sim_mean": 111.48,
+   "salary": 57600.0,
+   "proj": 113.27,
+   "players": [
+    {
+     "id": "138337-175137",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 20.51
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-111540",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "NE",
+     "salary": 7300.0,
+     "proj": 13.58
+    },
+    {
+     "id": "138337-172647",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "MIA",
+     "salary": 5600.0,
+     "proj": 9.26
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-103619",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "LV",
+     "salary": 5300.0,
+     "proj": 9.62
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-12529",
+     "name": "Browns",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "CLE",
+     "salary": 4600.0,
+     "proj": 6.84
+    }
+   ]
+  },
+  {
+   "n": 599,
+   "submitted": false,
+   "ceiling": 134.17,
+   "sim_mean": 102.11,
+   "salary": 59100.0,
+   "proj": 103.22,
+   "players": [
+    {
+     "id": "138337-63519",
+     "name": "Daniel Jones",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "ATL",
+     "salary": 6400.0,
+     "proj": 15.79
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-103342",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "KC",
+     "salary": 9100.0,
+     "proj": 14.97
+    },
+    {
+     "id": "138337-90561",
+     "name": "Jerry Jeudy",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "CLE",
+     "salary": 5100.0,
+     "proj": 5.12
+    },
+    {
+     "id": "138337-111311",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "KC",
+     "salary": 6300.0,
+     "proj": 9.52
+    },
+    {
+     "id": "138337-183251",
+     "name": "Zachariah Branch",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "ATL",
+     "salary": 5700.0,
+     "proj": 6.85
+    },
+    {
+     "id": "138337-91750",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "ARI",
+     "salary": 6500.0,
+     "proj": 10.55
+    },
+    {
+     "id": "138337-137059",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "TB",
+     "salary": 6600.0,
+     "proj": 15.87
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
+    }
+   ]
+  },
+  {
+   "n": 600,
+   "submitted": false,
+   "ceiling": 125.3,
+   "sim_mean": 94.22,
+   "salary": 54100.0,
+   "proj": 96.23,
+   "players": [
+    {
+     "id": "138337-120105",
+     "name": "Will Howard",
+     "pos": "QB",
+     "slot": "QB",
+     "team": "PIT",
+     "salary": 6200.0,
+     "proj": 15.32
+    },
+    {
+     "id": "138337-167031",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "LV",
+     "salary": 6800.0,
+     "proj": 14.48
+    },
+    {
+     "id": "138337-87467",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "slot": "RB",
+     "team": "CAR",
+     "salary": 9000.0,
+     "proj": 17.93
+    },
+    {
+     "id": "138337-73048",
+     "name": "D.K. Metcalf",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 6800.0,
+     "proj": 11.38
+    },
+    {
+     "id": "138337-172861",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "TEN",
+     "salary": 5800.0,
+     "proj": 12.07
+    },
+    {
+     "id": "138337-69213",
+     "name": "Michael Pittman",
+     "pos": "WR",
+     "slot": "WR",
+     "team": "PIT",
+     "salary": 5200.0,
+     "proj": 4.11
+    },
+    {
+     "id": "138337-87634",
+     "name": "Blake Whiteheart",
+     "pos": "TE",
+     "slot": "TE",
+     "team": "CLE",
+     "salary": 4200.0,
+     "proj": 1.62
+    },
+    {
+     "id": "138337-188171",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "slot": "FLEX",
+     "team": "ARI",
+     "salary": 5700.0,
+     "proj": 12.7
+    },
+    {
+     "id": "138337-12541",
+     "name": "Patriots",
+     "pos": "DST",
+     "slot": "DEF",
+     "team": "NE",
+     "salary": 4400.0,
+     "proj": 6.62
     }
    ]
   }
