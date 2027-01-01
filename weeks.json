@@ -1,6 +1,40 @@
 {
  "weeks": [
   {
+   "id": "2026_wk17_fanduel_sat-main",
+   "season": 2026,
+   "week": 17,
+   "espn": {
+    "season": 2026,
+    "seasontype": 2,
+    "week": 17
+   },
+   "source": "FanDuel",
+   "slate": "Sat Main",
+   "lineups": 300,
+   "submitted": 150,
+   "generated": "2027-01-01 18:21",
+   "generated_utc": "2027-01-01T18:21:07+00:00",
+   "files": [
+    {
+     "file": "ids.csv",
+     "label": "Upload file (IDs)"
+    },
+    {
+     "file": "names_ids.csv",
+     "label": "Upload file (ID:Name)"
+    },
+    {
+     "file": "names.csv",
+     "label": "Lineups with names"
+    },
+    {
+     "file": "exposure.csv",
+     "label": "Player exposure"
+    }
+   ]
+  },
+  {
    "id": "2026_wk17_fanduel_main",
    "season": 2026,
    "week": 17,
@@ -11,10 +45,10 @@
    },
    "source": "FanDuel",
    "slate": "Main",
-   "lineups": 600,
+   "lineups": 900,
    "submitted": 150,
-   "generated": "2026-12-30 13:35",
-   "generated_utc": "2026-12-30T13:35:58+00:00",
+   "generated": "2027-01-01 18:13",
+   "generated_utc": "2027-01-01T18:13:39+00:00",
    "files": [
     {
      "file": "ids.csv",
